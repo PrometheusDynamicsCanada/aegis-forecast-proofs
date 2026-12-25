@@ -1,6 +1,6 @@
 # GENESIS Tropical Cyclone Pre-Naming Early-Warning Scoreboard
 
-- **Anchored Pre-Event Cycle Receipts:** `451` SHA-256 hash-chained bulletins
+- **Anchored Pre-Event Cycle Receipts:** `452` SHA-256 hash-chained bulletins
 - **Canonical Verified Named Cyclones:** `26`
 - **Mean Early-Detection Lead Time:** `108.8 hours` (Median `104.8 h`, Max `183.9 h`)
 - **5-Day Steering Track Accuracy (2024 IBTrACS Blind Holdout):** `26.0%` lower track error than operational NOAA GFS (`13.7%` lower than ECMWF IFS)
