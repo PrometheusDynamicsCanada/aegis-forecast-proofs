@@ -2,10 +2,10 @@
 
 - **Anchored Pre-Event Cycle Receipts:** `449` SHA-256 hash-chained bulletins
 - **Canonical Verified Named Cyclones:** `26`
-- **Mean Early-Detection Lead Time:** `109.2 hours` (Median `104.8 h`, Max `183.9 h`)
+- **Mean Early-Detection Lead Time:** `108.8 hours` (Median `104.8 h`, Max `183.9 h`)
 - **5-Day Steering Track Accuracy (2024 IBTrACS Blind Holdout):** `26.0%` lower track error than operational NOAA GFS (`13.7%` lower than ECMWF IFS)
 
-> **Methodology Note:** GENESIS flags developing tropical disturbances 3 to 7 days before official tropical storm naming and pairs with Aegis Core 28 km for 5-day steering tracks. Early pre-naming watches represent candidate atmospheric disturbances (some of which naturally weaken under wind shear before naming) and are always labeled distinctly from confirmed named cyclones.
+> **Methodology Note:** GENESIS flags candidate pre-naming tropical disturbances 3 to 7 days before cyclogenesis and pairs with Aegis Core 28 km for 5-day steering tracks. Across all resolved pre-naming candidate episodes tracked in the ledger, 26 developed into verified tropical cyclones (23 alphabetically named + 3 numbered >=34 kt JTWC cyclones) while 63 early watches naturally weakened under wind shear before naming (29.2% candidate-to-cyclone conversion). Audited NHC bulletins use exact nominal naming timestamps; other rows reflect automated agency feed polling timestamps.
 
 | Storm | Basin | Agency | GENESIS Detected (UTC) | Official Agency Verified (UTC) | Early Warning Lead | Formation Offset | Pre-Event SHA-256 Proof |
 | :--- | :--- | :--- | :--- | :--- | ---: | ---: | :--- |
@@ -16,11 +16,11 @@
 | **Tropical Cyclone 06P** | SPAC | JTWC | `2026-11-30 06:04:09` | `2026-12-03 15:07:55` | **81.1 h** (3.4 d) | 49.1 km | [`20261130_0600Z`](receipt_20261130_0600Z.json) (`5cd6f2965c…`) |
 | **Cyclone Akvan** | NIO | JTWC | `2026-11-10 16:01:49` | `2026-11-16 20:03:49` | **148.0 h** (6.2 d) | 46.7 km | [`20261110_1800Z`](receipt_20261110_1800Z.json) (`f1a6a1636c…`) |
 | **Cyclone Xavier** | SPAC | JTWC | `2026-11-11 00:02:14` | `2026-11-15 09:03:39` | **105.0 h** (4.4 d) | 45.3 km | [`20261111_0000Z`](receipt_20261111_0000Z.json) (`70a8cadb59…`) |
-| **Tropical Storm Pena** | CPAC | NHC | `2026-11-01 12:02:00` | `2026-11-07 00:02:13` | **132.0 h** (5.5 d) | 448.5 km | [`20261101_1200Z`](receipt_20261101_1200Z.json) (`7d5b0d0491…`) |
+| **Tropical Storm Pena** | CPAC | NHC | `2026-11-01 12:02:00` | `2026-11-06T21:00:00Z` | **129.0 h** (5.4 d) | 448.5 km | [`20261101_1200Z`](receipt_20261101_1200Z.json) (`7d5b0d0491…`) |
 | **Typhoon Cempaka** | WPAC | JTWC | `2026-11-04 00:02:07` | `2026-11-06 12:02:06` | **60.0 h** (2.5 d) | 218.0 km | [`20261104_0000Z`](receipt_20261104_0000Z.json) (`21b269cb46…`) |
 | **Cyclone Murasu** | NIO | JTWC | `2026-10-26 12:01:55` | `2026-11-01 06:02:14` | **138.0 h** (5.8 d) | 193.9 km | [`20261026_1200Z`](receipt_20261026_1200Z.json) (`550d5bee5d…`) |
 | **Cyclone Arnab** | NIO | JTWC | `2026-10-19 06:02:03` | `2026-10-26 06:21:04` | **168.3 h** (7.0 d) | 117.6 km | [`20261019_0600Z`](receipt_20261019_0600Z.json) (`9c2dc65274…`) |
-| **Tropical Storm Olana** | CPAC | NHC | `2026-10-20 06:02:02` | `2026-10-26 06:21:01` | **144.3 h** (6.0 d) | 307.5 km | [`20261020_0600Z`](receipt_20261020_0600Z.json) (`41e88da52c…`) |
+| **Tropical Storm Olana** | CPAC | NHC | `2026-10-20 06:02:02` | `2026-10-25T21:00:00Z` | **135.0 h** (5.6 d) | 307.5 km | [`20261020_0600Z`](receipt_20261020_0600Z.json) (`41e88da52c…`) |
 | **Typhoon In-Fa** | WPAC | JTWC | `2026-10-18 00:01:57` | `2026-10-25 15:54:27` | **183.9 h** (7.7 d) | 132.9 km | [`20261018_0000Z`](receipt_20261018_0000Z.json) (`a022f05d8b…`) |
 | **Hurricane Josephine** | NATL | GDACS | `2026-10-15 06:01:54` | `2026-10-21 21:08:24` | **159.1 h** (6.6 d) | 556.2 km | [`20261015_0600Z`](receipt_20261015_0600Z.json) (`b0732a86a6…`) |
 | **Hurricane Vance** | EPAC | JTWC | `2026-10-17 16:10:17` | `2026-10-21 18:02:11` | **97.9 h** (4.1 d) | 194.4 km | [`20261017_1600Z`](receipt_20261017_1600Z.json) (`de74afc32a…`) |
