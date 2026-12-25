@@ -1,0 +1,141 @@
+{
+  "payload": {
+    "issuer": "Prometheus Dynamics — GENESIS Atmospheric Intelligence",
+    "schema_version": "1.0",
+    "cycle_id": "20261010_0400Z",
+    "issued_utc": "2026-10-10 04:55:05 UTC",
+    "previous_receipt_sha256": "59602256fa8b5ad270047cb02b0cb59205135665a5e483ad5fb3bb57f8b73df6",
+    "horizon_hours": 120,
+    "summary": {
+      "tracked_systems_count": 7,
+      "max_velocity_kmh": 163
+    },
+    "forecast_systems": [
+      {
+        "designation": "Tracked System Nolo",
+        "basin": "WPAC",
+        "status": "ACTIVE_TRACKED",
+        "peak_wind_kmh": 163,
+        "wind_role": "Active Tracked Cyclone (5-Day Forecast Trajectory)",
+        "steps": [
+          {
+            "horizon": "T+024h",
+            "coordinates": "32.0°N, 146.0°E",
+            "wind_kmh": 122
+          },
+          {
+            "horizon": "T+048h",
+            "coordinates": "27.0°N, 148.0°E",
+            "wind_kmh": 163
+          },
+          {
+            "horizon": "T+072h",
+            "coordinates": "29.0°N, 147.0°E",
+            "wind_kmh": 149
+          },
+          {
+            "horizon": "T+096h",
+            "coordinates": "34.0°N, 152.0°E",
+            "wind_kmh": 148
+          }
+        ]
+      },
+      {
+        "designation": "Tracked System Koguma",
+        "basin": "WPAC",
+        "status": "ACTIVE_TRACKED",
+        "peak_wind_kmh": 188,
+        "wind_role": "Active Tracked Cyclone (5-Day Forecast Trajectory)",
+        "steps": [
+          {
+            "horizon": "T+024h",
+            "coordinates": "22.0°N, 151.0°E",
+            "wind_kmh": 188
+          }
+        ]
+      },
+      {
+        "designation": "Tracked System Nolo",
+        "basin": "WPAC",
+        "status": "ACTIVE_TRACKED",
+        "peak_wind_kmh": 143,
+        "wind_role": "Active Tracked Cyclone (5-Day Forecast Trajectory)",
+        "steps": [
+          {
+            "horizon": "T+120h",
+            "coordinates": "20.0°N, 143.0°E",
+            "wind_kmh": 143
+          }
+        ]
+      },
+      {
+        "designation": "Tracked System Isaias",
+        "basin": "EPAC",
+        "status": "ACTIVE_TRACKED",
+        "peak_wind_kmh": 167,
+        "wind_role": "Active Tracked Cyclone (5-Day Forecast Trajectory)",
+        "steps": [
+          {
+            "horizon": "T+024h",
+            "coordinates": "30.0°N, 86.0°W",
+            "wind_kmh": 167
+          }
+        ]
+      },
+      {
+        "designation": "Tracked System Simon",
+        "basin": "EPAC",
+        "status": "ACTIVE_TRACKED",
+        "peak_wind_kmh": 197,
+        "wind_role": "Active Tracked Cyclone (5-Day Forecast Trajectory)",
+        "steps": [
+          {
+            "horizon": "T+024h",
+            "coordinates": "17.0°N, 105.0°W",
+            "wind_kmh": 197
+          }
+        ]
+      },
+      {
+        "designation": "Tracked System Rachel",
+        "basin": "EPAC",
+        "status": "ACTIVE_TRACKED",
+        "peak_wind_kmh": 128,
+        "wind_role": "Active Tracked Cyclone (5-Day Forecast Trajectory)",
+        "steps": [
+          {
+            "horizon": "T+024h",
+            "coordinates": "25.0°N, 122.0°W",
+            "wind_kmh": 111
+          },
+          {
+            "horizon": "T+048h",
+            "coordinates": "29.0°N, 118.0°W",
+            "wind_kmh": 128
+          }
+        ]
+      },
+      {
+        "designation": "SPAC Pre-Genesis Watch",
+        "basin": "SPAC",
+        "status": "PRE_GENESIS_WATCH",
+        "peak_wind_kmh": 110,
+        "wind_role": "Pre-Genesis Watch (Unclassified at T+0h • 5-Day Forecast Peak)",
+        "steps": [
+          {
+            "horizon": "T+096h",
+            "coordinates": "35.0°S, 102.0°E",
+            "wind_kmh": 110
+          }
+        ]
+      }
+    ]
+  },
+  "signature": {
+    "algorithm": "SHA-256",
+    "canonical_serialization": "UTF-8 JSON of payload with lexicographically sorted keys and compact separators (',', ':')",
+    "sha256": "6ca482d9936292cf574e0d50a1b5e74f0702ed7f01ce2f73c9c53ef8265c31a7",
+    "cycle_telemetry_anchor_sha256": "8d969b27754b2183e32afeadf48fd5f639e731ddea2b7613cf59ef77eb07f1bb"
+  },
+  "public_bulletin": "[GENESIS | CYCLE: 20261010_0400Z]\nHorizon: 120h | Global 0.25° Grid\n\n⚡ Calculated by Prometheus Dynamics GENESIS Atmospheric Intelligence using global atmospheric telemetry.\n\nGLOBAL 120H FORECAST OUTLOOK\n-------------------------------------------------------\n[WPAC]\n• Nolo path\n  T+024h: 32.0°N, 146.0°E | 122 km/h\n  T+048h: 27.0°N, 148.0°E | 163 km/h\n  T+072h: 29.0°N, 147.0°E | 149 km/h\n  T+096h: 34.0°N, 152.0°E | 148 km/h\n\n• Koguma path\n  T+024h: 22.0°N, 151.0°E | 188 km/h\n\n• Nolo path\n  T+120h: 20.0°N, 143.0°E | 143 km/h\n\n\n[EPAC]\n• Isaias path\n  T+024h: 30.0°N, 86.0°W | 167 km/h\n\n• Simon path\n  T+024h: 17.0°N, 105.0°W | 197 km/h\n\n• Rachel path\n  T+024h: 25.0°N, 122.0°W | 111 km/h\n  T+048h: 29.0°N, 118.0°W | 128 km/h\n\n\n[SPAC]\n• Undetected Target\n  T+096h: 35.0°S, 102.0°E | 110 km/h\n\n*Note: Decaying structures and sub-critical systems (<80 km/h peak) are excluded from these reports.\n*Note: Genesis tracks upper-level fluid dynamic vorticity. Coordinates may present a slight offset from surface-level circulation centers due to vertical wind shear decoupling.\n\nSHA-256 Verification:\n8d969b27754b2183e32afeadf48fd5f639e731ddea2b7613cf59ef77eb07f1bb\n\n@NOAA @ECMWF @CopernicusECMWF @WMO @NWSNHC #WeatherAI #Meteorology #Cyclogenesis #DataProvenance #PrometheusDynamics"
+}

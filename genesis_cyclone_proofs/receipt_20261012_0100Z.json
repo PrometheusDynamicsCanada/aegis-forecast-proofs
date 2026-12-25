@@ -1,0 +1,127 @@
+{
+  "payload": {
+    "issuer": "Prometheus Dynamics — GENESIS Atmospheric Intelligence",
+    "schema_version": "1.0",
+    "cycle_id": "20261012_0100Z",
+    "issued_utc": "2026-10-12 01:59:26 UTC",
+    "previous_receipt_sha256": "be836f7dda2a551aa516f170e31924f42defc94493102c4618c88260fb625ed1",
+    "horizon_hours": 120,
+    "summary": {
+      "tracked_systems_count": 6,
+      "max_velocity_kmh": 130
+    },
+    "forecast_systems": [
+      {
+        "designation": "Tracked System Koguma",
+        "basin": "WPAC",
+        "status": "ACTIVE_TRACKED",
+        "peak_wind_kmh": 130,
+        "wind_role": "Active Tracked Cyclone (5-Day Forecast Trajectory)",
+        "steps": [
+          {
+            "horizon": "T+024h",
+            "coordinates": "30.0°N, 148.0°E",
+            "wind_kmh": 130
+          },
+          {
+            "horizon": "T+048h",
+            "coordinates": "34.0°N, 152.0°E",
+            "wind_kmh": 123
+          }
+        ]
+      },
+      {
+        "designation": "WPAC Pre-Genesis Watch",
+        "basin": "WPAC",
+        "status": "PRE_GENESIS_WATCH",
+        "peak_wind_kmh": 82,
+        "wind_role": "Pre-Genesis Watch (Unclassified at T+0h • 5-Day Forecast Peak)",
+        "steps": [
+          {
+            "horizon": "T+120h",
+            "coordinates": "13.0°N, 150.0°E",
+            "wind_kmh": 82
+          }
+        ]
+      },
+      {
+        "designation": "Tracked System Simon",
+        "basin": "EPAC",
+        "status": "ACTIVE_TRACKED",
+        "peak_wind_kmh": 126,
+        "wind_role": "Active Tracked Cyclone (5-Day Forecast Trajectory)",
+        "steps": [
+          {
+            "horizon": "T+024h",
+            "coordinates": "20.0°N, 106.0°W",
+            "wind_kmh": 126
+          },
+          {
+            "horizon": "T+048h",
+            "coordinates": "21.0°N, 107.0°W",
+            "wind_kmh": 90
+          },
+          {
+            "horizon": "T+072h",
+            "coordinates": "22.0°N, 106.0°W",
+            "wind_kmh": 98
+          },
+          {
+            "horizon": "T+096h",
+            "coordinates": "22.0°N, 106.0°W",
+            "wind_kmh": 99
+          }
+        ]
+      },
+      {
+        "designation": "Tracked System Simon",
+        "basin": "EPAC",
+        "status": "ACTIVE_TRACKED",
+        "peak_wind_kmh": 85,
+        "wind_role": "Active Tracked Cyclone (5-Day Forecast Trajectory)",
+        "steps": [
+          {
+            "horizon": "T+120h",
+            "coordinates": "31.0°N, 109.0°W",
+            "wind_kmh": 85
+          }
+        ]
+      },
+      {
+        "designation": "Tracked System Simon",
+        "basin": "EPAC",
+        "status": "ACTIVE_TRACKED",
+        "peak_wind_kmh": 107,
+        "wind_role": "Active Tracked Cyclone (5-Day Forecast Trajectory)",
+        "steps": [
+          {
+            "horizon": "T+120h",
+            "coordinates": "11.0°N, 97.0°W",
+            "wind_kmh": 107
+          }
+        ]
+      },
+      {
+        "designation": "SIO Pre-Genesis Watch",
+        "basin": "SIO",
+        "status": "PRE_GENESIS_WATCH",
+        "peak_wind_kmh": 81,
+        "wind_role": "Pre-Genesis Watch (Unclassified at T+0h • 5-Day Forecast Peak)",
+        "steps": [
+          {
+            "horizon": "T+072h",
+            "coordinates": "35.0°S, 105.0°E",
+            "wind_kmh": 81
+          }
+        ]
+      }
+    ]
+  },
+  "signature": {
+    "algorithm": "SHA-256",
+    "canonical_serialization": "UTF-8 JSON of payload with lexicographically sorted keys and compact separators (',', ':')",
+    "sha256": "02e860eab8634dc3100d1d783963aaede164beb14bae3ba56d76fc38811dfd4d",
+    "cycle_telemetry_anchor_sha256": "a620556ebafe5cc99b9c9e7c32bfc47220b101594d88c9f2713be772169208b5"
+  },
+  "public_bulletin": "[GENESIS | CYCLE: 20261012_0100Z]\nHorizon: 120h | Global 0.25° Grid\n\n⚡ Calculated by Prometheus Dynamics GENESIS Atmospheric Intelligence using global atmospheric telemetry.\n\nGLOBAL 120H FORECAST OUTLOOK\n-------------------------------------------------------\n[WPAC]\n• Koguma path\n  T+024h: 30.0°N, 148.0°E | 130 km/h\n  T+048h: 34.0°N, 152.0°E | 123 km/h\n\n• Undetected Target\n  T+120h: 13.0°N, 150.0°E | 82 km/h\n\n\n[EPAC]\n• Simon path\n  T+024h: 20.0°N, 106.0°W | 126 km/h\n  T+048h: 21.0°N, 107.0°W | 90 km/h\n  T+072h: 22.0°N, 106.0°W | 98 km/h\n  T+096h: 22.0°N, 106.0°W | 99 km/h\n\n• Simon path\n  T+120h: 31.0°N, 109.0°W | 85 km/h\n\n• Simon path\n  T+120h: 11.0°N, 97.0°W | 107 km/h\n\n\n[SIO]\n• Undetected Target\n  T+072h: 35.0°S, 105.0°E | 81 km/h\n\n*Note: Decaying structures and sub-critical systems (<80 km/h peak) are excluded from these reports.\n*Note: Genesis tracks upper-level fluid dynamic vorticity. Coordinates may present a slight offset from surface-level circulation centers due to vertical wind shear decoupling.\n\nSHA-256 Verification:\na620556ebafe5cc99b9c9e7c32bfc47220b101594d88c9f2713be772169208b5\n\n@NOAA @ECMWF @CopernicusECMWF @WMO @NWSNHC #WeatherAI #Meteorology #Cyclogenesis #DataProvenance #PrometheusDynamics"
+}

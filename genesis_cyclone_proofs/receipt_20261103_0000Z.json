@@ -1,0 +1,85 @@
+{
+  "payload": {
+    "issuer": "Prometheus Dynamics — GENESIS Atmospheric Intelligence",
+    "schema_version": "1.0",
+    "cycle_id": "20261103_0000Z",
+    "issued_utc": "2026-11-03 00:02:13 UTC",
+    "previous_receipt_sha256": "c32619f5d3fb6bfd27886291a7a41a4d966e22b8ab870b44817b6ff0d9297eff",
+    "horizon_hours": 120,
+    "summary": {
+      "tracked_systems_count": 3,
+      "max_velocity_kmh": 135
+    },
+    "forecast_systems": [
+      {
+        "designation": "Tracked System In-Fa",
+        "basin": "WPAC",
+        "status": "ACTIVE_TRACKED",
+        "peak_wind_kmh": 126,
+        "wind_role": "Active Tracked Cyclone (5-Day Forecast Trajectory)",
+        "steps": [
+          {
+            "horizon": "T+024h",
+            "coordinates": "24.0°N, 139.0°E",
+            "wind_kmh": 116
+          },
+          {
+            "horizon": "T+048h",
+            "coordinates": "24.0°N, 139.0°E",
+            "wind_kmh": 108
+          },
+          {
+            "horizon": "T+072h",
+            "coordinates": "31.0°N, 144.0°E",
+            "wind_kmh": 126
+          }
+        ]
+      },
+      {
+        "designation": "Tracked System Murasu",
+        "basin": "NIO",
+        "status": "ACTIVE_TRACKED",
+        "peak_wind_kmh": 135,
+        "wind_role": "Active Tracked Cyclone (5-Day Forecast Trajectory)",
+        "steps": [
+          {
+            "horizon": "T+024h",
+            "coordinates": "15.0°N, 80.0°E",
+            "wind_kmh": 135
+          }
+        ]
+      },
+      {
+        "designation": "AL Pre-Genesis Watch",
+        "basin": "AL",
+        "status": "PRE_GENESIS_WATCH",
+        "peak_wind_kmh": 92,
+        "wind_role": "Pre-Genesis Watch (Unclassified at T+0h • 5-Day Forecast Peak)",
+        "steps": [
+          {
+            "horizon": "T+072h",
+            "coordinates": "29.0°N, 66.0°W",
+            "wind_kmh": 92
+          },
+          {
+            "horizon": "T+096h",
+            "coordinates": "29.0°N, 66.0°W",
+            "wind_kmh": 81
+          },
+          {
+            "horizon": "T+120h",
+            "coordinates": "31.0°N, 64.0°W",
+            "wind_kmh": 76
+          }
+        ]
+      }
+    ]
+  },
+  "signature": {
+    "algorithm": "SHA-256",
+    "canonical_serialization": "UTF-8 JSON of payload with lexicographically sorted keys and compact separators (',', ':')",
+    "sha256": "8d059d08be8e4b750e3156b37e71ccb61effcd7d31414cd8f85c8edacb79344d",
+    "cycle_telemetry_anchor_sha256": "d67d25c8bcd643522c5b26b7ace83d750197fb421cd6300a2d9858025e70f2f2"
+  },
+  "public_bulletin": "[GENESIS | CYCLE: 20261103_0000Z]\nHorizon: 120h | Global 0.25° Grid\n\n⚡ Calculated by Prometheus Dynamics GENESIS Atmospheric Intelligence using global atmospheric telemetry.\n\nGLOBAL 120H FORECAST OUTLOOK\n-------------------------------------------------------\n[WPAC]\n• In-Fa path\n  T+024h: 24.0°N, 139.0°E | 116 km/h\n  T+048h: 24.0°N, 139.0°E | 108 km/h\n  T+072h: 31.0°N, 144.0°E | 126 km/h\n\n\n[NIO]\n• Murasu path\n  T+024h: 15.0°N, 80.0°E | 135 km/h\n\n\n[AL]\n• Undetected Target\n  T+072h: 29.0°N, 66.0°W | 92 km/h\n  T+096h: 29.0°N, 66.0°W | 81 km/h\n  T+120h: 31.0°N, 64.0°W | 76 km/h\n\n*Note: Decaying structures and sub-critical systems (<80 km/h peak) are excluded from these reports.\n*Note: Genesis tracks upper-level fluid dynamic vorticity. Coordinates may present a slight offset from surface-level circulation centers due to vertical wind shear decoupling.\n\nSHA-256 Verification:\nd67d25c8bcd643522c5b26b7ace83d750197fb421cd6300a2d9858025e70f2f2\n\n@NOAA @ECMWF @CopernicusECMWF @WMO @NWSNHC #WeatherAI #Meteorology #Cyclogenesis #DataProvenance #PrometheusDynamics"
+}

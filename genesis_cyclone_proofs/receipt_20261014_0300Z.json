@@ -1,0 +1,211 @@
+{
+  "payload": {
+    "issuer": "Prometheus Dynamics — GENESIS Atmospheric Intelligence",
+    "schema_version": "1.0",
+    "cycle_id": "20261014_0300Z",
+    "issued_utc": "2026-10-14 03:32:46 UTC",
+    "previous_receipt_sha256": "67fe154f2cb448a60b150fa765eb1cd203d8515933a29c8730cbcdab2dc9eaa1",
+    "horizon_hours": 120,
+    "summary": {
+      "tracked_systems_count": 10,
+      "max_velocity_kmh": 153
+    },
+    "forecast_systems": [
+      {
+        "designation": "Tracked System Simon",
+        "basin": "EPAC",
+        "status": "ACTIVE_TRACKED",
+        "peak_wind_kmh": 107,
+        "wind_role": "Active Tracked Cyclone (5-Day Forecast Trajectory)",
+        "steps": [
+          {
+            "horizon": "T+024h",
+            "coordinates": "20.0°N, 107.0°W",
+            "wind_kmh": 107
+          },
+          {
+            "horizon": "T+048h",
+            "coordinates": "18.0°N, 109.0°W",
+            "wind_kmh": 92
+          }
+        ]
+      },
+      {
+        "designation": "Tracked System Trudy",
+        "basin": "EPAC",
+        "status": "ACTIVE_TRACKED",
+        "peak_wind_kmh": 143,
+        "wind_role": "Active Tracked Cyclone (5-Day Forecast Trajectory)",
+        "steps": [
+          {
+            "horizon": "T+048h",
+            "coordinates": "13.0°N, 100.0°W",
+            "wind_kmh": 96
+          },
+          {
+            "horizon": "T+072h",
+            "coordinates": "14.0°N, 100.0°W",
+            "wind_kmh": 118
+          },
+          {
+            "horizon": "T+096h",
+            "coordinates": "16.0°N, 101.0°W",
+            "wind_kmh": 143
+          },
+          {
+            "horizon": "T+120h",
+            "coordinates": "16.0°N, 101.0°W",
+            "wind_kmh": 85
+          }
+        ]
+      },
+      {
+        "designation": "SIO Pre-Genesis Watch",
+        "basin": "SIO",
+        "status": "PRE_GENESIS_WATCH",
+        "peak_wind_kmh": 83,
+        "wind_role": "Pre-Genesis Watch (Unclassified at T+0h • 5-Day Forecast Peak)",
+        "steps": [
+          {
+            "horizon": "T+024h",
+            "coordinates": "35.0°S, 104.0°E",
+            "wind_kmh": 83
+          }
+        ]
+      },
+      {
+        "designation": "WPAC Pre-Genesis Watch",
+        "basin": "WPAC",
+        "status": "PRE_GENESIS_WATCH",
+        "peak_wind_kmh": 153,
+        "wind_role": "Pre-Genesis Watch (Unclassified at T+0h • 5-Day Forecast Peak)",
+        "steps": [
+          {
+            "horizon": "T+072h",
+            "coordinates": "13.0°N, 152.0°E",
+            "wind_kmh": 77
+          },
+          {
+            "horizon": "T+096h",
+            "coordinates": "13.0°N, 147.0°E",
+            "wind_kmh": 106
+          },
+          {
+            "horizon": "T+120h",
+            "coordinates": "14.0°N, 142.0°E",
+            "wind_kmh": 153
+          }
+        ]
+      },
+      {
+        "designation": "SPAC Pre-Genesis Watch",
+        "basin": "SPAC",
+        "status": "PRE_GENESIS_WATCH",
+        "peak_wind_kmh": 85,
+        "wind_role": "Pre-Genesis Watch (Unclassified at T+0h • 5-Day Forecast Peak)",
+        "steps": [
+          {
+            "horizon": "T+072h",
+            "coordinates": "10.0°S, 167.0°W",
+            "wind_kmh": 79
+          },
+          {
+            "horizon": "T+096h",
+            "coordinates": "14.0°S, 167.0°W",
+            "wind_kmh": 81
+          },
+          {
+            "horizon": "T+120h",
+            "coordinates": "15.0°S, 166.0°W",
+            "wind_kmh": 85
+          }
+        ]
+      },
+      {
+        "designation": "SPAC Pre-Genesis Watch",
+        "basin": "SPAC",
+        "status": "PRE_GENESIS_WATCH",
+        "peak_wind_kmh": 82,
+        "wind_role": "Pre-Genesis Watch (Unclassified at T+0h • 5-Day Forecast Peak)",
+        "steps": [
+          {
+            "horizon": "T+096h",
+            "coordinates": "24.0°S, 135.0°W",
+            "wind_kmh": 82
+          },
+          {
+            "horizon": "T+120h",
+            "coordinates": "26.0°S, 134.0°W",
+            "wind_kmh": 77
+          }
+        ]
+      },
+      {
+        "designation": "SATL Pre-Genesis Watch",
+        "basin": "SATL",
+        "status": "PRE_GENESIS_WATCH",
+        "peak_wind_kmh": 78,
+        "wind_role": "Pre-Genesis Watch (Unclassified at T+0h • 5-Day Forecast Peak)",
+        "steps": [
+          {
+            "horizon": "T+096h",
+            "coordinates": "34.0°S, 50.0°W",
+            "wind_kmh": 78
+          }
+        ]
+      },
+      {
+        "designation": "SATL Pre-Genesis Watch",
+        "basin": "SATL",
+        "status": "PRE_GENESIS_WATCH",
+        "peak_wind_kmh": 77,
+        "wind_role": "Pre-Genesis Watch (Unclassified at T+0h • 5-Day Forecast Peak)",
+        "steps": [
+          {
+            "horizon": "T+120h",
+            "coordinates": "35.0°S, 39.0°W",
+            "wind_kmh": 77
+          }
+        ]
+      },
+      {
+        "designation": "AL Pre-Genesis Watch",
+        "basin": "AL",
+        "status": "PRE_GENESIS_WATCH",
+        "peak_wind_kmh": 76,
+        "wind_role": "Pre-Genesis Watch (Unclassified at T+0h • 5-Day Forecast Peak)",
+        "steps": [
+          {
+            "horizon": "T+120h",
+            "coordinates": "20.0°N, 96.0°W",
+            "wind_kmh": 76
+          }
+        ]
+      },
+      {
+        "designation": "Koguma (Dissipation Forecast)",
+        "basin": "WPAC",
+        "status": "SHEAR_DISSIPATION_PROJECTED",
+        "observed_wind_kmh": 65,
+        "peak_wind_kmh": 55,
+        "wind_role": "Observed 65 km/h (Agency T+0h) • Forecast <63 km/h (Dissipating)",
+        "steps": [
+          {
+            "horizon": "T+000h",
+            "coordinates": "38.3°N, 157.2°E",
+            "observed_wind_kmh": 65,
+            "forecast_wind_kmh": 55,
+            "wind_kmh": 65
+          }
+        ]
+      }
+    ]
+  },
+  "signature": {
+    "algorithm": "SHA-256",
+    "canonical_serialization": "UTF-8 JSON of payload with lexicographically sorted keys and compact separators (',', ':')",
+    "sha256": "7c7dbe5d2a4cc11be741b521b63be25dbc991b484f5f9558a7d1f79eecdeb02f",
+    "cycle_telemetry_anchor_sha256": "bb41226edf9d94c2f58c3e2e947c431897f9d35e44792be8ae270afb34459349"
+  },
+  "public_bulletin": "[GENESIS | CYCLE: 20261014_0300Z]\nHorizon: 120h | Global 0.25° Grid\n\n⚡ Calculated by Prometheus Dynamics GENESIS Atmospheric Intelligence using global atmospheric telemetry.\n\nGLOBAL 120H FORECAST OUTLOOK\n-------------------------------------------------------\n[EPAC]\n• Simon path\n  T+024h: 20.0°N, 107.0°W | 107 km/h\n  T+048h: 18.0°N, 109.0°W | 92 km/h\n\n• Trudy path\n  T+048h: 13.0°N, 100.0°W | 96 km/h\n  T+072h: 14.0°N, 100.0°W | 118 km/h\n  T+096h: 16.0°N, 101.0°W | 143 km/h\n  T+120h: 16.0°N, 101.0°W | 85 km/h\n\n\n[SIO]\n• Undetected Target\n  T+024h: 35.0°S, 104.0°E | 83 km/h\n\n\n[WPAC]\n• Undetected Target\n  T+072h: 13.0°N, 152.0°E | 77 km/h\n  T+096h: 13.0°N, 147.0°E | 106 km/h\n  T+120h: 14.0°N, 142.0°E | 153 km/h\n\n\n[SPAC]\n• Undetected Target\n  T+072h: 10.0°S, 167.0°W | 79 km/h\n  T+096h: 14.0°S, 167.0°W | 81 km/h\n  T+120h: 15.0°S, 166.0°W | 85 km/h\n\n• Undetected Target\n  T+096h: 24.0°S, 135.0°W | 82 km/h\n  T+120h: 26.0°S, 134.0°W | 77 km/h\n\n\n[SATL]\n• Undetected Target\n  T+096h: 34.0°S, 50.0°W | 78 km/h\n\n• Undetected Target\n  T+120h: 35.0°S, 39.0°W | 77 km/h\n\n\n[AL]\n• Undetected Target\n  T+120h: 20.0°N, 96.0°W | 76 km/h\n\n\n[AGENCY DIVERGENCE: CONTRARIAN FORECAST]\n• WPAC Koguma (38.3°N, 157.2°E): Agency active tracking. Genesis projects sheer/dissipation.\n\n*Note: Decaying structures and sub-critical systems (<80 km/h peak) are excluded from these reports.\n*Note: Genesis tracks upper-level fluid dynamic vorticity. Coordinates may present a slight offset from surface-level circulation centers due to vertical wind shear decoupling.\n\nSHA-256 Verification:\nbb41226edf9d94c2f58c3e2e947c431897f9d35e44792be8ae270afb34459349\n\n@NOAA @ECMWF @CopernicusECMWF @WMO @NWSNHC #WeatherAI #Meteorology #Cyclogenesis #DataProvenance #PrometheusDynamics"
+}

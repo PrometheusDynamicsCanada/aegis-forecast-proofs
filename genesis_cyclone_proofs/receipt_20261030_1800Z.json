@@ -1,0 +1,57 @@
+{
+  "payload": {
+    "issuer": "Prometheus Dynamics — GENESIS Atmospheric Intelligence",
+    "schema_version": "1.0",
+    "cycle_id": "20261030_1800Z",
+    "issued_utc": "2026-10-30 18:02:19 UTC",
+    "previous_receipt_sha256": "d5d8fb8f2e533a019aced0ca64a58ff61c0ba265e1616a111ef7d598c3205a4d",
+    "horizon_hours": 120,
+    "summary": {
+      "tracked_systems_count": 1,
+      "max_velocity_kmh": 163
+    },
+    "forecast_systems": [
+      {
+        "designation": "Tracked System In-Fa",
+        "basin": "WPAC",
+        "status": "ACTIVE_TRACKED",
+        "peak_wind_kmh": 161,
+        "wind_role": "Active Tracked Cyclone (5-Day Forecast Trajectory)",
+        "steps": [
+          {
+            "horizon": "T+024h",
+            "coordinates": "22.0°N, 143.0°E",
+            "wind_kmh": 159
+          },
+          {
+            "horizon": "T+048h",
+            "coordinates": "23.0°N, 143.0°E",
+            "wind_kmh": 161
+          },
+          {
+            "horizon": "T+072h",
+            "coordinates": "22.0°N, 143.0°E",
+            "wind_kmh": 141
+          },
+          {
+            "horizon": "T+096h",
+            "coordinates": "23.0°N, 140.0°E",
+            "wind_kmh": 130
+          },
+          {
+            "horizon": "T+120h",
+            "coordinates": "24.0°N, 139.0°E",
+            "wind_kmh": 124
+          }
+        ]
+      }
+    ]
+  },
+  "signature": {
+    "algorithm": "SHA-256",
+    "canonical_serialization": "UTF-8 JSON of payload with lexicographically sorted keys and compact separators (',', ':')",
+    "sha256": "488082968e774d78a7de527ebe3941ccc72cf72540a7f2461e02b7f1f0bbfa03",
+    "cycle_telemetry_anchor_sha256": "ff13949b93ee18acbedbabd4f61ba5522139ae71fdbe6be329514efd64624a6b"
+  },
+  "public_bulletin": "[GENESIS | CYCLE: 20261030_1800Z]\nHorizon: 120h | Global 0.25° Grid\n\n⚡ Calculated by Prometheus Dynamics GENESIS Atmospheric Intelligence using global atmospheric telemetry.\n\nGLOBAL 120H FORECAST OUTLOOK\n-------------------------------------------------------\n[WPAC]\n• In-Fa path\n  T+024h: 22.0°N, 143.0°E | 159 km/h\n  T+048h: 23.0°N, 143.0°E | 161 km/h\n  T+072h: 22.0°N, 143.0°E | 141 km/h\n  T+096h: 23.0°N, 140.0°E | 130 km/h\n  T+120h: 24.0°N, 139.0°E | 124 km/h\n\n*Note: Decaying structures and sub-critical systems (<80 km/h peak) are excluded from these reports.\n*Note: Genesis tracks upper-level fluid dynamic vorticity. Coordinates may present a slight offset from surface-level circulation centers due to vertical wind shear decoupling.\n\nSHA-256 Verification:\nff13949b93ee18acbedbabd4f61ba5522139ae71fdbe6be329514efd64624a6b\n\n@NOAA @ECMWF @CopernicusECMWF @WMO @NWSNHC #WeatherAI #Meteorology #Cyclogenesis #DataProvenance #PrometheusDynamics"
+}

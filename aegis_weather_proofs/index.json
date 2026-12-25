@@ -1,0 +1,217 @@
+{
+  "issuer": "Prometheus Dynamics — Aegis Weather Forecast Ledger",
+  "total_cycles": 19,
+  "total_locked_forecasts": 13528,
+  "total_settled_forecasts": 3901,
+  "cycles": [
+    {
+      "cycle_id": "cyc-20261224T18Z",
+      "init_time_utc": "2026-12-24T18:00:00Z",
+      "locked_at_utc": "2026-12-24T22:22:03Z",
+      "stations_count": 178,
+      "records_count": 712,
+      "settled_count": 0,
+      "merkle_root_sha256": "491058a088581a2121b46114e1a61f5d3d8d029b1a48421d7c255d049555eb8f",
+      "chain_tip_sha256": "1fc1743c4b73e805d9f231a29b96cec1e7377a267cec81819e100b6a3a2144e0",
+      "file": "aegis_weather_proofs/cycle_cyc-20261224T18Z.json"
+    },
+    {
+      "cycle_id": "cyc-20261224T12Z",
+      "init_time_utc": "2026-12-24T12:00:00Z",
+      "locked_at_utc": "2026-12-24T16:54:49Z",
+      "stations_count": 178,
+      "records_count": 712,
+      "settled_count": 0,
+      "merkle_root_sha256": "876cd44f3a9826ffa85b7a33c0edc4a04858abe7aad59eafc4b2b3ab50ab357b",
+      "chain_tip_sha256": "35d5629855f65c1f33ee5e18d1c53e1a06d040a4fd94c4da461072c1f7b05a5e",
+      "file": "aegis_weather_proofs/cycle_cyc-20261224T12Z.json"
+    },
+    {
+      "cycle_id": "cyc-20261224T06Z",
+      "init_time_utc": "2026-12-24T06:00:00Z",
+      "locked_at_utc": "2026-12-24T10:36:08Z",
+      "stations_count": 178,
+      "records_count": 712,
+      "settled_count": 0,
+      "merkle_root_sha256": "ac8594526ad22d08953075e78c75567ee0d8a8292ef5cbe3707df7fcb97cbe04",
+      "chain_tip_sha256": "b5fad2523dc866fc7517c8a8bb9204bca89e0fc52f28b9c2a0fcc39a48162eda",
+      "file": "aegis_weather_proofs/cycle_cyc-20261224T06Z.json"
+    },
+    {
+      "cycle_id": "cyc-20261224T00Z",
+      "init_time_utc": "2026-12-24T00:00:00Z",
+      "locked_at_utc": "2026-12-24T04:14:13Z",
+      "stations_count": 178,
+      "records_count": 712,
+      "settled_count": 0,
+      "merkle_root_sha256": "a68a1156d4992c39817e798d5bdafcc1811424660447b7ac9f158033e69b7566",
+      "chain_tip_sha256": "24c38f19657e0003ba15eb2144ec9a69b8899275b838cd3c9c17fb1a1639a27c",
+      "file": "aegis_weather_proofs/cycle_cyc-20261224T00Z.json"
+    },
+    {
+      "cycle_id": "cyc-20261223T18Z",
+      "init_time_utc": "2026-12-23T18:00:00Z",
+      "locked_at_utc": "2026-12-23T22:57:27Z",
+      "stations_count": 178,
+      "records_count": 712,
+      "settled_count": 176,
+      "merkle_root_sha256": "c33697e5042adbe07f2352ec41248dee6cb77b12c450513957f3fd2602ddec66",
+      "chain_tip_sha256": "552dcea7ee670625128ea050520d8932f112d76a834a346fdef3fbc17cb87e1e",
+      "file": "aegis_weather_proofs/cycle_cyc-20261223T18Z.json"
+    },
+    {
+      "cycle_id": "cyc-20261223T12Z",
+      "init_time_utc": "2026-12-23T12:00:00Z",
+      "locked_at_utc": "2026-12-23T16:31:34Z",
+      "stations_count": 178,
+      "records_count": 712,
+      "settled_count": 178,
+      "merkle_root_sha256": "33225769b2def34b1be6ccc94ccfbf132f99e02442ef05b860bdd65bff4d46f2",
+      "chain_tip_sha256": "df745acdba7d8cb5edf4b78ca840cdae9a78cb38130cf89731f0b727f8bf9486",
+      "file": "aegis_weather_proofs/cycle_cyc-20261223T12Z.json"
+    },
+    {
+      "cycle_id": "cyc-20261223T06Z",
+      "init_time_utc": "2026-12-23T06:00:00Z",
+      "locked_at_utc": "2026-12-23T11:04:28Z",
+      "stations_count": 178,
+      "records_count": 712,
+      "settled_count": 178,
+      "merkle_root_sha256": "b064fe4d13003d78b2a19db5d5d0b9d320768ecdafc919ba41aa71c505a4e88d",
+      "chain_tip_sha256": "a74774cf9a09c5c79874c3d3c4e130af949a1a52e997f44facf54348f0dcac82",
+      "file": "aegis_weather_proofs/cycle_cyc-20261223T06Z.json"
+    },
+    {
+      "cycle_id": "cyc-20261223T00Z",
+      "init_time_utc": "2026-12-23T00:00:00Z",
+      "locked_at_utc": "2026-12-23T04:43:25Z",
+      "stations_count": 178,
+      "records_count": 712,
+      "settled_count": 178,
+      "merkle_root_sha256": "ccdf2d61ba882fa36c2e2f751ba495d5ed23cc50cffd7f633cbdcedd5db07d73",
+      "chain_tip_sha256": "30b19740af086879062483d6e21b741c3979150c1964f711d6a279928d4ca26a",
+      "file": "aegis_weather_proofs/cycle_cyc-20261223T00Z.json"
+    },
+    {
+      "cycle_id": "cyc-20261222T18Z",
+      "init_time_utc": "2026-12-22T18:00:00Z",
+      "locked_at_utc": "2026-12-22T23:04:23Z",
+      "stations_count": 178,
+      "records_count": 712,
+      "settled_count": 178,
+      "merkle_root_sha256": "077c12f6251d8280ac70401f95acc95619bc276d673a61fc5625c0ce82a8570c",
+      "chain_tip_sha256": "f7d179331f441be23ab8f81ffa578b3e96f5da882d65241a4f97f928e00290d4",
+      "file": "aegis_weather_proofs/cycle_cyc-20261222T18Z.json"
+    },
+    {
+      "cycle_id": "cyc-20261222T12Z",
+      "init_time_utc": "2026-12-22T12:00:00Z",
+      "locked_at_utc": "2026-12-22T16:26:51Z",
+      "stations_count": 178,
+      "records_count": 712,
+      "settled_count": 176,
+      "merkle_root_sha256": "c0acdb8093994e8cd299003299d9acee1ca7b422919adaf2976aea377e580293",
+      "chain_tip_sha256": "1c7b293b986d86dbc8aeed0fa7c4879a68fb89af307c1a421757e2922459c382",
+      "file": "aegis_weather_proofs/cycle_cyc-20261222T12Z.json"
+    },
+    {
+      "cycle_id": "cyc-20261222T06Z",
+      "init_time_utc": "2026-12-22T06:00:00Z",
+      "locked_at_utc": "2026-12-22T11:03:24Z",
+      "stations_count": 178,
+      "records_count": 712,
+      "settled_count": 178,
+      "merkle_root_sha256": "f1f9ba2faf6bacdf59417affe5805f958bc4692443a892a1eb244a53e218dce7",
+      "chain_tip_sha256": "c4ca2835ff254b48d62e5e8f47c6cf2b494c578b5f072125cd93730ef8a7a3ef",
+      "file": "aegis_weather_proofs/cycle_cyc-20261222T06Z.json"
+    },
+    {
+      "cycle_id": "cyc-20261222T00Z",
+      "init_time_utc": "2026-12-22T00:00:00Z",
+      "locked_at_utc": "2026-12-22T04:40:48Z",
+      "stations_count": 178,
+      "records_count": 712,
+      "settled_count": 177,
+      "merkle_root_sha256": "29d45082358790261c160b59d19f26f92db02c315a23e186b342df53ad377be8",
+      "chain_tip_sha256": "d87a266ac46fce3e87da8c7abbf996452c8e4ee721cd058f5005739c20e83b40",
+      "file": "aegis_weather_proofs/cycle_cyc-20261222T00Z.json"
+    },
+    {
+      "cycle_id": "cyc-20261221T18Z",
+      "init_time_utc": "2026-12-21T18:00:00Z",
+      "locked_at_utc": "2026-12-21T22:22:14Z",
+      "stations_count": 178,
+      "records_count": 712,
+      "settled_count": 353,
+      "merkle_root_sha256": "e48981a073d1a7dc9850c6048b3a689611fa2f7e98c0f54dffdea25aa629fd9f",
+      "chain_tip_sha256": "75f72dc3690a6d9f761aaeeb4976239a10572db55ee778cd9325cd0ca4196355",
+      "file": "aegis_weather_proofs/cycle_cyc-20261221T18Z.json"
+    },
+    {
+      "cycle_id": "cyc-20261221T12Z",
+      "init_time_utc": "2026-12-21T12:00:00Z",
+      "locked_at_utc": "2026-12-21T16:58:09Z",
+      "stations_count": 178,
+      "records_count": 712,
+      "settled_count": 356,
+      "merkle_root_sha256": "c9a1289c4718cda44eecd4ab6acc90c2f6fa81ecd73b563365324dda454803ba",
+      "chain_tip_sha256": "c309e28ef676e4558414a6f22341ad142d09d92635236761f291abeef8bd4d66",
+      "file": "aegis_weather_proofs/cycle_cyc-20261221T12Z.json"
+    },
+    {
+      "cycle_id": "cyc-20261221T06Z",
+      "init_time_utc": "2026-12-21T06:00:00Z",
+      "locked_at_utc": "2026-12-21T10:54:16Z",
+      "stations_count": 178,
+      "records_count": 712,
+      "settled_count": 356,
+      "merkle_root_sha256": "16f2dd32b15d95a061b59f3bd8e8b55b9f4a9fc370b6c7d12a2ff2a5acfde36a",
+      "chain_tip_sha256": "94ddf4075246640406c8fcd89190861923f9cb4b1abcd1724941cf5ec70659d3",
+      "file": "aegis_weather_proofs/cycle_cyc-20261221T06Z.json"
+    },
+    {
+      "cycle_id": "cyc-20261221T00Z",
+      "init_time_utc": "2026-12-21T00:00:00Z",
+      "locked_at_utc": "2026-12-21T04:34:51Z",
+      "stations_count": 178,
+      "records_count": 712,
+      "settled_count": 354,
+      "merkle_root_sha256": "041dd62bb1d27f757cbe5a420a29bd47790e5f0a812ab4f50f80cbc94580f9f8",
+      "chain_tip_sha256": "e13833237780ccbce38e042139707894a20b08831658d1ae24712a3ceb505db4",
+      "file": "aegis_weather_proofs/cycle_cyc-20261221T00Z.json"
+    },
+    {
+      "cycle_id": "cyc-20261220T18Z",
+      "init_time_utc": "2026-12-20T18:00:00Z",
+      "locked_at_utc": "2026-12-20T22:16:56Z",
+      "stations_count": 178,
+      "records_count": 712,
+      "settled_count": 355,
+      "merkle_root_sha256": "6e7fee9eac5ef187c1860f5f50f93bcd62303cbcc1c376fabd6a1ef00df524e6",
+      "chain_tip_sha256": "6331f9f01ff4f8565d89f0b3c45c3a623f0851250dc57713a9ec2fb477ceccc3",
+      "file": "aegis_weather_proofs/cycle_cyc-20261220T18Z.json"
+    },
+    {
+      "cycle_id": "cyc-20261220T12Z",
+      "init_time_utc": "2026-12-20T12:00:00Z",
+      "locked_at_utc": "2026-12-20T16:55:18Z",
+      "stations_count": 178,
+      "records_count": 712,
+      "settled_count": 352,
+      "merkle_root_sha256": "896dbdb6299ef10969c79b940e9be9f89c346a9ee028ac8682ad6c6f2bb238f1",
+      "chain_tip_sha256": "204d45bfa7d5744ee7f69e78bf87857b5e020cf69e62dc78a4bb34a3e3030016",
+      "file": "aegis_weather_proofs/cycle_cyc-20261220T12Z.json"
+    },
+    {
+      "cycle_id": "cyc-20261220T06Z",
+      "init_time_utc": "2026-12-20T06:00:00Z",
+      "locked_at_utc": "2026-12-20T10:26:11Z",
+      "stations_count": 178,
+      "records_count": 712,
+      "settled_count": 356,
+      "merkle_root_sha256": "865bd986c1e4c4ac55323f2b3da50d019649f2fec13a0e453d2149c8dc38c325",
+      "chain_tip_sha256": "e762ae676d90aa8fba93a809fb6a234b42d1ffd09010b934d501978046446727",
+      "file": "aegis_weather_proofs/cycle_cyc-20261220T06Z.json"
+    }
+  ]
+}

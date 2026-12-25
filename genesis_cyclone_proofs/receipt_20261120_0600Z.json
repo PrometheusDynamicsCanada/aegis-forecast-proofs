@@ -1,0 +1,93 @@
+{
+  "payload": {
+    "issuer": "Prometheus Dynamics — GENESIS Atmospheric Intelligence",
+    "schema_version": "1.0",
+    "cycle_id": "20261120_0600Z",
+    "issued_utc": "2026-11-20 06:02:42 UTC",
+    "previous_receipt_sha256": "6e721a5e907abf103c137ccdc51d1ce857c48b0a8bc706c295e3de61c6059655",
+    "horizon_hours": 120,
+    "summary": {
+      "tracked_systems_count": 3,
+      "max_velocity_kmh": 165
+    },
+    "forecast_systems": [
+      {
+        "designation": "Tracked System Xavier",
+        "basin": "SPAC",
+        "status": "ACTIVE_TRACKED",
+        "peak_wind_kmh": 163,
+        "wind_role": "Active Tracked Cyclone (5-Day Forecast Trajectory)",
+        "steps": [
+          {
+            "horizon": "T+024h",
+            "coordinates": "11.0°S, 163.0°W",
+            "wind_kmh": 163
+          },
+          {
+            "horizon": "T+048h",
+            "coordinates": "12.0°S, 165.0°W",
+            "wind_kmh": 124
+          },
+          {
+            "horizon": "T+072h",
+            "coordinates": "13.0°S, 168.0°W",
+            "wind_kmh": 87
+          },
+          {
+            "horizon": "T+096h",
+            "coordinates": "14.0°S, 169.0°W",
+            "wind_kmh": 76
+          }
+        ]
+      },
+      {
+        "designation": "SIO Pre-Genesis Watch",
+        "basin": "SIO",
+        "status": "PRE_GENESIS_WATCH",
+        "peak_wind_kmh": 122,
+        "wind_role": "Pre-Genesis Watch (Unclassified at T+0h • 5-Day Forecast Peak)",
+        "steps": [
+          {
+            "horizon": "T+072h",
+            "coordinates": "8.0°S, 72.0°E",
+            "wind_kmh": 76
+          },
+          {
+            "horizon": "T+096h",
+            "coordinates": "9.0°S, 73.0°E",
+            "wind_kmh": 86
+          },
+          {
+            "horizon": "T+120h",
+            "coordinates": "12.0°S, 75.0°E",
+            "wind_kmh": 122
+          }
+        ]
+      },
+      {
+        "designation": "Akvan (Dissipation Forecast)",
+        "basin": "NIO",
+        "status": "SHEAR_DISSIPATION_PROJECTED",
+        "observed_wind_kmh": 65,
+        "peak_wind_kmh": 55,
+        "wind_role": "Observed 65 km/h (Agency T+0h) • Forecast <63 km/h (Dissipating)",
+        "steps": [
+          {
+            "horizon": "T+000h",
+            "coordinates": "17.2°N, 84.7°E",
+            "observed_wind_kmh": 65,
+            "forecast_wind_kmh": 55,
+            "wind_kmh": 65
+          }
+        ]
+      }
+    ]
+  },
+  "signature": {
+    "algorithm": "SHA-256",
+    "canonical_serialization": "UTF-8 JSON of payload with lexicographically sorted keys and compact separators (',', ':')",
+    "sha256": "09ee84bd2f3d8738f98ec18de839754a532443f178c36588298107cdab728c9d",
+    "cycle_telemetry_anchor_sha256": "49a039ddb84ab32f0583e729f0b6e580a7741ac47be6bb9e3b5205660e33af2e"
+  },
+  "public_bulletin": "[GENESIS | CYCLE: 20261120_0600Z]\nHorizon: 120h | Global 0.25° Grid\n\n⚡ Calculated by Prometheus Dynamics GENESIS Atmospheric Intelligence using global atmospheric telemetry.\n\nGLOBAL 120H FORECAST OUTLOOK\n-------------------------------------------------------\n[SPAC]\n• Xavier path\n  T+024h: 11.0°S, 163.0°W | 163 km/h\n  T+048h: 12.0°S, 165.0°W | 124 km/h\n  T+072h: 13.0°S, 168.0°W | 87 km/h\n  T+096h: 14.0°S, 169.0°W | 76 km/h\n\n\n[SIO]\n• Undetected Target\n  T+072h: 8.0°S, 72.0°E | 76 km/h\n  T+096h: 9.0°S, 73.0°E | 86 km/h\n  T+120h: 12.0°S, 75.0°E | 122 km/h\n\n\n[AGENCY DIVERGENCE: CONTRARIAN FORECAST]\n• NIO Akvan (17.2°N, 84.7°E): Agency active tracking. Genesis projects sheer/dissipation.\n\n*Note: Decaying structures and sub-critical systems (<80 km/h peak) are excluded from these reports.\n*Note: Genesis tracks upper-level fluid dynamic vorticity. Coordinates may present a slight offset from surface-level circulation centers due to vertical wind shear decoupling.\n\nSHA-256 Verification:\n49a039ddb84ab32f0583e729f0b6e580a7741ac47be6bb9e3b5205660e33af2e\n\n@NOAA @ECMWF @CopernicusECMWF @WMO @NWSNHC #WeatherAI #Meteorology #Cyclogenesis #DataProvenance #PrometheusDynamics"
+}

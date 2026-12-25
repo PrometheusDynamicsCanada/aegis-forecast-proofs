@@ -1,0 +1,37 @@
+{
+  "payload": {
+    "issuer": "Prometheus Dynamics — GENESIS Atmospheric Intelligence",
+    "schema_version": "1.0",
+    "cycle_id": "20261129_0600Z",
+    "issued_utc": "2026-11-29 06:04:36 UTC",
+    "previous_receipt_sha256": "34259de7d9c69b749a17bc76ad0de6084405942f4ec6c0c04940b7da9037a7c1",
+    "horizon_hours": 120,
+    "summary": {
+      "tracked_systems_count": 1,
+      "max_velocity_kmh": 100
+    },
+    "forecast_systems": [
+      {
+        "designation": "EPAC Pre-Genesis Watch",
+        "basin": "EPAC",
+        "status": "PRE_GENESIS_WATCH",
+        "peak_wind_kmh": 100,
+        "wind_role": "Pre-Genesis Watch (Unclassified at T+0h • 5-Day Forecast Peak)",
+        "steps": [
+          {
+            "horizon": "T+072h",
+            "coordinates": "9.0°N, 126.0°W",
+            "wind_kmh": 100
+          }
+        ]
+      }
+    ]
+  },
+  "signature": {
+    "algorithm": "SHA-256",
+    "canonical_serialization": "UTF-8 JSON of payload with lexicographically sorted keys and compact separators (',', ':')",
+    "sha256": "d9a67891bd02fce671069e3a64baab25e16ae882ecbd21778d0e488af2f00e58",
+    "cycle_telemetry_anchor_sha256": "da03498d793a2feb57e8f79454cc55599f4f196a61f870cf04e2bc725d61686f"
+  },
+  "public_bulletin": "[GENESIS | CYCLE: 20261129_0600Z]\nHorizon: 120h | Global 0.25° Grid\n\n⚡ Calculated by Prometheus Dynamics GENESIS Atmospheric Intelligence using global atmospheric telemetry.\n\nGLOBAL 120H FORECAST OUTLOOK\n-------------------------------------------------------\n[EPAC]\n• Undetected Target\n  T+072h: 9.0°N, 126.0°W | 100 km/h\n\n*Note: Decaying structures and sub-critical systems (<80 km/h peak) are excluded from these reports.\n*Note: Genesis tracks upper-level fluid dynamic vorticity. Coordinates may present a slight offset from surface-level circulation centers due to vertical wind shear decoupling.\n\nSHA-256 Verification:\nda03498d793a2feb57e8f79454cc55599f4f196a61f870cf04e2bc725d61686f\n\n@NOAA @ECMWF @CopernicusECMWF @WMO @NWSNHC #WeatherAI #Meteorology #Cyclogenesis #DataProvenance #PrometheusDynamics"
+}

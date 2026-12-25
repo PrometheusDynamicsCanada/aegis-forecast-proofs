@@ -1,0 +1,98 @@
+{
+  "payload": {
+    "issuer": "Prometheus Dynamics — GENESIS Atmospheric Intelligence",
+    "schema_version": "1.0",
+    "cycle_id": "20261206_0000Z",
+    "issued_utc": "2026-12-06 00:06:15 UTC",
+    "previous_receipt_sha256": "c66a69c34cd3393f2ca8b284cd3a9f7b9187b57671239ac44230c1a42c527d38",
+    "horizon_hours": 120,
+    "summary": {
+      "tracked_systems_count": 3,
+      "max_velocity_kmh": 228
+    },
+    "forecast_systems": [
+      {
+        "designation": "Tracked System Bertrand",
+        "basin": "SIO",
+        "status": "ACTIVE_TRACKED",
+        "peak_wind_kmh": 228,
+        "wind_role": "Active Tracked Cyclone (5-Day Forecast Trajectory)",
+        "steps": [
+          {
+            "horizon": "T+024h",
+            "coordinates": "5.0°S, 84.0°E",
+            "wind_kmh": 172
+          },
+          {
+            "horizon": "T+048h",
+            "coordinates": "6.0°S, 82.0°E",
+            "wind_kmh": 187
+          },
+          {
+            "horizon": "T+072h",
+            "coordinates": "8.0°S, 81.0°E",
+            "wind_kmh": 212
+          },
+          {
+            "horizon": "T+096h",
+            "coordinates": "9.0°S, 80.0°E",
+            "wind_kmh": 201
+          },
+          {
+            "horizon": "T+120h",
+            "coordinates": "12.0°S, 80.0°E",
+            "wind_kmh": 228
+          }
+        ]
+      },
+      {
+        "designation": "NIO Pre-Genesis Watch",
+        "basin": "NIO",
+        "status": "PRE_GENESIS_WATCH",
+        "peak_wind_kmh": 94,
+        "wind_role": "Pre-Genesis Watch (Unclassified at T+0h • 5-Day Forecast Peak)",
+        "steps": [
+          {
+            "horizon": "T+024h",
+            "coordinates": "5.0°N, 83.0°E",
+            "wind_kmh": 68
+          },
+          {
+            "horizon": "T+048h",
+            "coordinates": "5.0°N, 82.0°E",
+            "wind_kmh": 89
+          },
+          {
+            "horizon": "T+072h",
+            "coordinates": "3.0°N, 79.0°E",
+            "wind_kmh": 94
+          }
+        ]
+      },
+      {
+        "designation": "Xavier-26 (Dissipation Forecast)",
+        "basin": "SPAC",
+        "status": "SHEAR_DISSIPATION_PROJECTED",
+        "observed_wind_kmh": 65,
+        "peak_wind_kmh": 55,
+        "wind_role": "Observed 65 km/h (Agency T+0h) • Forecast <63 km/h (Dissipating)",
+        "steps": [
+          {
+            "horizon": "T+000h",
+            "coordinates": "11.0°S, 169.0°E",
+            "observed_wind_kmh": 65,
+            "forecast_wind_kmh": 55,
+            "wind_kmh": 65
+          }
+        ]
+      }
+    ]
+  },
+  "signature": {
+    "algorithm": "SHA-256",
+    "canonical_serialization": "UTF-8 JSON of payload with lexicographically sorted keys and compact separators (',', ':')",
+    "sha256": "f6ee309a22d3e3f1cacf45b40ba38beb9796747c72f2b27b9c8c1bc6625a5697",
+    "cycle_telemetry_anchor_sha256": "10f4106e11c809df6898f4a9fb13f82d1d501f859014b217d5a59ef2964735b9"
+  },
+  "public_bulletin": "[GENESIS | CYCLE: 20261206_0000Z]\nHorizon: 120h | Global 0.25° Grid\n\n⚡ Calculated by Prometheus Dynamics GENESIS Atmospheric Intelligence using global atmospheric telemetry.\n\nGLOBAL 120H FORECAST OUTLOOK\n-------------------------------------------------------\n[SIO]\n• Bertrand path\n  T+024h: 5.0°S, 84.0°E | 172 km/h\n  T+048h: 6.0°S, 82.0°E | 187 km/h\n  T+072h: 8.0°S, 81.0°E | 212 km/h\n  T+096h: 9.0°S, 80.0°E | 201 km/h\n  T+120h: 12.0°S, 80.0°E | 228 km/h\n\n\n[NIO]\n• Undetected Target\n  T+024h: 5.0°N, 83.0°E | 68 km/h\n  T+048h: 5.0°N, 82.0°E | 89 km/h\n  T+072h: 3.0°N, 79.0°E | 94 km/h\n\n\n[AGENCY DIVERGENCE: CONTRARIAN FORECAST]\n• SPAC Xavier-26 (11.0°S, 169.0°E): Agency active tracking. Genesis projects sheer/dissipation.\n\n*Note: Decaying structures and sub-critical systems (<80 km/h peak) are excluded from these reports.\n*Note: Genesis tracks upper-level fluid dynamic vorticity. Coordinates may present a slight offset from surface-level circulation centers due to vertical wind shear decoupling.\n\nSHA-256 Verification:\n10f4106e11c809df6898f4a9fb13f82d1d501f859014b217d5a59ef2964735b9\n\n@NOAA @ECMWF @CopernicusECMWF @WMO @NWSNHC #WeatherAI #Meteorology #Cyclogenesis #DataProvenance #PrometheusDynamics"
+}

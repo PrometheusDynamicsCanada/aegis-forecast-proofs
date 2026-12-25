@@ -1,0 +1,110 @@
+{
+  "payload": {
+    "issuer": "Prometheus Dynamics — GENESIS Atmospheric Intelligence",
+    "schema_version": "1.0",
+    "cycle_id": "20261215_0600Z",
+    "issued_utc": "2026-12-15 06:03:04 UTC",
+    "previous_receipt_sha256": "c9e0d5943386024c85f1046920006a7c9f642f4a43bcd13e653e37be5a20d509",
+    "horizon_hours": 120,
+    "summary": {
+      "tracked_systems_count": 3,
+      "max_velocity_kmh": 192
+    },
+    "forecast_systems": [
+      {
+        "designation": "Tracked System Yani",
+        "basin": "SPAC",
+        "status": "ACTIVE_TRACKED",
+        "peak_wind_kmh": 151,
+        "wind_role": "Active Tracked Cyclone (5-Day Forecast Trajectory)",
+        "steps": [
+          {
+            "horizon": "T+024h",
+            "coordinates": "11.0°S, 166.0°W",
+            "wind_kmh": 151
+          },
+          {
+            "horizon": "T+048h",
+            "coordinates": "12.0°S, 165.0°W",
+            "wind_kmh": 147
+          },
+          {
+            "horizon": "T+072h",
+            "coordinates": "11.0°S, 164.0°W",
+            "wind_kmh": 103
+          },
+          {
+            "horizon": "T+096h",
+            "coordinates": "11.0°S, 164.0°W",
+            "wind_kmh": 86
+          },
+          {
+            "horizon": "T+120h",
+            "coordinates": "11.0°S, 161.0°W",
+            "wind_kmh": 100
+          }
+        ]
+      },
+      {
+        "designation": "Tracked System Bertrand",
+        "basin": "SIO",
+        "status": "ACTIVE_TRACKED",
+        "peak_wind_kmh": 185,
+        "wind_role": "Active Tracked Cyclone (5-Day Forecast Trajectory)",
+        "steps": [
+          {
+            "horizon": "T+024h",
+            "coordinates": "20.0°S, 68.0°E",
+            "wind_kmh": 185
+          },
+          {
+            "horizon": "T+048h",
+            "coordinates": "23.0°S, 68.0°E",
+            "wind_kmh": 93
+          },
+          {
+            "horizon": "T+072h",
+            "coordinates": "22.0°S, 70.0°E",
+            "wind_kmh": 83
+          },
+          {
+            "horizon": "T+096h",
+            "coordinates": "22.0°S, 71.0°E",
+            "wind_kmh": 81
+          }
+        ]
+      },
+      {
+        "designation": "NIO Pre-Genesis Watch",
+        "basin": "NIO",
+        "status": "PRE_GENESIS_WATCH",
+        "peak_wind_kmh": 75,
+        "wind_role": "Pre-Genesis Watch (Unclassified at T+0h • 5-Day Forecast Peak)",
+        "steps": [
+          {
+            "horizon": "T+072h",
+            "coordinates": "3.0°N, 71.0°E",
+            "wind_kmh": 75
+          },
+          {
+            "horizon": "T+096h",
+            "coordinates": "3.0°N, 71.0°E",
+            "wind_kmh": 66
+          },
+          {
+            "horizon": "T+120h",
+            "coordinates": "3.0°N, 73.0°E",
+            "wind_kmh": 73
+          }
+        ]
+      }
+    ]
+  },
+  "signature": {
+    "algorithm": "SHA-256",
+    "canonical_serialization": "UTF-8 JSON of payload with lexicographically sorted keys and compact separators (',', ':')",
+    "sha256": "ecf5008346df03975bfa981e2cb8903aac0ec207db2da6d887924a783702826f",
+    "cycle_telemetry_anchor_sha256": "4458d98d3e0f481332cefa157fbcca715d5097bd3b791ac3d24d4ed9f2fd4983"
+  },
+  "public_bulletin": "[GENESIS | CYCLE: 20261215_0600Z]\nHorizon: 120h | Global 0.25° Grid\n\n⚡ Calculated by Prometheus Dynamics GENESIS Atmospheric Intelligence using global atmospheric telemetry.\n\nGLOBAL 120H FORECAST OUTLOOK\n-------------------------------------------------------\n[SPAC]\n• Yani path\n  T+024h: 11.0°S, 166.0°W | 151 km/h\n  T+048h: 12.0°S, 165.0°W | 147 km/h\n  T+072h: 11.0°S, 164.0°W | 103 km/h\n  T+096h: 11.0°S, 164.0°W | 86 km/h\n  T+120h: 11.0°S, 161.0°W | 100 km/h\n\n\n[SIO]\n• Bertrand path\n  T+024h: 20.0°S, 68.0°E | 185 km/h\n  T+048h: 23.0°S, 68.0°E | 93 km/h\n  T+072h: 22.0°S, 70.0°E | 83 km/h\n  T+096h: 22.0°S, 71.0°E | 81 km/h\n\n\n[NIO]\n• Undetected Target\n  T+072h: 3.0°N, 71.0°E | 75 km/h\n  T+096h: 3.0°N, 71.0°E | 66 km/h\n  T+120h: 3.0°N, 73.0°E | 73 km/h\n\n*Note: Decaying structures and sub-critical systems (<80 km/h peak) are excluded from these reports.\n*Note: Genesis tracks upper-level fluid dynamic vorticity. Coordinates may present a slight offset from surface-level circulation centers due to vertical wind shear decoupling.\n\nSHA-256 Verification:\n4458d98d3e0f481332cefa157fbcca715d5097bd3b791ac3d24d4ed9f2fd4983\n\n@NOAA @ECMWF @CopernicusECMWF @WMO @NWSNHC #WeatherAI #Meteorology #Cyclogenesis #DataProvenance #PrometheusDynamics"
+}

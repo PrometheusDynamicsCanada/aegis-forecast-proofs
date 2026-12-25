@@ -1,0 +1,105 @@
+{
+  "payload": {
+    "issuer": "Prometheus Dynamics — GENESIS Atmospheric Intelligence",
+    "schema_version": "1.0",
+    "cycle_id": "20261223_1800Z",
+    "issued_utc": "2026-12-23 18:02:56 UTC",
+    "previous_receipt_sha256": "b411d1a2fb887fde7320a33ab7549a68720a88e754e45bd9de75042777422f55",
+    "horizon_hours": 120,
+    "summary": {
+      "tracked_systems_count": 3,
+      "max_velocity_kmh": 163
+    },
+    "forecast_systems": [
+      {
+        "designation": "Tracked System Zita",
+        "basin": "SPAC",
+        "status": "ACTIVE_TRACKED",
+        "peak_wind_kmh": 163,
+        "wind_role": "Active Tracked Cyclone (5-Day Forecast Trajectory)",
+        "steps": [
+          {
+            "horizon": "T+024h",
+            "coordinates": "13.0°S, 149.0°W",
+            "wind_kmh": 163
+          },
+          {
+            "horizon": "T+048h",
+            "coordinates": "16.0°S, 150.0°W",
+            "wind_kmh": 94
+          },
+          {
+            "horizon": "T+072h",
+            "coordinates": "19.0°S, 146.0°W",
+            "wind_kmh": 99
+          },
+          {
+            "horizon": "T+096h",
+            "coordinates": "20.0°S, 146.0°W",
+            "wind_kmh": 74
+          }
+        ]
+      },
+      {
+        "designation": "SPAC Pre-Genesis Watch",
+        "basin": "SPAC",
+        "status": "PRE_GENESIS_WATCH",
+        "peak_wind_kmh": 77,
+        "wind_role": "Pre-Genesis Watch (Unclassified at T+0h • 5-Day Forecast Peak)",
+        "steps": [
+          {
+            "horizon": "T+048h",
+            "coordinates": "13.0°S, 148.0°E",
+            "wind_kmh": 65
+          },
+          {
+            "horizon": "T+072h",
+            "coordinates": "16.0°S, 152.0°E",
+            "wind_kmh": 77
+          },
+          {
+            "horizon": "T+096h",
+            "coordinates": "17.0°S, 151.0°E",
+            "wind_kmh": 65
+          },
+          {
+            "horizon": "T+120h",
+            "coordinates": "17.0°S, 149.0°E",
+            "wind_kmh": 66
+          }
+        ]
+      },
+      {
+        "designation": "SIO Pre-Genesis Watch",
+        "basin": "SIO",
+        "status": "PRE_GENESIS_WATCH",
+        "peak_wind_kmh": 105,
+        "wind_role": "Pre-Genesis Watch (Unclassified at T+0h • 5-Day Forecast Peak)",
+        "steps": [
+          {
+            "horizon": "T+072h",
+            "coordinates": "12.0°S, 128.0°E",
+            "wind_kmh": 72
+          },
+          {
+            "horizon": "T+096h",
+            "coordinates": "10.0°S, 131.0°E",
+            "wind_kmh": 88
+          },
+          {
+            "horizon": "T+120h",
+            "coordinates": "10.0°S, 132.0°E",
+            "wind_kmh": 105
+          }
+        ]
+      }
+    ]
+  },
+  "signature": {
+    "algorithm": "SHA-256",
+    "canonical_serialization": "UTF-8 JSON of payload with lexicographically sorted keys and compact separators (',', ':')",
+    "sha256": "504dcd83e4313dc0d217afc881cc032262f7848d17d6322521e787405728bdac",
+    "cycle_telemetry_anchor_sha256": "2d9afcbf4ef490b52056e8c39537e4bd3fe9f5d6167ee1235823756a12272154"
+  },
+  "public_bulletin": "[GENESIS | CYCLE: 20261223_1800Z]\nHorizon: 120h | Global 0.25° Grid\n\n⚡ Calculated by Prometheus Dynamics GENESIS Atmospheric Intelligence using global atmospheric telemetry.\n\nGLOBAL 120H FORECAST OUTLOOK\n-------------------------------------------------------\n[SPAC]\n• Zita path\n  T+024h: 13.0°S, 149.0°W | 163 km/h\n  T+048h: 16.0°S, 150.0°W | 94 km/h\n  T+072h: 19.0°S, 146.0°W | 99 km/h\n  T+096h: 20.0°S, 146.0°W | 74 km/h\n\n• Undetected Target\n  T+048h: 13.0°S, 148.0°E | 65 km/h\n  T+072h: 16.0°S, 152.0°E | 77 km/h\n  T+096h: 17.0°S, 151.0°E | 65 km/h\n  T+120h: 17.0°S, 149.0°E | 66 km/h\n\n\n[SIO]\n• Undetected Target\n  T+072h: 12.0°S, 128.0°E | 72 km/h\n  T+096h: 10.0°S, 131.0°E | 88 km/h\n  T+120h: 10.0°S, 132.0°E | 105 km/h\n\n*Note: Decaying structures and sub-critical systems (<80 km/h peak) are excluded from these reports.\n*Note: Genesis tracks upper-level fluid dynamic vorticity. Coordinates may present a slight offset from surface-level circulation centers due to vertical wind shear decoupling.\n\nSHA-256 Verification:\n2d9afcbf4ef490b52056e8c39537e4bd3fe9f5d6167ee1235823756a12272154\n\n@NOAA @ECMWF @CopernicusECMWF @WMO @NWSNHC #WeatherAI #Meteorology #Cyclogenesis #DataProvenance #PrometheusDynamics"
+}

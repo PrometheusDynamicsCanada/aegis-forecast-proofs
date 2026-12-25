@@ -1,0 +1,42 @@
+{
+  "payload": {
+    "issuer": "Prometheus Dynamics — GENESIS Atmospheric Intelligence",
+    "schema_version": "1.0",
+    "cycle_id": "20261127_0600Z",
+    "issued_utc": "2026-11-27 06:02:26 UTC",
+    "previous_receipt_sha256": "3291eb00d7ce1f309315811bf829346c24e6d689abf811afc0d4eedcb070bfaf",
+    "horizon_hours": 120,
+    "summary": {
+      "tracked_systems_count": 1,
+      "max_velocity_kmh": 79
+    },
+    "forecast_systems": [
+      {
+        "designation": "SIO Pre-Genesis Watch",
+        "basin": "SIO",
+        "status": "PRE_GENESIS_WATCH",
+        "peak_wind_kmh": 79,
+        "wind_role": "Pre-Genesis Watch (Unclassified at T+0h • 5-Day Forecast Peak)",
+        "steps": [
+          {
+            "horizon": "T+096h",
+            "coordinates": "6.0°S, 97.0°E",
+            "wind_kmh": 74
+          },
+          {
+            "horizon": "T+120h",
+            "coordinates": "6.0°S, 96.0°E",
+            "wind_kmh": 79
+          }
+        ]
+      }
+    ]
+  },
+  "signature": {
+    "algorithm": "SHA-256",
+    "canonical_serialization": "UTF-8 JSON of payload with lexicographically sorted keys and compact separators (',', ':')",
+    "sha256": "fdcbc97ba7db37e556275e69260c827eb1a6ee4410936612d50c0dee9a1d212c",
+    "cycle_telemetry_anchor_sha256": "b0e564141d9aaec071300c02ad0da61b6b5f5e39dcea73a0218973346ffb2d3e"
+  },
+  "public_bulletin": "[GENESIS | CYCLE: 20261127_0600Z]\nHorizon: 120h | Global 0.25° Grid\n\n⚡ Calculated by Prometheus Dynamics GENESIS Atmospheric Intelligence using global atmospheric telemetry.\n\nGLOBAL 120H FORECAST OUTLOOK\n-------------------------------------------------------\n[SIO]\n• Undetected Target\n  T+096h: 6.0°S, 97.0°E | 74 km/h\n  T+120h: 6.0°S, 96.0°E | 79 km/h\n\n*Note: Decaying structures and sub-critical systems (<80 km/h peak) are excluded from these reports.\n*Note: Genesis tracks upper-level fluid dynamic vorticity. Coordinates may present a slight offset from surface-level circulation centers due to vertical wind shear decoupling.\n\nSHA-256 Verification:\nb0e564141d9aaec071300c02ad0da61b6b5f5e39dcea73a0218973346ffb2d3e\n\n@NOAA @ECMWF @CopernicusECMWF @WMO @NWSNHC #WeatherAI #Meteorology #Cyclogenesis #DataProvenance #PrometheusDynamics"
+}

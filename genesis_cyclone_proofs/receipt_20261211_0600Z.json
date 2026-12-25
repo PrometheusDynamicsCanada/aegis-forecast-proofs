@@ -1,0 +1,134 @@
+{
+  "payload": {
+    "issuer": "Prometheus Dynamics — GENESIS Atmospheric Intelligence",
+    "schema_version": "1.0",
+    "cycle_id": "20261211_0600Z",
+    "issued_utc": "2026-12-11 06:03:23 UTC",
+    "previous_receipt_sha256": "1dfff081bc388b3e9f6c50d4d32d1038c4602f659cb5dac137d5c013001d988f",
+    "horizon_hours": 120,
+    "summary": {
+      "tracked_systems_count": 4,
+      "max_velocity_kmh": 246
+    },
+    "forecast_systems": [
+      {
+        "designation": "Tracked System Kaani",
+        "basin": "NIO",
+        "status": "ACTIVE_TRACKED",
+        "peak_wind_kmh": 90,
+        "wind_role": "Active Tracked Cyclone (5-Day Forecast Trajectory)",
+        "steps": [
+          {
+            "horizon": "T+024h",
+            "coordinates": "3.0°N, 72.0°E",
+            "wind_kmh": 90
+          },
+          {
+            "horizon": "T+048h",
+            "coordinates": "3.0°N, 68.0°E",
+            "wind_kmh": 87
+          },
+          {
+            "horizon": "T+072h",
+            "coordinates": "3.0°N, 67.0°E",
+            "wind_kmh": 73
+          }
+        ]
+      },
+      {
+        "designation": "Tracked System Bertrand",
+        "basin": "SIO",
+        "status": "ACTIVE_TRACKED",
+        "peak_wind_kmh": 246,
+        "wind_role": "Active Tracked Cyclone (5-Day Forecast Trajectory)",
+        "steps": [
+          {
+            "horizon": "T+024h",
+            "coordinates": "9.0°S, 77.0°E",
+            "wind_kmh": 230
+          },
+          {
+            "horizon": "T+048h",
+            "coordinates": "12.0°S, 73.0°E",
+            "wind_kmh": 234
+          },
+          {
+            "horizon": "T+072h",
+            "coordinates": "14.0°S, 70.0°E",
+            "wind_kmh": 246
+          },
+          {
+            "horizon": "T+096h",
+            "coordinates": "15.0°S, 69.0°E",
+            "wind_kmh": 185
+          },
+          {
+            "horizon": "T+120h",
+            "coordinates": "18.0°S, 68.0°E",
+            "wind_kmh": 159
+          }
+        ]
+      },
+      {
+        "designation": "SPAC Pre-Genesis Watch",
+        "basin": "SPAC",
+        "status": "PRE_GENESIS_WATCH",
+        "peak_wind_kmh": 176,
+        "wind_role": "Pre-Genesis Watch (Unclassified at T+0h • 5-Day Forecast Peak)",
+        "steps": [
+          {
+            "horizon": "T+024h",
+            "coordinates": "9.0°S, 170.0°W",
+            "wind_kmh": 79
+          },
+          {
+            "horizon": "T+048h",
+            "coordinates": "9.0°S, 167.0°W",
+            "wind_kmh": 168
+          },
+          {
+            "horizon": "T+072h",
+            "coordinates": "10.0°S, 165.0°W",
+            "wind_kmh": 176
+          },
+          {
+            "horizon": "T+096h",
+            "coordinates": "10.0°S, 165.0°W",
+            "wind_kmh": 168
+          },
+          {
+            "horizon": "T+120h",
+            "coordinates": "11.0°S, 163.0°W",
+            "wind_kmh": 152
+          }
+        ]
+      },
+      {
+        "designation": "SPAC Pre-Genesis Watch",
+        "basin": "SPAC",
+        "status": "PRE_GENESIS_WATCH",
+        "peak_wind_kmh": 76,
+        "wind_role": "Pre-Genesis Watch (Unclassified at T+0h • 5-Day Forecast Peak)",
+        "steps": [
+          {
+            "horizon": "T+096h",
+            "coordinates": "10.0°S, 175.0°E",
+            "wind_kmh": 73
+          },
+          {
+            "horizon": "T+120h",
+            "coordinates": "11.0°S, 178.0°E",
+            "wind_kmh": 76
+          }
+        ]
+      }
+    ]
+  },
+  "signature": {
+    "algorithm": "SHA-256",
+    "canonical_serialization": "UTF-8 JSON of payload with lexicographically sorted keys and compact separators (',', ':')",
+    "sha256": "cb4b4e070ae73df2091342f02d2ef7a5b8538555398c7b12df78e6279338d63c",
+    "cycle_telemetry_anchor_sha256": "c285aa82dad58867e6e49e34266e99c369e2169a268783ebe9bfba953ba41b8b"
+  },
+  "public_bulletin": "[GENESIS | CYCLE: 20261211_0600Z]\nHorizon: 120h | Global 0.25° Grid\n\n⚡ Calculated by Prometheus Dynamics GENESIS Atmospheric Intelligence using global atmospheric telemetry.\n\nGLOBAL 120H FORECAST OUTLOOK\n-------------------------------------------------------\n[NIO]\n• Kaani path\n  T+024h: 3.0°N, 72.0°E | 90 km/h\n  T+048h: 3.0°N, 68.0°E | 87 km/h\n  T+072h: 3.0°N, 67.0°E | 73 km/h\n\n\n[SIO]\n• Bertrand path\n  T+024h: 9.0°S, 77.0°E | 230 km/h\n  T+048h: 12.0°S, 73.0°E | 234 km/h\n  T+072h: 14.0°S, 70.0°E | 246 km/h\n  T+096h: 15.0°S, 69.0°E | 185 km/h\n  T+120h: 18.0°S, 68.0°E | 159 km/h\n\n\n[SPAC]\n• Undetected Target\n  T+024h: 9.0°S, 170.0°W | 79 km/h\n  T+048h: 9.0°S, 167.0°W | 168 km/h\n  T+072h: 10.0°S, 165.0°W | 176 km/h\n  T+096h: 10.0°S, 165.0°W | 168 km/h\n  T+120h: 11.0°S, 163.0°W | 152 km/h\n\n• Undetected Target\n  T+096h: 10.0°S, 175.0°E | 73 km/h\n  T+120h: 11.0°S, 178.0°E | 76 km/h\n\n*Note: Decaying structures and sub-critical systems (<80 km/h peak) are excluded from these reports.\n*Note: Genesis tracks upper-level fluid dynamic vorticity. Coordinates may present a slight offset from surface-level circulation centers due to vertical wind shear decoupling.\n\nSHA-256 Verification:\nc285aa82dad58867e6e49e34266e99c369e2169a268783ebe9bfba953ba41b8b\n\n@NOAA @ECMWF @CopernicusECMWF @WMO @NWSNHC #WeatherAI #Meteorology #Cyclogenesis #DataProvenance #PrometheusDynamics"
+}

@@ -1,0 +1,57 @@
+{
+  "payload": {
+    "issuer": "Prometheus Dynamics — GENESIS Atmospheric Intelligence",
+    "schema_version": "1.0",
+    "cycle_id": "20261203_0000Z",
+    "issued_utc": "2026-12-03 00:04:06 UTC",
+    "previous_receipt_sha256": "25cd3388e44d2e717937a1cec16d00ad020f065d261d789876b73bb7dfae0a59",
+    "horizon_hours": 120,
+    "summary": {
+      "tracked_systems_count": 1,
+      "max_velocity_kmh": 220
+    },
+    "forecast_systems": [
+      {
+        "designation": "SIO Pre-Genesis Watch",
+        "basin": "SIO",
+        "status": "PRE_GENESIS_WATCH",
+        "peak_wind_kmh": 220,
+        "wind_role": "Pre-Genesis Watch (Unclassified at T+0h • 5-Day Forecast Peak)",
+        "steps": [
+          {
+            "horizon": "T+024h",
+            "coordinates": "5.0°S, 89.0°E",
+            "wind_kmh": 71
+          },
+          {
+            "horizon": "T+048h",
+            "coordinates": "6.0°S, 88.0°E",
+            "wind_kmh": 80
+          },
+          {
+            "horizon": "T+072h",
+            "coordinates": "6.0°S, 85.0°E",
+            "wind_kmh": 109
+          },
+          {
+            "horizon": "T+096h",
+            "coordinates": "6.0°S, 81.0°E",
+            "wind_kmh": 191
+          },
+          {
+            "horizon": "T+120h",
+            "coordinates": "7.0°S, 81.0°E",
+            "wind_kmh": 220
+          }
+        ]
+      }
+    ]
+  },
+  "signature": {
+    "algorithm": "SHA-256",
+    "canonical_serialization": "UTF-8 JSON of payload with lexicographically sorted keys and compact separators (',', ':')",
+    "sha256": "1b596f91da5a7d9fcd1d698f74b0cceb175e7103d7636b92b58cc7a90a307ac4",
+    "cycle_telemetry_anchor_sha256": "269d8e09fba5710890f09e8fa9648c538d94f78d08453d0c0f27f14194453424"
+  },
+  "public_bulletin": "[GENESIS | CYCLE: 20261203_0000Z]\nHorizon: 120h | Global 0.25° Grid\n\n⚡ Calculated by Prometheus Dynamics GENESIS Atmospheric Intelligence using global atmospheric telemetry.\n\nGLOBAL 120H FORECAST OUTLOOK\n-------------------------------------------------------\n[SIO]\n• Undetected Target\n  T+024h: 5.0°S, 89.0°E | 71 km/h\n  T+048h: 6.0°S, 88.0°E | 80 km/h\n  T+072h: 6.0°S, 85.0°E | 109 km/h\n  T+096h: 6.0°S, 81.0°E | 191 km/h\n  T+120h: 7.0°S, 81.0°E | 220 km/h\n\n*Note: Decaying structures and sub-critical systems (<80 km/h peak) are excluded from these reports.\n*Note: Genesis tracks upper-level fluid dynamic vorticity. Coordinates may present a slight offset from surface-level circulation centers due to vertical wind shear decoupling.\n\nSHA-256 Verification:\n269d8e09fba5710890f09e8fa9648c538d94f78d08453d0c0f27f14194453424\n\n@NOAA @ECMWF @CopernicusECMWF @WMO @NWSNHC #WeatherAI #Meteorology #Cyclogenesis #DataProvenance #PrometheusDynamics"
+}

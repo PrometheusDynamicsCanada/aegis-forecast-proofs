@@ -1,0 +1,95 @@
+{
+  "payload": {
+    "issuer": "Prometheus Dynamics — GENESIS Atmospheric Intelligence",
+    "schema_version": "1.0",
+    "cycle_id": "20261219_1200Z",
+    "issued_utc": "2026-12-19 12:03:00 UTC",
+    "previous_receipt_sha256": "2c01768ef5f40d5ec5bec275eed3dbdd8311ee5ff2f19689facdff18025e5978",
+    "horizon_hours": 120,
+    "summary": {
+      "tracked_systems_count": 3,
+      "max_velocity_kmh": 158
+    },
+    "forecast_systems": [
+      {
+        "designation": "NIO Pre-Genesis Watch",
+        "basin": "NIO",
+        "status": "PRE_GENESIS_WATCH",
+        "peak_wind_kmh": 75,
+        "wind_role": "Pre-Genesis Watch (Unclassified at T+0h • 5-Day Forecast Peak)",
+        "steps": [
+          {
+            "horizon": "T+024h",
+            "coordinates": "4.0°N, 84.0°E",
+            "wind_kmh": 75
+          },
+          {
+            "horizon": "T+048h",
+            "coordinates": "6.0°N, 84.0°E",
+            "wind_kmh": 75
+          },
+          {
+            "horizon": "T+072h",
+            "coordinates": "6.0°N, 84.0°E",
+            "wind_kmh": 71
+          }
+        ]
+      },
+      {
+        "designation": "SPAC Pre-Genesis Watch",
+        "basin": "SPAC",
+        "status": "PRE_GENESIS_WATCH",
+        "peak_wind_kmh": 154,
+        "wind_role": "Pre-Genesis Watch (Unclassified at T+0h • 5-Day Forecast Peak)",
+        "steps": [
+          {
+            "horizon": "T+048h",
+            "coordinates": "10.0°S, 161.0°W",
+            "wind_kmh": 67
+          },
+          {
+            "horizon": "T+072h",
+            "coordinates": "10.0°S, 160.0°W",
+            "wind_kmh": 86
+          },
+          {
+            "horizon": "T+096h",
+            "coordinates": "11.0°S, 159.0°W",
+            "wind_kmh": 140
+          },
+          {
+            "horizon": "T+120h",
+            "coordinates": "15.0°S, 156.0°W",
+            "wind_kmh": 154
+          }
+        ]
+      },
+      {
+        "designation": "SPAC Pre-Genesis Watch",
+        "basin": "SPAC",
+        "status": "PRE_GENESIS_WATCH",
+        "peak_wind_kmh": 120,
+        "wind_role": "Pre-Genesis Watch (Unclassified at T+0h • 5-Day Forecast Peak)",
+        "steps": [
+          {
+            "horizon": "T+072h",
+            "coordinates": "11.0°S, 150.0°W",
+            "wind_kmh": 91
+          },
+          {
+            "horizon": "T+096h",
+            "coordinates": "11.0°S, 150.0°W",
+            "wind_kmh": 120
+          }
+        ]
+      }
+    ]
+  },
+  "signature": {
+    "algorithm": "SHA-256",
+    "canonical_serialization": "UTF-8 JSON of payload with lexicographically sorted keys and compact separators (',', ':')",
+    "sha256": "cde9ea8e2a14eafb3120c1583a14b0a68d2aadf2f634df30c598feaaa50211cd",
+    "cycle_telemetry_anchor_sha256": "5ff553f10aa4b6ce4351feab34e3cd615c4604df5181a37017845e5c9a5ea898"
+  },
+  "public_bulletin": "[GENESIS | CYCLE: 20261219_1200Z]\nHorizon: 120h | Global 0.25° Grid\n\n⚡ Calculated by Prometheus Dynamics GENESIS Atmospheric Intelligence using global atmospheric telemetry.\n\nGLOBAL 120H FORECAST OUTLOOK\n-------------------------------------------------------\n[NIO]\n• Undetected Target\n  T+024h: 4.0°N, 84.0°E | 75 km/h\n  T+048h: 6.0°N, 84.0°E | 75 km/h\n  T+072h: 6.0°N, 84.0°E | 71 km/h\n\n\n[SPAC]\n• Undetected Target\n  T+048h: 10.0°S, 161.0°W | 67 km/h\n  T+072h: 10.0°S, 160.0°W | 86 km/h\n  T+096h: 11.0°S, 159.0°W | 140 km/h\n  T+120h: 15.0°S, 156.0°W | 154 km/h\n\n• Undetected Target\n  T+072h: 11.0°S, 150.0°W | 91 km/h\n  T+096h: 11.0°S, 150.0°W | 120 km/h\n\n*Note: Decaying structures and sub-critical systems (<80 km/h peak) are excluded from these reports.\n*Note: Genesis tracks upper-level fluid dynamic vorticity. Coordinates may present a slight offset from surface-level circulation centers due to vertical wind shear decoupling.\n\nSHA-256 Verification:\n5ff553f10aa4b6ce4351feab34e3cd615c4604df5181a37017845e5c9a5ea898\n\n@NOAA @ECMWF @CopernicusECMWF @WMO @NWSNHC #WeatherAI #Meteorology #Cyclogenesis #DataProvenance #PrometheusDynamics"
+}

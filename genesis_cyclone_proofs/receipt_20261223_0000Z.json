@@ -1,0 +1,114 @@
+{
+  "payload": {
+    "issuer": "Prometheus Dynamics — GENESIS Atmospheric Intelligence",
+    "schema_version": "1.0",
+    "cycle_id": "20261223_0000Z",
+    "issued_utc": "2026-12-23 00:02:56 UTC",
+    "previous_receipt_sha256": "0267f2452ef765b29976181fc10a00c960e39d612744c7d6700aef82d4ea2973",
+    "horizon_hours": 120,
+    "summary": {
+      "tracked_systems_count": 4,
+      "max_velocity_kmh": 146
+    },
+    "forecast_systems": [
+      {
+        "designation": "Tracked System Zita",
+        "basin": "SPAC",
+        "status": "ACTIVE_TRACKED",
+        "peak_wind_kmh": 146,
+        "wind_role": "Active Tracked Cyclone (5-Day Forecast Trajectory)",
+        "steps": [
+          {
+            "horizon": "T+024h",
+            "coordinates": "12.0°S, 148.0°W",
+            "wind_kmh": 146
+          },
+          {
+            "horizon": "T+048h",
+            "coordinates": "15.0°S, 149.0°W",
+            "wind_kmh": 122
+          },
+          {
+            "horizon": "T+072h",
+            "coordinates": "17.0°S, 148.0°W",
+            "wind_kmh": 93
+          },
+          {
+            "horizon": "T+096h",
+            "coordinates": "18.0°S, 148.0°W",
+            "wind_kmh": 80
+          }
+        ]
+      },
+      {
+        "designation": "SPAC Pre-Genesis Watch",
+        "basin": "SPAC",
+        "status": "PRE_GENESIS_WATCH",
+        "peak_wind_kmh": 82,
+        "wind_role": "Pre-Genesis Watch (Unclassified at T+0h • 5-Day Forecast Peak)",
+        "steps": [
+          {
+            "horizon": "T+096h",
+            "coordinates": "16.0°S, 151.0°E",
+            "wind_kmh": 82
+          }
+        ]
+      },
+      {
+        "designation": "SIO Pre-Genesis Watch",
+        "basin": "SIO",
+        "status": "PRE_GENESIS_WATCH",
+        "peak_wind_kmh": 80,
+        "wind_role": "Pre-Genesis Watch (Unclassified at T+0h • 5-Day Forecast Peak)",
+        "steps": [
+          {
+            "horizon": "T+024h",
+            "coordinates": "14.0°S, 141.0°E",
+            "wind_kmh": 66
+          },
+          {
+            "horizon": "T+096h",
+            "coordinates": "12.0°S, 134.0°E",
+            "wind_kmh": 28
+          },
+          {
+            "horizon": "T+120h",
+            "coordinates": "15.0°S, 136.0°E",
+            "wind_kmh": 80
+          }
+        ]
+      },
+      {
+        "designation": "SIO Pre-Genesis Watch",
+        "basin": "SIO",
+        "status": "PRE_GENESIS_WATCH",
+        "peak_wind_kmh": 105,
+        "wind_role": "Pre-Genesis Watch (Unclassified at T+0h • 5-Day Forecast Peak)",
+        "steps": [
+          {
+            "horizon": "T+048h",
+            "coordinates": "12.0°S, 127.0°E",
+            "wind_kmh": 73
+          },
+          {
+            "horizon": "T+072h",
+            "coordinates": "12.0°S, 130.0°E",
+            "wind_kmh": 105
+          },
+          {
+            "horizon": "T+096h",
+            "coordinates": "12.0°S, 131.0°E",
+            "wind_kmh": 93
+          }
+        ]
+      }
+    ]
+  },
+  "signature": {
+    "algorithm": "SHA-256",
+    "canonical_serialization": "UTF-8 JSON of payload with lexicographically sorted keys and compact separators (',', ':')",
+    "sha256": "1d42fcf081cb8a060ad3ef6f85e87960546e4f72618feb350a34b485c0bd5493",
+    "cycle_telemetry_anchor_sha256": "80a6e044e7014fdaeb00531536dd42955019ba2ec5d9e642f6682bbfc17b0b53"
+  },
+  "public_bulletin": "[GENESIS | CYCLE: 20261223_0000Z]\nHorizon: 120h | Global 0.25° Grid\n\n⚡ Calculated by Prometheus Dynamics GENESIS Atmospheric Intelligence using global atmospheric telemetry.\n\nGLOBAL 120H FORECAST OUTLOOK\n-------------------------------------------------------\n[SPAC]\n• Zita path\n  T+024h: 12.0°S, 148.0°W | 146 km/h\n  T+048h: 15.0°S, 149.0°W | 122 km/h\n  T+072h: 17.0°S, 148.0°W | 93 km/h\n  T+096h: 18.0°S, 148.0°W | 80 km/h\n\n• Undetected Target\n  T+096h: 16.0°S, 151.0°E | 82 km/h\n\n\n[SIO]\n• Undetected Target\n  T+024h: 14.0°S, 141.0°E | 66 km/h\n  T+096h: 12.0°S, 134.0°E | 28 km/h\n  T+120h: 15.0°S, 136.0°E | 80 km/h\n\n• Undetected Target\n  T+048h: 12.0°S, 127.0°E | 73 km/h\n  T+072h: 12.0°S, 130.0°E | 105 km/h\n  T+096h: 12.0°S, 131.0°E | 93 km/h\n\n*Note: Decaying structures and sub-critical systems (<80 km/h peak) are excluded from these reports.\n*Note: Genesis tracks upper-level fluid dynamic vorticity. Coordinates may present a slight offset from surface-level circulation centers due to vertical wind shear decoupling.\n\nSHA-256 Verification:\n80a6e044e7014fdaeb00531536dd42955019ba2ec5d9e642f6682bbfc17b0b53\n\n@NOAA @ECMWF @CopernicusECMWF @WMO @NWSNHC #WeatherAI #Meteorology #Cyclogenesis #DataProvenance #PrometheusDynamics"
+}

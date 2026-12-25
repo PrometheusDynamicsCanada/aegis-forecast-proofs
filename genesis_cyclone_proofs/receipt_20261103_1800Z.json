@@ -1,0 +1,59 @@
+{
+  "payload": {
+    "issuer": "Prometheus Dynamics — GENESIS Atmospheric Intelligence",
+    "schema_version": "1.0",
+    "cycle_id": "20261103_1800Z",
+    "issued_utc": "2026-11-03 18:02:11 UTC",
+    "previous_receipt_sha256": "29ff03cba6bdbb7ac16994e9d8fb8f69600a12bffbca363c299bf4f305ad4e49",
+    "horizon_hours": 120,
+    "summary": {
+      "tracked_systems_count": 2,
+      "max_velocity_kmh": 117
+    },
+    "forecast_systems": [
+      {
+        "designation": "Tracked System In-Fa",
+        "basin": "WPAC",
+        "status": "ACTIVE_TRACKED",
+        "peak_wind_kmh": 115,
+        "wind_role": "Active Tracked Cyclone (5-Day Forecast Trajectory)",
+        "steps": [
+          {
+            "horizon": "T+024h",
+            "coordinates": "24.0°N, 139.0°E",
+            "wind_kmh": 115
+          },
+          {
+            "horizon": "T+048h",
+            "coordinates": "27.0°N, 139.0°E",
+            "wind_kmh": 107
+          }
+        ]
+      },
+      {
+        "designation": "Murasu-26 (Dissipation Forecast)",
+        "basin": "NIO",
+        "status": "SHEAR_DISSIPATION_PROJECTED",
+        "observed_wind_kmh": 65,
+        "peak_wind_kmh": 55,
+        "wind_role": "Observed 65 km/h (Agency T+0h) • Forecast <63 km/h (Dissipating)",
+        "steps": [
+          {
+            "horizon": "T+000h",
+            "coordinates": "15.8°N, 80.2°E",
+            "observed_wind_kmh": 65,
+            "forecast_wind_kmh": 55,
+            "wind_kmh": 65
+          }
+        ]
+      }
+    ]
+  },
+  "signature": {
+    "algorithm": "SHA-256",
+    "canonical_serialization": "UTF-8 JSON of payload with lexicographically sorted keys and compact separators (',', ':')",
+    "sha256": "72d96e0380e0889da7d2bab49c5803310531326aa9ce41d5809f229e8d013b6d",
+    "cycle_telemetry_anchor_sha256": "1b7f974a3cecda6230cf6332924e19c7e2c3027353e9ff0c5be9b28a25563861"
+  },
+  "public_bulletin": "[GENESIS | CYCLE: 20261103_1800Z]\nHorizon: 120h | Global 0.25° Grid\n\n⚡ Calculated by Prometheus Dynamics GENESIS Atmospheric Intelligence using global atmospheric telemetry.\n\nGLOBAL 120H FORECAST OUTLOOK\n-------------------------------------------------------\n[WPAC]\n• In-Fa path\n  T+024h: 24.0°N, 139.0°E | 115 km/h\n  T+048h: 27.0°N, 139.0°E | 107 km/h\n\n\n[AGENCY DIVERGENCE: CONTRARIAN FORECAST]\n• NIO Murasu-26 (15.8°N, 80.2°E): Agency active tracking. Genesis projects sheer/dissipation.\n\n*Note: Decaying structures and sub-critical systems (<80 km/h peak) are excluded from these reports.\n*Note: Genesis tracks upper-level fluid dynamic vorticity. Coordinates may present a slight offset from surface-level circulation centers due to vertical wind shear decoupling.\n\nSHA-256 Verification:\n1b7f974a3cecda6230cf6332924e19c7e2c3027353e9ff0c5be9b28a25563861\n\n@NOAA @ECMWF @CopernicusECMWF @WMO @NWSNHC #WeatherAI #Meteorology #Cyclogenesis #DataProvenance #PrometheusDynamics"
+}

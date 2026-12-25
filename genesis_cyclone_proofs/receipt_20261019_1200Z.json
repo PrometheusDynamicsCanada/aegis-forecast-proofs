@@ -1,0 +1,165 @@
+{
+  "payload": {
+    "issuer": "Prometheus Dynamics — GENESIS Atmospheric Intelligence",
+    "schema_version": "1.0",
+    "cycle_id": "20261019_1200Z",
+    "issued_utc": "2026-10-19 12:02:14 UTC",
+    "previous_receipt_sha256": "9c2dc65274970b27ab22a530b3dcc3f16a6fd47b02e2a4a9346cf30e3451fd87",
+    "horizon_hours": 120,
+    "summary": {
+      "tracked_systems_count": 8,
+      "max_velocity_kmh": 197
+    },
+    "forecast_systems": [
+      {
+        "designation": "AL Pre-Genesis Watch",
+        "basin": "AL",
+        "status": "PRE_GENESIS_WATCH",
+        "peak_wind_kmh": 80,
+        "wind_role": "Pre-Genesis Watch (Unclassified at T+0h • 5-Day Forecast Peak)",
+        "steps": [
+          {
+            "horizon": "T+024h",
+            "coordinates": "35.0°N, 73.0°W",
+            "wind_kmh": 80
+          },
+          {
+            "horizon": "T+048h",
+            "coordinates": "35.0°N, 73.0°W",
+            "wind_kmh": 79
+          }
+        ]
+      },
+      {
+        "designation": "Tracked System Trudy",
+        "basin": "EPAC",
+        "status": "ACTIVE_TRACKED",
+        "peak_wind_kmh": 90,
+        "wind_role": "Active Tracked Cyclone (5-Day Forecast Trajectory)",
+        "steps": [
+          {
+            "horizon": "T+024h",
+            "coordinates": "20.0°N, 108.0°W",
+            "wind_kmh": 90
+          }
+        ]
+      },
+      {
+        "designation": "EPAC Pre-Genesis Watch",
+        "basin": "EPAC",
+        "status": "PRE_GENESIS_WATCH",
+        "peak_wind_kmh": 157,
+        "wind_role": "Pre-Genesis Watch (Unclassified at T+0h • 5-Day Forecast Peak)",
+        "steps": [
+          {
+            "horizon": "T+096h",
+            "coordinates": "8.0°N, 102.0°W",
+            "wind_kmh": 87
+          },
+          {
+            "horizon": "T+120h",
+            "coordinates": "12.0°N, 105.0°W",
+            "wind_kmh": 157
+          }
+        ]
+      },
+      {
+        "designation": "Tracked System Champi",
+        "basin": "WPAC",
+        "status": "ACTIVE_TRACKED",
+        "peak_wind_kmh": 197,
+        "wind_role": "Active Tracked Cyclone (5-Day Forecast Trajectory)",
+        "steps": [
+          {
+            "horizon": "T+024h",
+            "coordinates": "15.0°N, 138.0°E",
+            "wind_kmh": 197
+          },
+          {
+            "horizon": "T+048h",
+            "coordinates": "17.0°N, 134.0°E",
+            "wind_kmh": 187
+          },
+          {
+            "horizon": "T+072h",
+            "coordinates": "21.0°N, 126.0°E",
+            "wind_kmh": 172
+          },
+          {
+            "horizon": "T+096h",
+            "coordinates": "20.0°N, 125.0°E",
+            "wind_kmh": 178
+          },
+          {
+            "horizon": "T+120h",
+            "coordinates": "21.0°N, 121.0°E",
+            "wind_kmh": 137
+          }
+        ]
+      },
+      {
+        "designation": "WPAC Pre-Genesis Watch",
+        "basin": "WPAC",
+        "status": "PRE_GENESIS_WATCH",
+        "peak_wind_kmh": 79,
+        "wind_role": "Pre-Genesis Watch (Unclassified at T+0h • 5-Day Forecast Peak)",
+        "steps": [
+          {
+            "horizon": "T+072h",
+            "coordinates": "24.0°N, 120.0°E",
+            "wind_kmh": 79
+          }
+        ]
+      },
+      {
+        "designation": "Tracked System Wati",
+        "basin": "SPAC",
+        "status": "ACTIVE_TRACKED",
+        "peak_wind_kmh": 79,
+        "wind_role": "Active Tracked Cyclone (5-Day Forecast Trajectory)",
+        "steps": [
+          {
+            "horizon": "T+024h",
+            "coordinates": "21.0°S, 154.0°W",
+            "wind_kmh": 79
+          }
+        ]
+      },
+      {
+        "designation": "SPAC Pre-Genesis Watch",
+        "basin": "SPAC",
+        "status": "PRE_GENESIS_WATCH",
+        "peak_wind_kmh": 76,
+        "wind_role": "Pre-Genesis Watch (Unclassified at T+0h • 5-Day Forecast Peak)",
+        "steps": [
+          {
+            "horizon": "T+072h",
+            "coordinates": "31.0°S, 131.0°W",
+            "wind_kmh": 76
+          }
+        ]
+      },
+      {
+        "designation": "NIO Pre-Genesis Watch",
+        "basin": "NIO",
+        "status": "PRE_GENESIS_WATCH",
+        "peak_wind_kmh": 110,
+        "wind_role": "Pre-Genesis Watch (Unclassified at T+0h • 5-Day Forecast Peak)",
+        "steps": [
+          {
+            "horizon": "T+120h",
+            "coordinates": "14.0°N, 95.0°E",
+            "wind_kmh": 110
+          }
+        ]
+      }
+    ]
+  },
+  "signature": {
+    "algorithm": "SHA-256",
+    "canonical_serialization": "UTF-8 JSON of payload with lexicographically sorted keys and compact separators (',', ':')",
+    "sha256": "b5f96d13d3140cad85af643ba1e32427105eb0fc8f6615c89ee43e3a098f42ca",
+    "cycle_telemetry_anchor_sha256": "d8c48d00c552ce891f91bffb9fa6333cd5cee553faa143e166790d6d5c02fd66"
+  },
+  "public_bulletin": "[GENESIS | CYCLE: 20261019_1200Z]\nHorizon: 120h | Global 0.25° Grid\n\n⚡ Calculated by Prometheus Dynamics GENESIS Atmospheric Intelligence using global atmospheric telemetry.\n\nGLOBAL 120H FORECAST OUTLOOK\n-------------------------------------------------------\n[AL]\n• Undetected Target\n  T+024h: 35.0°N, 73.0°W | 80 km/h\n  T+048h: 35.0°N, 73.0°W | 79 km/h\n\n\n[EPAC]\n• Trudy path\n  T+024h: 20.0°N, 108.0°W | 90 km/h\n\n• Undetected Target\n  T+096h: 8.0°N, 102.0°W | 87 km/h\n  T+120h: 12.0°N, 105.0°W | 157 km/h\n\n\n[WPAC]\n• Champi path\n  T+024h: 15.0°N, 138.0°E | 197 km/h\n  T+048h: 17.0°N, 134.0°E | 187 km/h\n  T+072h: 21.0°N, 126.0°E | 172 km/h\n  T+096h: 20.0°N, 125.0°E | 178 km/h\n  T+120h: 21.0°N, 121.0°E | 137 km/h\n\n• Undetected Target\n  T+072h: 24.0°N, 120.0°E | 79 km/h\n\n\n[SPAC]\n• Wati path\n  T+024h: 21.0°S, 154.0°W | 79 km/h\n\n• Undetected Target\n  T+072h: 31.0°S, 131.0°W | 76 km/h\n\n\n[NIO]\n• Undetected Target\n  T+120h: 14.0°N, 95.0°E | 110 km/h\n\n*Note: Decaying structures and sub-critical systems (<80 km/h peak) are excluded from these reports.\n*Note: Genesis tracks upper-level fluid dynamic vorticity. Coordinates may present a slight offset from surface-level circulation centers due to vertical wind shear decoupling.\n\nSHA-256 Verification:\nd8c48d00c552ce891f91bffb9fa6333cd5cee553faa143e166790d6d5c02fd66\n\n@NOAA @ECMWF @CopernicusECMWF @WMO @NWSNHC #WeatherAI #Meteorology #Cyclogenesis #DataProvenance #PrometheusDynamics"
+}

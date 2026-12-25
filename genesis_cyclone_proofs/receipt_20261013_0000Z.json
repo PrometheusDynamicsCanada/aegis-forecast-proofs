@@ -1,0 +1,157 @@
+{
+  "payload": {
+    "issuer": "Prometheus Dynamics — GENESIS Atmospheric Intelligence",
+    "schema_version": "1.0",
+    "cycle_id": "20261013_0000Z",
+    "issued_utc": "2026-10-13 00:00:54 UTC",
+    "previous_receipt_sha256": "587c23ee78b806a1282a6123d4aa40e2f5aab993bfe05c0ede6350238b9f84a5",
+    "horizon_hours": 120,
+    "summary": {
+      "tracked_systems_count": 6,
+      "max_velocity_kmh": 168
+    },
+    "forecast_systems": [
+      {
+        "designation": "Tracked System Koguma",
+        "basin": "WPAC",
+        "status": "ACTIVE_TRACKED",
+        "peak_wind_kmh": 111,
+        "wind_role": "Active Tracked Cyclone (5-Day Forecast Trajectory)",
+        "steps": [
+          {
+            "horizon": "T+024h",
+            "coordinates": "34.0°N, 150.0°E",
+            "wind_kmh": 111
+          }
+        ]
+      },
+      {
+        "designation": "Tracked System Twentyeight",
+        "basin": "WPAC",
+        "status": "ACTIVE_TRACKED",
+        "peak_wind_kmh": 98,
+        "wind_role": "Active Tracked Cyclone (5-Day Forecast Trajectory)",
+        "steps": [
+          {
+            "horizon": "T+072h",
+            "coordinates": "12.0°N, 157.0°E",
+            "wind_kmh": 79
+          },
+          {
+            "horizon": "T+096h",
+            "coordinates": "12.0°N, 151.0°E",
+            "wind_kmh": 83
+          },
+          {
+            "horizon": "T+120h",
+            "coordinates": "13.0°N, 149.0°E",
+            "wind_kmh": 98
+          }
+        ]
+      },
+      {
+        "designation": "Tracked System Simon",
+        "basin": "EPAC",
+        "status": "ACTIVE_TRACKED",
+        "peak_wind_kmh": 104,
+        "wind_role": "Active Tracked Cyclone (5-Day Forecast Trajectory)",
+        "steps": [
+          {
+            "horizon": "T+024h",
+            "coordinates": "20.0°N, 107.0°W",
+            "wind_kmh": 104
+          },
+          {
+            "horizon": "T+048h",
+            "coordinates": "20.0°N, 108.0°W",
+            "wind_kmh": 90
+          },
+          {
+            "horizon": "T+072h",
+            "coordinates": "20.0°N, 108.0°W",
+            "wind_kmh": 88
+          },
+          {
+            "horizon": "T+096h",
+            "coordinates": "19.0°N, 108.0°W",
+            "wind_kmh": 76
+          }
+        ]
+      },
+      {
+        "designation": "Tracked System Simon",
+        "basin": "EPAC",
+        "status": "ACTIVE_TRACKED",
+        "peak_wind_kmh": 152,
+        "wind_role": "Active Tracked Cyclone (5-Day Forecast Trajectory)",
+        "steps": [
+          {
+            "horizon": "T+048h",
+            "coordinates": "11.0°N, 98.0°W",
+            "wind_kmh": 82
+          },
+          {
+            "horizon": "T+072h",
+            "coordinates": "13.0°N, 99.0°W",
+            "wind_kmh": 114
+          },
+          {
+            "horizon": "T+096h",
+            "coordinates": "14.0°N, 99.0°W",
+            "wind_kmh": 152
+          },
+          {
+            "horizon": "T+120h",
+            "coordinates": "15.0°N, 99.0°W",
+            "wind_kmh": 148
+          }
+        ]
+      },
+      {
+        "designation": "SIO Pre-Genesis Watch",
+        "basin": "SIO",
+        "status": "PRE_GENESIS_WATCH",
+        "peak_wind_kmh": 79,
+        "wind_role": "Pre-Genesis Watch (Unclassified at T+0h • 5-Day Forecast Peak)",
+        "steps": [
+          {
+            "horizon": "T+024h",
+            "coordinates": "32.0°S, 101.0°E",
+            "wind_kmh": 79
+          },
+          {
+            "horizon": "T+048h",
+            "coordinates": "34.0°S, 105.0°E",
+            "wind_kmh": 76
+          }
+        ]
+      },
+      {
+        "designation": "SPAC Pre-Genesis Watch",
+        "basin": "SPAC",
+        "status": "PRE_GENESIS_WATCH",
+        "peak_wind_kmh": 83,
+        "wind_role": "Pre-Genesis Watch (Unclassified at T+0h • 5-Day Forecast Peak)",
+        "steps": [
+          {
+            "horizon": "T+096h",
+            "coordinates": "10.0°S, 167.0°W",
+            "wind_kmh": 78
+          },
+          {
+            "horizon": "T+120h",
+            "coordinates": "10.0°S, 167.0°W",
+            "wind_kmh": 83
+          }
+        ]
+      }
+    ]
+  },
+  "signature": {
+    "algorithm": "SHA-256",
+    "canonical_serialization": "UTF-8 JSON of payload with lexicographically sorted keys and compact separators (',', ':')",
+    "sha256": "84ee791aef216fa343bcdf8097e6887902650fe24ac320af690e8948e1baf878",
+    "cycle_telemetry_anchor_sha256": "ade53a8abbd5af1086ffec82a1cd17ef480390b52360c4bb20594422579df043"
+  },
+  "public_bulletin": "[GENESIS | CYCLE: 20261013_0000Z]\nHorizon: 120h | Global 0.25° Grid\n\n⚡ Calculated by Prometheus Dynamics GENESIS Atmospheric Intelligence using global atmospheric telemetry.\n\nGLOBAL 120H FORECAST OUTLOOK\n-------------------------------------------------------\n[WPAC]\n• Koguma path\n  T+024h: 34.0°N, 150.0°E | 111 km/h\n\n• Twentyeight path\n  T+072h: 12.0°N, 157.0°E | 79 km/h\n  T+096h: 12.0°N, 151.0°E | 83 km/h\n  T+120h: 13.0°N, 149.0°E | 98 km/h\n\n\n[EPAC]\n• Simon path\n  T+024h: 20.0°N, 107.0°W | 104 km/h\n  T+048h: 20.0°N, 108.0°W | 90 km/h\n  T+072h: 20.0°N, 108.0°W | 88 km/h\n  T+096h: 19.0°N, 108.0°W | 76 km/h\n\n• Simon path\n  T+048h: 11.0°N, 98.0°W | 82 km/h\n  T+072h: 13.0°N, 99.0°W | 114 km/h\n  T+096h: 14.0°N, 99.0°W | 152 km/h\n  T+120h: 15.0°N, 99.0°W | 148 km/h\n\n\n[SIO]\n• Undetected Target\n  T+024h: 32.0°S, 101.0°E | 79 km/h\n  T+048h: 34.0°S, 105.0°E | 76 km/h\n\n\n[SPAC]\n• Undetected Target\n  T+096h: 10.0°S, 167.0°W | 78 km/h\n  T+120h: 10.0°S, 167.0°W | 83 km/h\n\n*Note: Decaying structures and sub-critical systems (<80 km/h peak) are excluded from these reports.\n*Note: Genesis tracks upper-level fluid dynamic vorticity. Coordinates may present a slight offset from surface-level circulation centers due to vertical wind shear decoupling.\n\nSHA-256 Verification:\nade53a8abbd5af1086ffec82a1cd17ef480390b52360c4bb20594422579df043\n\n@NOAA @ECMWF @CopernicusECMWF @WMO @NWSNHC #WeatherAI #Meteorology #Cyclogenesis #DataProvenance #PrometheusDynamics"
+}

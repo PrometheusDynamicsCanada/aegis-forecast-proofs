@@ -1,0 +1,47 @@
+{
+  "payload": {
+    "issuer": "Prometheus Dynamics — GENESIS Atmospheric Intelligence",
+    "schema_version": "1.0",
+    "cycle_id": "20261224_0600Z",
+    "issued_utc": "2026-12-24 06:02:45 UTC",
+    "previous_receipt_sha256": "0125c9e6b895019698160c32be7c4d34e153dc6ae70e9914b55111a68712b7e7",
+    "horizon_hours": 120,
+    "summary": {
+      "tracked_systems_count": 1,
+      "max_velocity_kmh": 147
+    },
+    "forecast_systems": [
+      {
+        "designation": "Tracked System Zita",
+        "basin": "SPAC",
+        "status": "ACTIVE_TRACKED",
+        "peak_wind_kmh": 145,
+        "wind_role": "Active Tracked Cyclone (5-Day Forecast Trajectory)",
+        "steps": [
+          {
+            "horizon": "T+024h",
+            "coordinates": "14.0°S, 149.0°W",
+            "wind_kmh": 145
+          },
+          {
+            "horizon": "T+048h",
+            "coordinates": "16.0°S, 148.0°W",
+            "wind_kmh": 94
+          },
+          {
+            "horizon": "T+072h",
+            "coordinates": "18.0°S, 147.0°W",
+            "wind_kmh": 72
+          }
+        ]
+      }
+    ]
+  },
+  "signature": {
+    "algorithm": "SHA-256",
+    "canonical_serialization": "UTF-8 JSON of payload with lexicographically sorted keys and compact separators (',', ':')",
+    "sha256": "0f890d18ef386626adcfe0580b4728baee9bc41c71e9cad3f5fce74d6b1ea0e3",
+    "cycle_telemetry_anchor_sha256": "eb1a88dbb8f780a43f85536bdf56252abf63597697f81e84f38bde762cb6b7e2"
+  },
+  "public_bulletin": "[GENESIS | CYCLE: 20261224_0600Z]\nHorizon: 120h | Global 0.25° Grid\n\n⚡ Calculated by Prometheus Dynamics GENESIS Atmospheric Intelligence using global atmospheric telemetry.\n\nGLOBAL 120H FORECAST OUTLOOK\n-------------------------------------------------------\n[SPAC]\n• Zita path\n  T+024h: 14.0°S, 149.0°W | 145 km/h\n  T+048h: 16.0°S, 148.0°W | 94 km/h\n  T+072h: 18.0°S, 147.0°W | 72 km/h\n\n*Note: Decaying structures and sub-critical systems (<80 km/h peak) are excluded from these reports.\n*Note: Genesis tracks upper-level fluid dynamic vorticity. Coordinates may present a slight offset from surface-level circulation centers due to vertical wind shear decoupling.\n\nSHA-256 Verification:\neb1a88dbb8f780a43f85536bdf56252abf63597697f81e84f38bde762cb6b7e2\n\n@NOAA @ECMWF @CopernicusECMWF @WMO @NWSNHC #WeatherAI #Meteorology #Cyclogenesis #DataProvenance #PrometheusDynamics"
+}

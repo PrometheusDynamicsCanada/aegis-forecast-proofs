@@ -1,0 +1,105 @@
+{
+  "payload": {
+    "issuer": "Prometheus Dynamics — GENESIS Atmospheric Intelligence",
+    "schema_version": "1.0",
+    "cycle_id": "20261114_0000Z",
+    "issued_utc": "2026-11-14 00:02:26 UTC",
+    "previous_receipt_sha256": "1770475f147e9dd24296bfb777ca092e38df566976ffbc15f0644a178bc5c900",
+    "horizon_hours": 120,
+    "summary": {
+      "tracked_systems_count": 3,
+      "max_velocity_kmh": 181
+    },
+    "forecast_systems": [
+      {
+        "designation": "SPAC Pre-Genesis Watch",
+        "basin": "SPAC",
+        "status": "PRE_GENESIS_WATCH",
+        "peak_wind_kmh": 181,
+        "wind_role": "Pre-Genesis Watch (Unclassified at T+0h • 5-Day Forecast Peak)",
+        "steps": [
+          {
+            "horizon": "T+024h",
+            "coordinates": "8.0°S, 159.0°W",
+            "wind_kmh": 94
+          },
+          {
+            "horizon": "T+048h",
+            "coordinates": "9.0°S, 160.0°W",
+            "wind_kmh": 132
+          },
+          {
+            "horizon": "T+072h",
+            "coordinates": "10.0°S, 163.0°W",
+            "wind_kmh": 148
+          },
+          {
+            "horizon": "T+096h",
+            "coordinates": "11.0°S, 166.0°W",
+            "wind_kmh": 172
+          },
+          {
+            "horizon": "T+120h",
+            "coordinates": "10.0°S, 166.0°W",
+            "wind_kmh": 181
+          }
+        ]
+      },
+      {
+        "designation": "NIO Pre-Genesis Watch",
+        "basin": "NIO",
+        "status": "PRE_GENESIS_WATCH",
+        "peak_wind_kmh": 148,
+        "wind_role": "Pre-Genesis Watch (Unclassified at T+0h • 5-Day Forecast Peak)",
+        "steps": [
+          {
+            "horizon": "T+048h",
+            "coordinates": "10.0°N, 88.0°E",
+            "wind_kmh": 92
+          },
+          {
+            "horizon": "T+072h",
+            "coordinates": "12.0°N, 87.0°E",
+            "wind_kmh": 128
+          },
+          {
+            "horizon": "T+096h",
+            "coordinates": "12.0°N, 87.0°E",
+            "wind_kmh": 148
+          },
+          {
+            "horizon": "T+120h",
+            "coordinates": "14.0°N, 86.0°E",
+            "wind_kmh": 135
+          }
+        ]
+      },
+      {
+        "designation": "SIO Pre-Genesis Watch",
+        "basin": "SIO",
+        "status": "PRE_GENESIS_WATCH",
+        "peak_wind_kmh": 89,
+        "wind_role": "Pre-Genesis Watch (Unclassified at T+0h • 5-Day Forecast Peak)",
+        "steps": [
+          {
+            "horizon": "T+096h",
+            "coordinates": "6.0°S, 87.0°E",
+            "wind_kmh": 89
+          },
+          {
+            "horizon": "T+120h",
+            "coordinates": "6.0°S, 87.0°E",
+            "wind_kmh": 86
+          }
+        ]
+      }
+    ]
+  },
+  "signature": {
+    "algorithm": "SHA-256",
+    "canonical_serialization": "UTF-8 JSON of payload with lexicographically sorted keys and compact separators (',', ':')",
+    "sha256": "5cf8c916db78c13a232330967a58037b41ba79452e17820845ed383029b2848b",
+    "cycle_telemetry_anchor_sha256": "434932a4d9a588b6bcf492ebb06fcf28ecda38317ebb573d0396341de9a72ebe"
+  },
+  "public_bulletin": "[GENESIS | CYCLE: 20261114_0000Z]\nHorizon: 120h | Global 0.25° Grid\n\n⚡ Calculated by Prometheus Dynamics GENESIS Atmospheric Intelligence using global atmospheric telemetry.\n\nGLOBAL 120H FORECAST OUTLOOK\n-------------------------------------------------------\n[SPAC]\n• Undetected Target\n  T+024h: 8.0°S, 159.0°W | 94 km/h\n  T+048h: 9.0°S, 160.0°W | 132 km/h\n  T+072h: 10.0°S, 163.0°W | 148 km/h\n  T+096h: 11.0°S, 166.0°W | 172 km/h\n  T+120h: 10.0°S, 166.0°W | 181 km/h\n\n\n[NIO]\n• Undetected Target\n  T+048h: 10.0°N, 88.0°E | 92 km/h\n  T+072h: 12.0°N, 87.0°E | 128 km/h\n  T+096h: 12.0°N, 87.0°E | 148 km/h\n  T+120h: 14.0°N, 86.0°E | 135 km/h\n\n\n[SIO]\n• Undetected Target\n  T+096h: 6.0°S, 87.0°E | 89 km/h\n  T+120h: 6.0°S, 87.0°E | 86 km/h\n\n*Note: Decaying structures and sub-critical systems (<80 km/h peak) are excluded from these reports.\n*Note: Genesis tracks upper-level fluid dynamic vorticity. Coordinates may present a slight offset from surface-level circulation centers due to vertical wind shear decoupling.\n\nSHA-256 Verification:\n434932a4d9a588b6bcf492ebb06fcf28ecda38317ebb573d0396341de9a72ebe\n\n@NOAA @ECMWF @CopernicusECMWF @WMO @NWSNHC #WeatherAI #Meteorology #Cyclogenesis #DataProvenance #PrometheusDynamics"
+}

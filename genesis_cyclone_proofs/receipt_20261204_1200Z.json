@@ -1,0 +1,76 @@
+{
+  "payload": {
+    "issuer": "Prometheus Dynamics — GENESIS Atmospheric Intelligence",
+    "schema_version": "1.0",
+    "cycle_id": "20261204_1200Z",
+    "issued_utc": "2026-12-04 12:04:54 UTC",
+    "previous_receipt_sha256": "8f9305d8000f540caa465f90dda6c8a4c6a3dab9f0065a84b2c5fbadcc7d3a7e",
+    "horizon_hours": 120,
+    "summary": {
+      "tracked_systems_count": 2,
+      "max_velocity_kmh": 226
+    },
+    "forecast_systems": [
+      {
+        "designation": "Tracked System Bertrand",
+        "basin": "SIO",
+        "status": "ACTIVE_TRACKED",
+        "peak_wind_kmh": 226,
+        "wind_role": "Active Tracked Cyclone (5-Day Forecast Trajectory)",
+        "steps": [
+          {
+            "horizon": "T+024h",
+            "coordinates": "5.0°S, 88.0°E",
+            "wind_kmh": 186
+          },
+          {
+            "horizon": "T+048h",
+            "coordinates": "6.0°S, 84.0°E",
+            "wind_kmh": 173
+          },
+          {
+            "horizon": "T+072h",
+            "coordinates": "7.0°S, 82.0°E",
+            "wind_kmh": 209
+          },
+          {
+            "horizon": "T+096h",
+            "coordinates": "7.0°S, 82.0°E",
+            "wind_kmh": 226
+          },
+          {
+            "horizon": "T+120h",
+            "coordinates": "8.0°S, 79.0°E",
+            "wind_kmh": 209
+          }
+        ]
+      },
+      {
+        "designation": "Tracked System Xavier",
+        "basin": "SPAC",
+        "status": "ACTIVE_TRACKED",
+        "peak_wind_kmh": 91,
+        "wind_role": "Active Tracked Cyclone (5-Day Forecast Trajectory)",
+        "steps": [
+          {
+            "horizon": "T+024h",
+            "coordinates": "11.0°S, 173.0°E",
+            "wind_kmh": 91
+          },
+          {
+            "horizon": "T+048h",
+            "coordinates": "12.0°S, 169.0°E",
+            "wind_kmh": 76
+          }
+        ]
+      }
+    ]
+  },
+  "signature": {
+    "algorithm": "SHA-256",
+    "canonical_serialization": "UTF-8 JSON of payload with lexicographically sorted keys and compact separators (',', ':')",
+    "sha256": "016d98ea2408b776e8ea69b8a0c3a3f3a7145cb03be409bc4bd7a701ed5dd5fa",
+    "cycle_telemetry_anchor_sha256": "78ddf8b16d048065246d951794a2d4efa7095da97fe219a99ed8ae4ff85658f0"
+  },
+  "public_bulletin": "[GENESIS | CYCLE: 20261204_1200Z]\nHorizon: 120h | Global 0.25° Grid\n\n⚡ Calculated by Prometheus Dynamics GENESIS Atmospheric Intelligence using global atmospheric telemetry.\n\nGLOBAL 120H FORECAST OUTLOOK\n-------------------------------------------------------\n[SIO]\n• Bertrand path\n  T+024h: 5.0°S, 88.0°E | 186 km/h\n  T+048h: 6.0°S, 84.0°E | 173 km/h\n  T+072h: 7.0°S, 82.0°E | 209 km/h\n  T+096h: 7.0°S, 82.0°E | 226 km/h\n  T+120h: 8.0°S, 79.0°E | 209 km/h\n\n\n[SPAC]\n• Xavier path\n  T+024h: 11.0°S, 173.0°E | 91 km/h\n  T+048h: 12.0°S, 169.0°E | 76 km/h\n\n*Note: Decaying structures and sub-critical systems (<80 km/h peak) are excluded from these reports.\n*Note: Genesis tracks upper-level fluid dynamic vorticity. Coordinates may present a slight offset from surface-level circulation centers due to vertical wind shear decoupling.\n\nSHA-256 Verification:\n78ddf8b16d048065246d951794a2d4efa7095da97fe219a99ed8ae4ff85658f0\n\n@NOAA @ECMWF @CopernicusECMWF @WMO @NWSNHC #WeatherAI #Meteorology #Cyclogenesis #DataProvenance #PrometheusDynamics"
+}

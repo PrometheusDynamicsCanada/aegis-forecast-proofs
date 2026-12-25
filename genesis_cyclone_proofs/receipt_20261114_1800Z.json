@@ -1,0 +1,86 @@
+{
+  "payload": {
+    "issuer": "Prometheus Dynamics — GENESIS Atmospheric Intelligence",
+    "schema_version": "1.0",
+    "cycle_id": "20261114_1800Z",
+    "issued_utc": "2026-11-14 18:02:26 UTC",
+    "previous_receipt_sha256": "d66b3411b9880031af7fe5b9e8f53ab6cee12e225ef249ae61917a3fed0bf58c",
+    "horizon_hours": 120,
+    "summary": {
+      "tracked_systems_count": 2,
+      "max_velocity_kmh": 146
+    },
+    "forecast_systems": [
+      {
+        "designation": "SPAC Pre-Genesis Watch",
+        "basin": "SPAC",
+        "status": "PRE_GENESIS_WATCH",
+        "peak_wind_kmh": 146,
+        "wind_role": "Pre-Genesis Watch (Unclassified at T+0h • 5-Day Forecast Peak)",
+        "steps": [
+          {
+            "horizon": "T+024h",
+            "coordinates": "9.0°S, 159.0°W",
+            "wind_kmh": 86
+          },
+          {
+            "horizon": "T+048h",
+            "coordinates": "10.0°S, 161.0°W",
+            "wind_kmh": 99
+          },
+          {
+            "horizon": "T+072h",
+            "coordinates": "10.0°S, 163.0°W",
+            "wind_kmh": 113
+          },
+          {
+            "horizon": "T+096h",
+            "coordinates": "12.0°S, 164.0°W",
+            "wind_kmh": 146
+          },
+          {
+            "horizon": "T+120h",
+            "coordinates": "12.0°S, 166.0°W",
+            "wind_kmh": 135
+          }
+        ]
+      },
+      {
+        "designation": "NIO Pre-Genesis Watch",
+        "basin": "NIO",
+        "status": "PRE_GENESIS_WATCH",
+        "peak_wind_kmh": 119,
+        "wind_role": "Pre-Genesis Watch (Unclassified at T+0h • 5-Day Forecast Peak)",
+        "steps": [
+          {
+            "horizon": "T+048h",
+            "coordinates": "12.0°N, 86.0°E",
+            "wind_kmh": 115
+          },
+          {
+            "horizon": "T+072h",
+            "coordinates": "12.0°N, 86.0°E",
+            "wind_kmh": 119
+          },
+          {
+            "horizon": "T+096h",
+            "coordinates": "13.0°N, 87.0°E",
+            "wind_kmh": 101
+          },
+          {
+            "horizon": "T+120h",
+            "coordinates": "14.0°N, 85.0°E",
+            "wind_kmh": 112
+          }
+        ]
+      }
+    ]
+  },
+  "signature": {
+    "algorithm": "SHA-256",
+    "canonical_serialization": "UTF-8 JSON of payload with lexicographically sorted keys and compact separators (',', ':')",
+    "sha256": "a0672e33a98bef36f9e524fcf0c755c1712e5123a4cf83c3ad3acf98c5b4381b",
+    "cycle_telemetry_anchor_sha256": "f351262be65071a73b87e9babaeb16dec624d914082429c9d9870dfa6dcebf2a"
+  },
+  "public_bulletin": "[GENESIS | CYCLE: 20261114_1800Z]\nHorizon: 120h | Global 0.25° Grid\n\n⚡ Calculated by Prometheus Dynamics GENESIS Atmospheric Intelligence using global atmospheric telemetry.\n\nGLOBAL 120H FORECAST OUTLOOK\n-------------------------------------------------------\n[SPAC]\n• Undetected Target\n  T+024h: 9.0°S, 159.0°W | 86 km/h\n  T+048h: 10.0°S, 161.0°W | 99 km/h\n  T+072h: 10.0°S, 163.0°W | 113 km/h\n  T+096h: 12.0°S, 164.0°W | 146 km/h\n  T+120h: 12.0°S, 166.0°W | 135 km/h\n\n\n[NIO]\n• Undetected Target\n  T+048h: 12.0°N, 86.0°E | 115 km/h\n  T+072h: 12.0°N, 86.0°E | 119 km/h\n  T+096h: 13.0°N, 87.0°E | 101 km/h\n  T+120h: 14.0°N, 85.0°E | 112 km/h\n\n*Note: Decaying structures and sub-critical systems (<80 km/h peak) are excluded from these reports.\n*Note: Genesis tracks upper-level fluid dynamic vorticity. Coordinates may present a slight offset from surface-level circulation centers due to vertical wind shear decoupling.\n\nSHA-256 Verification:\nf351262be65071a73b87e9babaeb16dec624d914082429c9d9870dfa6dcebf2a\n\n@NOAA @ECMWF @CopernicusECMWF @WMO @NWSNHC #WeatherAI #Meteorology #Cyclogenesis #DataProvenance #PrometheusDynamics"
+}

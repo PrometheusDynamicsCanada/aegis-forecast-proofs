@@ -1,0 +1,133 @@
+{
+  "payload": {
+    "issuer": "Prometheus Dynamics — GENESIS Atmospheric Intelligence",
+    "schema_version": "1.0",
+    "cycle_id": "20261108_1200Z",
+    "issued_utc": "2026-11-08 12:02:24 UTC",
+    "previous_receipt_sha256": "75e214fbec0068479e8102f490009511e9a10276b56dd6a01484ff73a9ce058f",
+    "horizon_hours": 120,
+    "summary": {
+      "tracked_systems_count": 5,
+      "max_velocity_kmh": 186
+    },
+    "forecast_systems": [
+      {
+        "designation": "Tracked System Cempaka",
+        "basin": "WPAC",
+        "status": "ACTIVE_TRACKED",
+        "peak_wind_kmh": 186,
+        "wind_role": "Active Tracked Cyclone (5-Day Forecast Trajectory)",
+        "steps": [
+          {
+            "horizon": "T+024h",
+            "coordinates": "23.0°N, 135.0°E",
+            "wind_kmh": 186
+          },
+          {
+            "horizon": "T+048h",
+            "coordinates": "23.0°N, 135.0°E",
+            "wind_kmh": 168
+          },
+          {
+            "horizon": "T+072h",
+            "coordinates": "23.0°N, 138.0°E",
+            "wind_kmh": 155
+          },
+          {
+            "horizon": "T+096h",
+            "coordinates": "23.0°N, 143.0°E",
+            "wind_kmh": 121
+          }
+        ]
+      },
+      {
+        "designation": "Tracked System Pena",
+        "basin": "EPAC",
+        "status": "ACTIVE_TRACKED",
+        "peak_wind_kmh": 119,
+        "wind_role": "Active Tracked Cyclone (5-Day Forecast Trajectory)",
+        "steps": [
+          {
+            "horizon": "T+024h",
+            "coordinates": "12.0°N, 155.0°W",
+            "wind_kmh": 119
+          },
+          {
+            "horizon": "T+048h",
+            "coordinates": "12.0°N, 162.0°W",
+            "wind_kmh": 92
+          },
+          {
+            "horizon": "T+072h",
+            "coordinates": "12.0°N, 166.0°W",
+            "wind_kmh": 102
+          },
+          {
+            "horizon": "T+096h",
+            "coordinates": "12.0°N, 172.0°W",
+            "wind_kmh": 102
+          },
+          {
+            "horizon": "T+120h",
+            "coordinates": "14.0°N, 178.0°W",
+            "wind_kmh": 87
+          }
+        ]
+      },
+      {
+        "designation": "EPAC Pre-Genesis Watch",
+        "basin": "EPAC",
+        "status": "PRE_GENESIS_WATCH",
+        "peak_wind_kmh": 73,
+        "wind_role": "Pre-Genesis Watch (Unclassified at T+0h • 5-Day Forecast Peak)",
+        "steps": [
+          {
+            "horizon": "T+024h",
+            "coordinates": "11.0°N, 89.0°W",
+            "wind_kmh": 73
+          }
+        ]
+      },
+      {
+        "designation": "Tracked System Three",
+        "basin": "SIO",
+        "status": "ACTIVE_TRACKED",
+        "peak_wind_kmh": 91,
+        "wind_role": "Active Tracked Cyclone (5-Day Forecast Trajectory)",
+        "steps": [
+          {
+            "horizon": "T+024h",
+            "coordinates": "12.0°S, 51.0°E",
+            "wind_kmh": 91
+          }
+        ]
+      },
+      {
+        "designation": "NIO Pre-Genesis Watch",
+        "basin": "NIO",
+        "status": "PRE_GENESIS_WATCH",
+        "peak_wind_kmh": 102,
+        "wind_role": "Pre-Genesis Watch (Unclassified at T+0h • 5-Day Forecast Peak)",
+        "steps": [
+          {
+            "horizon": "T+096h",
+            "coordinates": "6.0°N, 73.0°E",
+            "wind_kmh": 86
+          },
+          {
+            "horizon": "T+120h",
+            "coordinates": "7.0°N, 74.0°E",
+            "wind_kmh": 102
+          }
+        ]
+      }
+    ]
+  },
+  "signature": {
+    "algorithm": "SHA-256",
+    "canonical_serialization": "UTF-8 JSON of payload with lexicographically sorted keys and compact separators (',', ':')",
+    "sha256": "7efa17fa63ea269890104632639ec40d93fa0697f1badfcf5c72f549a020175d",
+    "cycle_telemetry_anchor_sha256": "c929b47a86fa6de10dd06dc957fe5726461f9e74b2f2c1730528d8381d855d88"
+  },
+  "public_bulletin": "[GENESIS | CYCLE: 20261108_1200Z]\nHorizon: 120h | Global 0.25° Grid\n\n⚡ Calculated by Prometheus Dynamics GENESIS Atmospheric Intelligence using global atmospheric telemetry.\n\nGLOBAL 120H FORECAST OUTLOOK\n-------------------------------------------------------\n[WPAC]\n• Cempaka path\n  T+024h: 23.0°N, 135.0°E | 186 km/h\n  T+048h: 23.0°N, 135.0°E | 168 km/h\n  T+072h: 23.0°N, 138.0°E | 155 km/h\n  T+096h: 23.0°N, 143.0°E | 121 km/h\n\n\n[EPAC]\n• Pena path\n  T+024h: 12.0°N, 155.0°W | 119 km/h\n  T+048h: 12.0°N, 162.0°W | 92 km/h\n  T+072h: 12.0°N, 166.0°W | 102 km/h\n  T+096h: 12.0°N, 172.0°W | 102 km/h\n  T+120h: 14.0°N, 178.0°W | 87 km/h\n\n• Undetected Target\n  T+024h: 11.0°N, 89.0°W | 73 km/h\n\n\n[SIO]\n• Three path\n  T+024h: 12.0°S, 51.0°E | 91 km/h\n\n\n[NIO]\n• Undetected Target\n  T+096h: 6.0°N, 73.0°E | 86 km/h\n  T+120h: 7.0°N, 74.0°E | 102 km/h\n\n*Note: Decaying structures and sub-critical systems (<80 km/h peak) are excluded from these reports.\n*Note: Genesis tracks upper-level fluid dynamic vorticity. Coordinates may present a slight offset from surface-level circulation centers due to vertical wind shear decoupling.\n\nSHA-256 Verification:\nc929b47a86fa6de10dd06dc957fe5726461f9e74b2f2c1730528d8381d855d88\n\n@NOAA @ECMWF @CopernicusECMWF @WMO @NWSNHC #WeatherAI #Meteorology #Cyclogenesis #DataProvenance #PrometheusDynamics"
+}

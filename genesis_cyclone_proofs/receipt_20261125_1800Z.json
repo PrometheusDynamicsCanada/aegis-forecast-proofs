@@ -1,0 +1,56 @@
+{
+  "payload": {
+    "issuer": "Prometheus Dynamics — GENESIS Atmospheric Intelligence",
+    "schema_version": "1.0",
+    "cycle_id": "20261125_1800Z",
+    "issued_utc": "2026-11-25 18:02:34 UTC",
+    "previous_receipt_sha256": "16fb2ad071d30b2f2a0114c5871cba37b71c2c9d17fadb66f9023ca16027989c",
+    "horizon_hours": 120,
+    "summary": {
+      "tracked_systems_count": 2,
+      "max_velocity_kmh": 115
+    },
+    "forecast_systems": [
+      {
+        "designation": "CPAC Pre-Genesis Watch",
+        "basin": "CPAC",
+        "status": "PRE_GENESIS_WATCH",
+        "peak_wind_kmh": 115,
+        "wind_role": "Pre-Genesis Watch (Unclassified at T+0h • 5-Day Forecast Peak)",
+        "steps": [
+          {
+            "horizon": "T+048h",
+            "coordinates": "30.0°N, 151.0°W",
+            "wind_kmh": 115
+          },
+          {
+            "horizon": "T+072h",
+            "coordinates": "31.0°N, 151.0°W",
+            "wind_kmh": 76
+          }
+        ]
+      },
+      {
+        "designation": "WPAC Pre-Genesis Watch",
+        "basin": "WPAC",
+        "status": "PRE_GENESIS_WATCH",
+        "peak_wind_kmh": 91,
+        "wind_role": "Pre-Genesis Watch (Unclassified at T+0h • 5-Day Forecast Peak)",
+        "steps": [
+          {
+            "horizon": "T+120h",
+            "coordinates": "9.0°N, 102.0°E",
+            "wind_kmh": 91
+          }
+        ]
+      }
+    ]
+  },
+  "signature": {
+    "algorithm": "SHA-256",
+    "canonical_serialization": "UTF-8 JSON of payload with lexicographically sorted keys and compact separators (',', ':')",
+    "sha256": "3c6ff743d80f385059fcb2ba71cdbf32e41a42ddfedd7b43f560a85a13d68d45",
+    "cycle_telemetry_anchor_sha256": "5f63056f22e7b6a52f5ceed155c3778c06fc202ba50e8b0fc5b1171d6efc68b9"
+  },
+  "public_bulletin": "[GENESIS | CYCLE: 20261125_1800Z]\nHorizon: 120h | Global 0.25° Grid\n\n⚡ Calculated by Prometheus Dynamics GENESIS Atmospheric Intelligence using global atmospheric telemetry.\n\nGLOBAL 120H FORECAST OUTLOOK\n-------------------------------------------------------\n[CPAC]\n• Undetected Target\n  T+048h: 30.0°N, 151.0°W | 115 km/h\n  T+072h: 31.0°N, 151.0°W | 76 km/h\n\n\n[WPAC]\n• Undetected Target\n  T+120h: 9.0°N, 102.0°E | 91 km/h\n\n*Note: Decaying structures and sub-critical systems (<80 km/h peak) are excluded from these reports.\n*Note: Genesis tracks upper-level fluid dynamic vorticity. Coordinates may present a slight offset from surface-level circulation centers due to vertical wind shear decoupling.\n\nSHA-256 Verification:\n5f63056f22e7b6a52f5ceed155c3778c06fc202ba50e8b0fc5b1171d6efc68b9\n\n@NOAA @ECMWF @CopernicusECMWF @WMO @NWSNHC #WeatherAI #Meteorology #Cyclogenesis #DataProvenance #PrometheusDynamics"
+}

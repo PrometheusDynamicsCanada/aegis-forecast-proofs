@@ -1,0 +1,22 @@
+{
+  "payload": {
+    "issuer": "Prometheus Dynamics — GENESIS Atmospheric Intelligence",
+    "schema_version": "1.0",
+    "cycle_id": "20261007_1100Z",
+    "issued_utc": "2026-10-07 11:36:15 UTC",
+    "previous_receipt_sha256": "3515431d58d4a7d5f460a8f6ed2f6f46e475dedc6c0c265fc6f00f54419c04f1",
+    "horizon_hours": 120,
+    "summary": {
+      "tracked_systems_count": 0,
+      "max_velocity_kmh": 163
+    },
+    "forecast_systems": []
+  },
+  "signature": {
+    "algorithm": "SHA-256",
+    "canonical_serialization": "UTF-8 JSON of payload with lexicographically sorted keys and compact separators (',', ':')",
+    "sha256": "fed481a93866b971fd5729dcc64e449c9ff040c5ef0767261f97a0a0507c37bc",
+    "cycle_telemetry_anchor_sha256": "451a9a9084a4eb430748e13bac13ff01a0c1d97b1ef0d353a23a52ad1a1a6e6d"
+  },
+  "public_bulletin": ""
+}

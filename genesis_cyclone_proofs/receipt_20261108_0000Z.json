@@ -1,0 +1,105 @@
+{
+  "payload": {
+    "issuer": "Prometheus Dynamics — GENESIS Atmospheric Intelligence",
+    "schema_version": "1.0",
+    "cycle_id": "20261108_0000Z",
+    "issued_utc": "2026-11-08 00:02:10 UTC",
+    "previous_receipt_sha256": "f627fcee51d49de2f8285d38af7df02345d3029a7cd47c20771e27522a2d0386",
+    "horizon_hours": 120,
+    "summary": {
+      "tracked_systems_count": 3,
+      "max_velocity_kmh": 190
+    },
+    "forecast_systems": [
+      {
+        "designation": "Tracked System Cempaka",
+        "basin": "WPAC",
+        "status": "ACTIVE_TRACKED",
+        "peak_wind_kmh": 190,
+        "wind_role": "Active Tracked Cyclone (5-Day Forecast Trajectory)",
+        "steps": [
+          {
+            "horizon": "T+024h",
+            "coordinates": "22.0°N, 137.0°E",
+            "wind_kmh": 158
+          },
+          {
+            "horizon": "T+048h",
+            "coordinates": "23.0°N, 134.0°E",
+            "wind_kmh": 190
+          },
+          {
+            "horizon": "T+072h",
+            "coordinates": "23.0°N, 136.0°E",
+            "wind_kmh": 175
+          },
+          {
+            "horizon": "T+096h",
+            "coordinates": "23.0°N, 139.0°E",
+            "wind_kmh": 137
+          },
+          {
+            "horizon": "T+120h",
+            "coordinates": "23.0°N, 141.0°E",
+            "wind_kmh": 104
+          }
+        ]
+      },
+      {
+        "designation": "Tracked System Pena",
+        "basin": "EPAC",
+        "status": "ACTIVE_TRACKED",
+        "peak_wind_kmh": 117,
+        "wind_role": "Active Tracked Cyclone (5-Day Forecast Trajectory)",
+        "steps": [
+          {
+            "horizon": "T+024h",
+            "coordinates": "11.0°N, 155.0°W",
+            "wind_kmh": 117
+          },
+          {
+            "horizon": "T+048h",
+            "coordinates": "12.0°N, 162.0°W",
+            "wind_kmh": 99
+          },
+          {
+            "horizon": "T+072h",
+            "coordinates": "10.0°N, 167.0°W",
+            "wind_kmh": 89
+          },
+          {
+            "horizon": "T+096h",
+            "coordinates": "10.0°N, 169.0°W",
+            "wind_kmh": 109
+          },
+          {
+            "horizon": "T+120h",
+            "coordinates": "11.0°N, 173.0°W",
+            "wind_kmh": 92
+          }
+        ]
+      },
+      {
+        "designation": "Tracked System Three",
+        "basin": "SIO",
+        "status": "ACTIVE_TRACKED",
+        "peak_wind_kmh": 84,
+        "wind_role": "Active Tracked Cyclone (5-Day Forecast Trajectory)",
+        "steps": [
+          {
+            "horizon": "T+024h",
+            "coordinates": "13.0°S, 52.0°E",
+            "wind_kmh": 84
+          }
+        ]
+      }
+    ]
+  },
+  "signature": {
+    "algorithm": "SHA-256",
+    "canonical_serialization": "UTF-8 JSON of payload with lexicographically sorted keys and compact separators (',', ':')",
+    "sha256": "ec753af5809634e026de48539874761bb287bd8ea376930a8840dc693a69a8ac",
+    "cycle_telemetry_anchor_sha256": "4951649cfebbb6f03526e1790f54f91f75d6da500753896883f4e41694c046c9"
+  },
+  "public_bulletin": "[GENESIS | CYCLE: 20261108_0000Z]\nHorizon: 120h | Global 0.25° Grid\n\n⚡ Calculated by Prometheus Dynamics GENESIS Atmospheric Intelligence using global atmospheric telemetry.\n\nGLOBAL 120H FORECAST OUTLOOK\n-------------------------------------------------------\n[WPAC]\n• Cempaka path\n  T+024h: 22.0°N, 137.0°E | 158 km/h\n  T+048h: 23.0°N, 134.0°E | 190 km/h\n  T+072h: 23.0°N, 136.0°E | 175 km/h\n  T+096h: 23.0°N, 139.0°E | 137 km/h\n  T+120h: 23.0°N, 141.0°E | 104 km/h\n\n\n[EPAC]\n• Pena path\n  T+024h: 11.0°N, 155.0°W | 117 km/h\n  T+048h: 12.0°N, 162.0°W | 99 km/h\n  T+072h: 10.0°N, 167.0°W | 89 km/h\n  T+096h: 10.0°N, 169.0°W | 109 km/h\n  T+120h: 11.0°N, 173.0°W | 92 km/h\n\n\n[SIO]\n• Three path\n  T+024h: 13.0°S, 52.0°E | 84 km/h\n\n*Note: Decaying structures and sub-critical systems (<80 km/h peak) are excluded from these reports.\n*Note: Genesis tracks upper-level fluid dynamic vorticity. Coordinates may present a slight offset from surface-level circulation centers due to vertical wind shear decoupling.\n\nSHA-256 Verification:\n4951649cfebbb6f03526e1790f54f91f75d6da500753896883f4e41694c046c9\n\n@NOAA @ECMWF @CopernicusECMWF @WMO @NWSNHC #WeatherAI #Meteorology #Cyclogenesis #DataProvenance #PrometheusDynamics"
+}

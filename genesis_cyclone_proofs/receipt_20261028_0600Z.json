@@ -1,0 +1,143 @@
+{
+  "payload": {
+    "issuer": "Prometheus Dynamics — GENESIS Atmospheric Intelligence",
+    "schema_version": "1.0",
+    "cycle_id": "20261028_0600Z",
+    "issued_utc": "2026-10-28 06:02:08 UTC",
+    "previous_receipt_sha256": "fa2a6e0e2202f0dbb4048c0eb4b8e94cbe780b77bc915702eaa5bf25829fe5ba",
+    "horizon_hours": 120,
+    "summary": {
+      "tracked_systems_count": 6,
+      "max_velocity_kmh": 170
+    },
+    "forecast_systems": [
+      {
+        "designation": "Tracked System In-Fa",
+        "basin": "WPAC",
+        "status": "ACTIVE_TRACKED",
+        "peak_wind_kmh": 163,
+        "wind_role": "Active Tracked Cyclone (5-Day Forecast Trajectory)",
+        "steps": [
+          {
+            "horizon": "T+024h",
+            "coordinates": "15.0°N, 160.0°E",
+            "wind_kmh": 163
+          },
+          {
+            "horizon": "T+048h",
+            "coordinates": "17.0°N, 150.0°E",
+            "wind_kmh": 163
+          },
+          {
+            "horizon": "T+072h",
+            "coordinates": "20.0°N, 144.0°E",
+            "wind_kmh": 150
+          },
+          {
+            "horizon": "T+096h",
+            "coordinates": "22.0°N, 141.0°E",
+            "wind_kmh": 146
+          },
+          {
+            "horizon": "T+120h",
+            "coordinates": "22.0°N, 141.0°E",
+            "wind_kmh": 140
+          }
+        ]
+      },
+      {
+        "designation": "SATL Pre-Genesis Watch",
+        "basin": "SATL",
+        "status": "PRE_GENESIS_WATCH",
+        "peak_wind_kmh": 86,
+        "wind_role": "Pre-Genesis Watch (Unclassified at T+0h • 5-Day Forecast Peak)",
+        "steps": [
+          {
+            "horizon": "T+024h",
+            "coordinates": "32.0°S, 16.0°W",
+            "wind_kmh": 86
+          }
+        ]
+      },
+      {
+        "designation": "Tracked System Arnab",
+        "basin": "NIO",
+        "status": "ACTIVE_TRACKED",
+        "peak_wind_kmh": 124,
+        "wind_role": "Active Tracked Cyclone (5-Day Forecast Trajectory)",
+        "steps": [
+          {
+            "horizon": "T+024h",
+            "coordinates": "16.0°N, 82.0°E",
+            "wind_kmh": 84
+          },
+          {
+            "horizon": "T+096h",
+            "coordinates": "15.0°N, 87.0°E",
+            "wind_kmh": 88
+          },
+          {
+            "horizon": "T+120h",
+            "coordinates": "17.0°N, 85.0°E",
+            "wind_kmh": 124
+          }
+        ]
+      },
+      {
+        "designation": "AL Pre-Genesis Watch",
+        "basin": "AL",
+        "status": "PRE_GENESIS_WATCH",
+        "peak_wind_kmh": 81,
+        "wind_role": "Pre-Genesis Watch (Unclassified at T+0h • 5-Day Forecast Peak)",
+        "steps": [
+          {
+            "horizon": "T+072h",
+            "coordinates": "34.0°N, 56.0°W",
+            "wind_kmh": 81
+          }
+        ]
+      },
+      {
+        "designation": "Vance (Dissipation Forecast)",
+        "basin": "EPAC",
+        "status": "SHEAR_DISSIPATION_PROJECTED",
+        "observed_wind_kmh": 65,
+        "peak_wind_kmh": 55,
+        "wind_role": "Observed 65 km/h (Agency T+0h) • Forecast <63 km/h (Dissipating)",
+        "steps": [
+          {
+            "horizon": "T+000h",
+            "coordinates": "17.3°N, 108.4°W",
+            "observed_wind_kmh": 65,
+            "forecast_wind_kmh": 55,
+            "wind_kmh": 65
+          }
+        ]
+      },
+      {
+        "designation": "Three-C-26 (Dissipation Forecast)",
+        "basin": "EPAC",
+        "status": "SHEAR_DISSIPATION_PROJECTED",
+        "observed_wind_kmh": 65,
+        "peak_wind_kmh": 55,
+        "wind_role": "Observed 65 km/h (Agency T+0h) • Forecast <63 km/h (Dissipating)",
+        "steps": [
+          {
+            "horizon": "T+000h",
+            "coordinates": "13.0°N, 175.9°W",
+            "observed_wind_kmh": 65,
+            "forecast_wind_kmh": 55,
+            "wind_kmh": 65
+          }
+        ]
+      }
+    ]
+  },
+  "signature": {
+    "algorithm": "SHA-256",
+    "canonical_serialization": "UTF-8 JSON of payload with lexicographically sorted keys and compact separators (',', ':')",
+    "sha256": "95f54f2c764887740ed82899635622ca91a4e6075c34f7d78638451645082013",
+    "cycle_telemetry_anchor_sha256": "c6f2580776fd27ed19328a49e19bbb1b9e6d687027fe854a9b7d5d2b5485bc27"
+  },
+  "public_bulletin": "[GENESIS | CYCLE: 20261028_0600Z]\nHorizon: 120h | Global 0.25° Grid\n\n⚡ Calculated by Prometheus Dynamics GENESIS Atmospheric Intelligence using global atmospheric telemetry.\n\nGLOBAL 120H FORECAST OUTLOOK\n-------------------------------------------------------\n[WPAC]\n• In-Fa path\n  T+024h: 15.0°N, 160.0°E | 163 km/h\n  T+048h: 17.0°N, 150.0°E | 163 km/h\n  T+072h: 20.0°N, 144.0°E | 150 km/h\n  T+096h: 22.0°N, 141.0°E | 146 km/h\n  T+120h: 22.0°N, 141.0°E | 140 km/h\n\n\n[SATL]\n• Undetected Target\n  T+024h: 32.0°S, 16.0°W | 86 km/h\n\n\n[NIO]\n• Arnab path\n  T+024h: 16.0°N, 82.0°E | 84 km/h\n  T+096h: 15.0°N, 87.0°E | 88 km/h\n  T+120h: 17.0°N, 85.0°E | 124 km/h\n\n\n[AL]\n• Undetected Target\n  T+072h: 34.0°N, 56.0°W | 81 km/h\n\n\n[AGENCY DIVERGENCE: CONTRARIAN FORECAST]\n• EPAC Vance (17.3°N, 108.4°W): Agency active tracking. Genesis projects sheer/dissipation.\n• EPAC Three-C-26 (13.0°N, 175.9°W): Agency active tracking. Genesis projects sheer/dissipation.\n\n*Note: Decaying structures and sub-critical systems (<80 km/h peak) are excluded from these reports.\n*Note: Genesis tracks upper-level fluid dynamic vorticity. Coordinates may present a slight offset from surface-level circulation centers due to vertical wind shear decoupling.\n\nSHA-256 Verification:\nc6f2580776fd27ed19328a49e19bbb1b9e6d687027fe854a9b7d5d2b5485bc27\n\n@NOAA @ECMWF @CopernicusECMWF @WMO @NWSNHC #WeatherAI #Meteorology #Cyclogenesis #DataProvenance #PrometheusDynamics"
+}

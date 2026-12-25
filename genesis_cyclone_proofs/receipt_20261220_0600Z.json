@@ -1,0 +1,95 @@
+{
+  "payload": {
+    "issuer": "Prometheus Dynamics — GENESIS Atmospheric Intelligence",
+    "schema_version": "1.0",
+    "cycle_id": "20261220_0600Z",
+    "issued_utc": "2026-12-20 06:02:46 UTC",
+    "previous_receipt_sha256": "d92102df6293cdd6ce2c399d808d1ed34b638218bc076f8b7de545e9ac9e0592",
+    "horizon_hours": 120,
+    "summary": {
+      "tracked_systems_count": 3,
+      "max_velocity_kmh": 161
+    },
+    "forecast_systems": [
+      {
+        "designation": "EPAC Pre-Genesis Watch",
+        "basin": "EPAC",
+        "status": "PRE_GENESIS_WATCH",
+        "peak_wind_kmh": 100,
+        "wind_role": "Pre-Genesis Watch (Unclassified at T+0h • 5-Day Forecast Peak)",
+        "steps": [
+          {
+            "horizon": "T+024h",
+            "coordinates": "15.0°N, 94.0°W",
+            "wind_kmh": 76
+          },
+          {
+            "horizon": "T+120h",
+            "coordinates": "15.0°N, 94.0°W",
+            "wind_kmh": 100
+          }
+        ]
+      },
+      {
+        "designation": "SPAC Pre-Genesis Watch",
+        "basin": "SPAC",
+        "status": "PRE_GENESIS_WATCH",
+        "peak_wind_kmh": 156,
+        "wind_role": "Pre-Genesis Watch (Unclassified at T+0h • 5-Day Forecast Peak)",
+        "steps": [
+          {
+            "horizon": "T+048h",
+            "coordinates": "9.0°S, 149.0°W",
+            "wind_kmh": 106
+          },
+          {
+            "horizon": "T+072h",
+            "coordinates": "11.0°S, 149.0°W",
+            "wind_kmh": 147
+          },
+          {
+            "horizon": "T+096h",
+            "coordinates": "13.0°S, 149.0°W",
+            "wind_kmh": 156
+          },
+          {
+            "horizon": "T+120h",
+            "coordinates": "15.0°S, 149.0°W",
+            "wind_kmh": 153
+          }
+        ]
+      },
+      {
+        "designation": "SPAC Pre-Genesis Watch",
+        "basin": "SPAC",
+        "status": "PRE_GENESIS_WATCH",
+        "peak_wind_kmh": 77,
+        "wind_role": "Pre-Genesis Watch (Unclassified at T+0h • 5-Day Forecast Peak)",
+        "steps": [
+          {
+            "horizon": "T+072h",
+            "coordinates": "12.0°S, 160.0°W",
+            "wind_kmh": 66
+          },
+          {
+            "horizon": "T+096h",
+            "coordinates": "12.0°S, 159.0°W",
+            "wind_kmh": 72
+          },
+          {
+            "horizon": "T+120h",
+            "coordinates": "13.0°S, 159.0°W",
+            "wind_kmh": 77
+          }
+        ]
+      }
+    ]
+  },
+  "signature": {
+    "algorithm": "SHA-256",
+    "canonical_serialization": "UTF-8 JSON of payload with lexicographically sorted keys and compact separators (',', ':')",
+    "sha256": "e8f06088c250f6aaa85cc40b3aef56237bf6036f986a16c3d0a69cf08f3ab299",
+    "cycle_telemetry_anchor_sha256": "74ebc7e98bf713f21381aae3649d29693965bb156c4ecd56d99a07c0bf206ea1"
+  },
+  "public_bulletin": "[GENESIS | CYCLE: 20261220_0600Z]\nHorizon: 120h | Global 0.25° Grid\n\n⚡ Calculated by Prometheus Dynamics GENESIS Atmospheric Intelligence using global atmospheric telemetry.\n\nGLOBAL 120H FORECAST OUTLOOK\n-------------------------------------------------------\n[EPAC]\n• Undetected Target\n  T+024h: 15.0°N, 94.0°W | 76 km/h\n  T+120h: 15.0°N, 94.0°W | 100 km/h\n\n\n[SPAC]\n• Undetected Target\n  T+048h: 9.0°S, 149.0°W | 106 km/h\n  T+072h: 11.0°S, 149.0°W | 147 km/h\n  T+096h: 13.0°S, 149.0°W | 156 km/h\n  T+120h: 15.0°S, 149.0°W | 153 km/h\n\n• Undetected Target\n  T+072h: 12.0°S, 160.0°W | 66 km/h\n  T+096h: 12.0°S, 159.0°W | 72 km/h\n  T+120h: 13.0°S, 159.0°W | 77 km/h\n\n*Note: Decaying structures and sub-critical systems (<80 km/h peak) are excluded from these reports.\n*Note: Genesis tracks upper-level fluid dynamic vorticity. Coordinates may present a slight offset from surface-level circulation centers due to vertical wind shear decoupling.\n\nSHA-256 Verification:\n74ebc7e98bf713f21381aae3649d29693965bb156c4ecd56d99a07c0bf206ea1\n\n@NOAA @ECMWF @CopernicusECMWF @WMO @NWSNHC #WeatherAI #Meteorology #Cyclogenesis #DataProvenance #PrometheusDynamics"
+}

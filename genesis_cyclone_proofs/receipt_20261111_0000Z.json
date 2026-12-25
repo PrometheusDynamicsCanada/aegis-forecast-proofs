@@ -1,0 +1,99 @@
+{
+  "payload": {
+    "issuer": "Prometheus Dynamics — GENESIS Atmospheric Intelligence",
+    "schema_version": "1.0",
+    "cycle_id": "20261111_0000Z",
+    "issued_utc": "2026-11-11 00:02:28 UTC",
+    "previous_receipt_sha256": "f1a6a1636c2c933e2ffd677ddf6839c587f799a44ccbf54537306f99edbf0514",
+    "horizon_hours": 120,
+    "summary": {
+      "tracked_systems_count": 4,
+      "max_velocity_kmh": 176
+    },
+    "forecast_systems": [
+      {
+        "designation": "Tracked System Pena",
+        "basin": "EPAC",
+        "status": "ACTIVE_TRACKED",
+        "peak_wind_kmh": 103,
+        "wind_role": "Active Tracked Cyclone (5-Day Forecast Trajectory)",
+        "steps": [
+          {
+            "horizon": "T+024h",
+            "coordinates": "11.0°N, 166.0°W",
+            "wind_kmh": 103
+          },
+          {
+            "horizon": "T+048h",
+            "coordinates": "11.0°N, 172.0°W",
+            "wind_kmh": 86
+          }
+        ]
+      },
+      {
+        "designation": "Tracked System Cempaka",
+        "basin": "WPAC",
+        "status": "ACTIVE_TRACKED",
+        "peak_wind_kmh": 176,
+        "wind_role": "Active Tracked Cyclone (5-Day Forecast Trajectory)",
+        "steps": [
+          {
+            "horizon": "T+024h",
+            "coordinates": "27.0°N, 145.0°E",
+            "wind_kmh": 176
+          }
+        ]
+      },
+      {
+        "designation": "NIO Pre-Genesis Watch",
+        "basin": "NIO",
+        "status": "PRE_GENESIS_WATCH",
+        "peak_wind_kmh": 142,
+        "wind_role": "Pre-Genesis Watch (Unclassified at T+0h • 5-Day Forecast Peak)",
+        "steps": [
+          {
+            "horizon": "T+072h",
+            "coordinates": "3.0°N, 85.0°E",
+            "wind_kmh": 80
+          },
+          {
+            "horizon": "T+096h",
+            "coordinates": "8.0°N, 84.0°E",
+            "wind_kmh": 90
+          },
+          {
+            "horizon": "T+120h",
+            "coordinates": "11.0°N, 85.0°E",
+            "wind_kmh": 142
+          }
+        ]
+      },
+      {
+        "designation": "SPAC Pre-Genesis Watch",
+        "basin": "SPAC",
+        "status": "PRE_GENESIS_WATCH",
+        "peak_wind_kmh": 104,
+        "wind_role": "Pre-Genesis Watch (Unclassified at T+0h • 5-Day Forecast Peak)",
+        "steps": [
+          {
+            "horizon": "T+096h",
+            "coordinates": "9.0°S, 162.0°W",
+            "wind_kmh": 72
+          },
+          {
+            "horizon": "T+120h",
+            "coordinates": "8.0°S, 163.0°W",
+            "wind_kmh": 104
+          }
+        ]
+      }
+    ]
+  },
+  "signature": {
+    "algorithm": "SHA-256",
+    "canonical_serialization": "UTF-8 JSON of payload with lexicographically sorted keys and compact separators (',', ':')",
+    "sha256": "70a8cadb59e49b5afd3870a1b618ee6b6c4f07798c70ac6ed9d70f647fff258e",
+    "cycle_telemetry_anchor_sha256": "e110bb4720e88a4961cb26a76dd5d095b179eada6b18ee3a19087ef49ccb1d30"
+  },
+  "public_bulletin": "[GENESIS | CYCLE: 20261111_0000Z]\nHorizon: 120h | Global 0.25° Grid\n\n⚡ Calculated by Prometheus Dynamics GENESIS Atmospheric Intelligence using global atmospheric telemetry.\n\nGLOBAL 120H FORECAST OUTLOOK\n-------------------------------------------------------\n[EPAC]\n• Pena path\n  T+024h: 11.0°N, 166.0°W | 103 km/h\n  T+048h: 11.0°N, 172.0°W | 86 km/h\n\n\n[WPAC]\n• Cempaka path\n  T+024h: 27.0°N, 145.0°E | 176 km/h\n\n\n[NIO]\n• Undetected Target\n  T+072h: 3.0°N, 85.0°E | 80 km/h\n  T+096h: 8.0°N, 84.0°E | 90 km/h\n  T+120h: 11.0°N, 85.0°E | 142 km/h\n\n\n[SPAC]\n• Undetected Target\n  T+096h: 9.0°S, 162.0°W | 72 km/h\n  T+120h: 8.0°S, 163.0°W | 104 km/h\n\n*Note: Decaying structures and sub-critical systems (<80 km/h peak) are excluded from these reports.\n*Note: Genesis tracks upper-level fluid dynamic vorticity. Coordinates may present a slight offset from surface-level circulation centers due to vertical wind shear decoupling.\n\nSHA-256 Verification:\ne110bb4720e88a4961cb26a76dd5d095b179eada6b18ee3a19087ef49ccb1d30\n\n@NOAA @ECMWF @CopernicusECMWF @WMO @NWSNHC #WeatherAI #Meteorology #Cyclogenesis #DataProvenance #PrometheusDynamics"
+}

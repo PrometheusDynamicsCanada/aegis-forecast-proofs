@@ -1,0 +1,76 @@
+{
+  "payload": {
+    "issuer": "Prometheus Dynamics — GENESIS Atmospheric Intelligence",
+    "schema_version": "1.0",
+    "cycle_id": "20261101_0600Z",
+    "issued_utc": "2026-11-01 06:02:14 UTC",
+    "previous_receipt_sha256": "52d1602b733ec03b7b4f9e67b3c08f65817a017d40640a9fabd07566d8d18737",
+    "horizon_hours": 120,
+    "summary": {
+      "tracked_systems_count": 2,
+      "max_velocity_kmh": 148
+    },
+    "forecast_systems": [
+      {
+        "designation": "Tracked System In-Fa",
+        "basin": "WPAC",
+        "status": "ACTIVE_TRACKED",
+        "peak_wind_kmh": 148,
+        "wind_role": "Active Tracked Cyclone (5-Day Forecast Trajectory)",
+        "steps": [
+          {
+            "horizon": "T+024h",
+            "coordinates": "23.0°N, 144.0°E",
+            "wind_kmh": 148
+          },
+          {
+            "horizon": "T+048h",
+            "coordinates": "23.0°N, 141.0°E",
+            "wind_kmh": 132
+          },
+          {
+            "horizon": "T+072h",
+            "coordinates": "24.0°N, 139.0°E",
+            "wind_kmh": 127
+          },
+          {
+            "horizon": "T+096h",
+            "coordinates": "26.0°N, 139.0°E",
+            "wind_kmh": 108
+          },
+          {
+            "horizon": "T+120h",
+            "coordinates": "31.0°N, 145.0°E",
+            "wind_kmh": 110
+          }
+        ]
+      },
+      {
+        "designation": "Tracked System Four",
+        "basin": "NIO",
+        "status": "ACTIVE_TRACKED",
+        "peak_wind_kmh": 88,
+        "wind_role": "Active Tracked Cyclone (5-Day Forecast Trajectory)",
+        "steps": [
+          {
+            "horizon": "T+024h",
+            "coordinates": "14.0°N, 82.0°E",
+            "wind_kmh": 88
+          },
+          {
+            "horizon": "T+048h",
+            "coordinates": "14.0°N, 82.0°E",
+            "wind_kmh": 83
+          }
+        ]
+      }
+    ]
+  },
+  "signature": {
+    "algorithm": "SHA-256",
+    "canonical_serialization": "UTF-8 JSON of payload with lexicographically sorted keys and compact separators (',', ':')",
+    "sha256": "5ac11397d515e4a4de9b65b829706a6e4ce32b2c942e75bad70f28934afca5d9",
+    "cycle_telemetry_anchor_sha256": "15938d2c9ee552726577d2c62d833934fa211d2d462410ae8ae7065815a4f4a5"
+  },
+  "public_bulletin": "[GENESIS | CYCLE: 20261101_0600Z]\nHorizon: 120h | Global 0.25° Grid\n\n⚡ Calculated by Prometheus Dynamics GENESIS Atmospheric Intelligence using global atmospheric telemetry.\n\nGLOBAL 120H FORECAST OUTLOOK\n-------------------------------------------------------\n[WPAC]\n• In-Fa path\n  T+024h: 23.0°N, 144.0°E | 148 km/h\n  T+048h: 23.0°N, 141.0°E | 132 km/h\n  T+072h: 24.0°N, 139.0°E | 127 km/h\n  T+096h: 26.0°N, 139.0°E | 108 km/h\n  T+120h: 31.0°N, 145.0°E | 110 km/h\n\n\n[NIO]\n• Four path\n  T+024h: 14.0°N, 82.0°E | 88 km/h\n  T+048h: 14.0°N, 82.0°E | 83 km/h\n\n*Note: Decaying structures and sub-critical systems (<80 km/h peak) are excluded from these reports.\n*Note: Genesis tracks upper-level fluid dynamic vorticity. Coordinates may present a slight offset from surface-level circulation centers due to vertical wind shear decoupling.\n\nSHA-256 Verification:\n15938d2c9ee552726577d2c62d833934fa211d2d462410ae8ae7065815a4f4a5\n\n@NOAA @ECMWF @CopernicusECMWF @WMO @NWSNHC #WeatherAI #Meteorology #Cyclogenesis #DataProvenance #PrometheusDynamics"
+}

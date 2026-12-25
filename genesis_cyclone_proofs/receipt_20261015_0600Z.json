@@ -1,0 +1,237 @@
+{
+  "payload": {
+    "issuer": "Prometheus Dynamics — GENESIS Atmospheric Intelligence",
+    "schema_version": "1.0",
+    "cycle_id": "20261015_0600Z",
+    "issued_utc": "2026-10-15 06:02:02 UTC",
+    "previous_receipt_sha256": "a55126bbadf9226fe040438ec3dfc92a08e6f8a5069e8e3b661b9c677e07ba3e",
+    "horizon_hours": 120,
+    "summary": {
+      "tracked_systems_count": 11,
+      "max_velocity_kmh": 187
+    },
+    "forecast_systems": [
+      {
+        "designation": "Tracked System Simon",
+        "basin": "EPAC",
+        "status": "ACTIVE_TRACKED",
+        "peak_wind_kmh": 132,
+        "wind_role": "Active Tracked Cyclone (5-Day Forecast Trajectory)",
+        "steps": [
+          {
+            "horizon": "T+024h",
+            "coordinates": "19.0°N, 108.0°W",
+            "wind_kmh": 79
+          },
+          {
+            "horizon": "T+072h",
+            "coordinates": "17.0°N, 103.0°W",
+            "wind_kmh": 132
+          },
+          {
+            "horizon": "T+096h",
+            "coordinates": "17.0°N, 103.0°W",
+            "wind_kmh": 124
+          }
+        ]
+      },
+      {
+        "designation": "Tracked System Trudy",
+        "basin": "EPAC",
+        "status": "ACTIVE_TRACKED",
+        "peak_wind_kmh": 127,
+        "wind_role": "Active Tracked Cyclone (5-Day Forecast Trajectory)",
+        "steps": [
+          {
+            "horizon": "T+024h",
+            "coordinates": "14.0°N, 101.0°W",
+            "wind_kmh": 83
+          },
+          {
+            "horizon": "T+048h",
+            "coordinates": "15.0°N, 101.0°W",
+            "wind_kmh": 127
+          },
+          {
+            "horizon": "T+072h",
+            "coordinates": "15.0°N, 101.0°W",
+            "wind_kmh": 123
+          }
+        ]
+      },
+      {
+        "designation": "SIO Pre-Genesis Watch",
+        "basin": "SIO",
+        "status": "PRE_GENESIS_WATCH",
+        "peak_wind_kmh": 89,
+        "wind_role": "Pre-Genesis Watch (Unclassified at T+0h • 5-Day Forecast Peak)",
+        "steps": [
+          {
+            "horizon": "T+024h",
+            "coordinates": "31.0°S, 129.0°E",
+            "wind_kmh": 89
+          }
+        ]
+      },
+      {
+        "designation": "SIO Pre-Genesis Watch",
+        "basin": "SIO",
+        "status": "PRE_GENESIS_WATCH",
+        "peak_wind_kmh": 82,
+        "wind_role": "Pre-Genesis Watch (Unclassified at T+0h • 5-Day Forecast Peak)",
+        "steps": [
+          {
+            "horizon": "T+120h",
+            "coordinates": "35.0°S, 37.0°E",
+            "wind_kmh": 82
+          }
+        ]
+      },
+      {
+        "designation": "Tracked System Twentynine-26",
+        "basin": "WPAC",
+        "status": "ACTIVE_TRACKED",
+        "peak_wind_kmh": 187,
+        "wind_role": "Active Tracked Cyclone (5-Day Forecast Trajectory)",
+        "steps": [
+          {
+            "horizon": "T+024h",
+            "coordinates": "12.0°N, 156.0°E",
+            "wind_kmh": 86
+          },
+          {
+            "horizon": "T+048h",
+            "coordinates": "13.0°N, 151.0°E",
+            "wind_kmh": 109
+          },
+          {
+            "horizon": "T+072h",
+            "coordinates": "13.0°N, 148.0°E",
+            "wind_kmh": 117
+          },
+          {
+            "horizon": "T+096h",
+            "coordinates": "15.0°N, 142.0°E",
+            "wind_kmh": 177
+          },
+          {
+            "horizon": "T+120h",
+            "coordinates": "18.0°N, 137.0°E",
+            "wind_kmh": 187
+          }
+        ]
+      },
+      {
+        "designation": "SATL Pre-Genesis Watch",
+        "basin": "SATL",
+        "status": "PRE_GENESIS_WATCH",
+        "peak_wind_kmh": 78,
+        "wind_role": "Pre-Genesis Watch (Unclassified at T+0h • 5-Day Forecast Peak)",
+        "steps": [
+          {
+            "horizon": "T+072h",
+            "coordinates": "35.0°S, 50.0°W",
+            "wind_kmh": 78
+          }
+        ]
+      },
+      {
+        "designation": "SATL Pre-Genesis Watch",
+        "basin": "SATL",
+        "status": "PRE_GENESIS_WATCH",
+        "peak_wind_kmh": 75,
+        "wind_role": "Pre-Genesis Watch (Unclassified at T+0h • 5-Day Forecast Peak)",
+        "steps": [
+          {
+            "horizon": "T+072h",
+            "coordinates": "35.0°S, 40.0°W",
+            "wind_kmh": 75
+          }
+        ]
+      },
+      {
+        "designation": "AL Pre-Genesis Watch",
+        "basin": "AL",
+        "status": "PRE_GENESIS_WATCH",
+        "peak_wind_kmh": 87,
+        "wind_role": "Pre-Genesis Watch (Unclassified at T+0h • 5-Day Forecast Peak)",
+        "steps": [
+          {
+            "horizon": "T+072h",
+            "coordinates": "20.0°N, 96.0°W",
+            "wind_kmh": 87
+          },
+          {
+            "horizon": "T+096h",
+            "coordinates": "20.0°N, 96.0°W",
+            "wind_kmh": 81
+          }
+        ]
+      },
+      {
+        "designation": "AL Pre-Genesis Watch",
+        "basin": "AL",
+        "status": "PRE_GENESIS_WATCH",
+        "peak_wind_kmh": 79,
+        "wind_role": "Pre-Genesis Watch (Unclassified at T+0h • 5-Day Forecast Peak)",
+        "steps": [
+          {
+            "horizon": "T+120h",
+            "coordinates": "31.0°N, 67.0°W",
+            "wind_kmh": 79
+          }
+        ]
+      },
+      {
+        "designation": "SPAC Pre-Genesis Watch",
+        "basin": "SPAC",
+        "status": "PRE_GENESIS_WATCH",
+        "peak_wind_kmh": 100,
+        "wind_role": "Pre-Genesis Watch (Unclassified at T+0h • 5-Day Forecast Peak)",
+        "steps": [
+          {
+            "horizon": "T+072h",
+            "coordinates": "15.0°S, 162.0°W",
+            "wind_kmh": 100
+          },
+          {
+            "horizon": "T+096h",
+            "coordinates": "16.0°S, 162.0°W",
+            "wind_kmh": 98
+          },
+          {
+            "horizon": "T+120h",
+            "coordinates": "19.0°S, 157.0°W",
+            "wind_kmh": 93
+          }
+        ]
+      },
+      {
+        "designation": "SPAC Pre-Genesis Watch",
+        "basin": "SPAC",
+        "status": "PRE_GENESIS_WATCH",
+        "peak_wind_kmh": 91,
+        "wind_role": "Pre-Genesis Watch (Unclassified at T+0h • 5-Day Forecast Peak)",
+        "steps": [
+          {
+            "horizon": "T+096h",
+            "coordinates": "25.0°S, 126.0°W",
+            "wind_kmh": 88
+          },
+          {
+            "horizon": "T+120h",
+            "coordinates": "29.0°S, 126.0°W",
+            "wind_kmh": 91
+          }
+        ]
+      }
+    ]
+  },
+  "signature": {
+    "algorithm": "SHA-256",
+    "canonical_serialization": "UTF-8 JSON of payload with lexicographically sorted keys and compact separators (',', ':')",
+    "sha256": "b0732a86a688e53b85f97612be5fb48dc035fbae9d8e41a7fe4a5a63128b2a89",
+    "cycle_telemetry_anchor_sha256": "3a659e0526357bde43d2ddbc3173fc7530c916f75eb7d3e02b0faf0e1784bbb3"
+  },
+  "public_bulletin": "[GENESIS | CYCLE: 20261015_0600Z]\nHorizon: 120h | Global 0.25° Grid\n\n⚡ Calculated by Prometheus Dynamics GENESIS Atmospheric Intelligence using global atmospheric telemetry.\n\nGLOBAL 120H FORECAST OUTLOOK\n-------------------------------------------------------\n[EPAC]\n• Simon path\n  T+024h: 19.0°N, 108.0°W | 79 km/h\n  T+072h: 17.0°N, 103.0°W | 132 km/h\n  T+096h: 17.0°N, 103.0°W | 124 km/h\n\n• Trudy path\n  T+024h: 14.0°N, 101.0°W | 83 km/h\n  T+048h: 15.0°N, 101.0°W | 127 km/h\n  T+072h: 15.0°N, 101.0°W | 123 km/h\n\n\n[SIO]\n• Undetected Target\n  T+024h: 31.0°S, 129.0°E | 89 km/h\n\n• Undetected Target\n  T+120h: 35.0°S, 37.0°E | 82 km/h\n\n\n[WPAC]\n• Twentynine-26 path\n  T+024h: 12.0°N, 156.0°E | 86 km/h\n  T+048h: 13.0°N, 151.0°E | 109 km/h\n  T+072h: 13.0°N, 148.0°E | 117 km/h\n  T+096h: 15.0°N, 142.0°E | 177 km/h\n  T+120h: 18.0°N, 137.0°E | 187 km/h\n\n\n[SATL]\n• Undetected Target\n  T+072h: 35.0°S, 50.0°W | 78 km/h\n\n• Undetected Target\n  T+072h: 35.0°S, 40.0°W | 75 km/h\n\n\n[AL]\n• Undetected Target\n  T+072h: 20.0°N, 96.0°W | 87 km/h\n  T+096h: 20.0°N, 96.0°W | 81 km/h\n\n• Undetected Target\n  T+120h: 31.0°N, 67.0°W | 79 km/h\n\n\n[SPAC]\n• Undetected Target\n  T+072h: 15.0°S, 162.0°W | 100 km/h\n  T+096h: 16.0°S, 162.0°W | 98 km/h\n  T+120h: 19.0°S, 157.0°W | 93 km/h\n\n• Undetected Target\n  T+096h: 25.0°S, 126.0°W | 88 km/h\n  T+120h: 29.0°S, 126.0°W | 91 km/h\n\n*Note: Decaying structures and sub-critical systems (<80 km/h peak) are excluded from these reports.\n*Note: Genesis tracks upper-level fluid dynamic vorticity. Coordinates may present a slight offset from surface-level circulation centers due to vertical wind shear decoupling.\n\nSHA-256 Verification:\n3a659e0526357bde43d2ddbc3173fc7530c916f75eb7d3e02b0faf0e1784bbb3\n\n@NOAA @ECMWF @CopernicusECMWF @WMO @NWSNHC #WeatherAI #Meteorology #Cyclogenesis #DataProvenance #PrometheusDynamics"
+}

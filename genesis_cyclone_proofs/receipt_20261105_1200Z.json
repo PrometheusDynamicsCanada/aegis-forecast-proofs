@@ -1,0 +1,103 @@
+{
+  "payload": {
+    "issuer": "Prometheus Dynamics — GENESIS Atmospheric Intelligence",
+    "schema_version": "1.0",
+    "cycle_id": "20261105_1200Z",
+    "issued_utc": "2026-11-05 12:02:12 UTC",
+    "previous_receipt_sha256": "9095140467f1f312fc40c1afb334f658917407d32169b77605a8fd0174180555",
+    "horizon_hours": 120,
+    "summary": {
+      "tracked_systems_count": 5,
+      "max_velocity_kmh": 132
+    },
+    "forecast_systems": [
+      {
+        "designation": "Tracked System In-Fa",
+        "basin": "WPAC",
+        "status": "ACTIVE_TRACKED",
+        "peak_wind_kmh": 115,
+        "wind_role": "Active Tracked Cyclone (5-Day Forecast Trajectory)",
+        "steps": [
+          {
+            "horizon": "T+024h",
+            "coordinates": "30.0°N, 143.0°E",
+            "wind_kmh": 115
+          }
+        ]
+      },
+      {
+        "designation": "WPAC Pre-Genesis Watch",
+        "basin": "WPAC",
+        "status": "PRE_GENESIS_WATCH",
+        "peak_wind_kmh": 132,
+        "wind_role": "Pre-Genesis Watch (Unclassified at T+0h • 5-Day Forecast Peak)",
+        "steps": [
+          {
+            "horizon": "T+096h",
+            "coordinates": "21.0°N, 133.0°E",
+            "wind_kmh": 101
+          },
+          {
+            "horizon": "T+120h",
+            "coordinates": "22.0°N, 132.0°E",
+            "wind_kmh": 132
+          }
+        ]
+      },
+      {
+        "designation": "WPAC Pre-Genesis Watch",
+        "basin": "WPAC",
+        "status": "PRE_GENESIS_WATCH",
+        "peak_wind_kmh": 77,
+        "wind_role": "Pre-Genesis Watch (Unclassified at T+0h • 5-Day Forecast Peak)",
+        "steps": [
+          {
+            "horizon": "T+120h",
+            "coordinates": "24.0°N, 120.0°E",
+            "wind_kmh": 77
+          }
+        ]
+      },
+      {
+        "designation": "AL Pre-Genesis Watch",
+        "basin": "AL",
+        "status": "PRE_GENESIS_WATCH",
+        "peak_wind_kmh": 87,
+        "wind_role": "Pre-Genesis Watch (Unclassified at T+0h • 5-Day Forecast Peak)",
+        "steps": [
+          {
+            "horizon": "T+048h",
+            "coordinates": "28.0°N, 34.0°W",
+            "wind_kmh": 87
+          },
+          {
+            "horizon": "T+072h",
+            "coordinates": "30.0°N, 26.0°W",
+            "wind_kmh": 84
+          }
+        ]
+      },
+      {
+        "designation": "AL Pre-Genesis Watch",
+        "basin": "AL",
+        "status": "PRE_GENESIS_WATCH",
+        "peak_wind_kmh": 76,
+        "wind_role": "Pre-Genesis Watch (Unclassified at T+0h • 5-Day Forecast Peak)",
+        "steps": [
+          {
+            "horizon": "T+072h",
+            "coordinates": "28.0°N, 50.0°W",
+            "wind_kmh": 76
+          }
+        ]
+      }
+    ]
+  },
+  "signature": {
+    "algorithm": "SHA-256",
+    "canonical_serialization": "UTF-8 JSON of payload with lexicographically sorted keys and compact separators (',', ':')",
+    "sha256": "88bd944ebc85b03d977540f004d12bb830e91cb7263ee3582f18069493394c59",
+    "cycle_telemetry_anchor_sha256": "17eef5c1aef00b6ad8800b48c63797b4847c70e212eb998d83e4707a192096b0"
+  },
+  "public_bulletin": "[GENESIS | CYCLE: 20261105_1200Z]\nHorizon: 120h | Global 0.25° Grid\n\n⚡ Calculated by Prometheus Dynamics GENESIS Atmospheric Intelligence using global atmospheric telemetry.\n\nGLOBAL 120H FORECAST OUTLOOK\n-------------------------------------------------------\n[WPAC]\n• In-Fa path\n  T+024h: 30.0°N, 143.0°E | 115 km/h\n\n• Undetected Target\n  T+096h: 21.0°N, 133.0°E | 101 km/h\n  T+120h: 22.0°N, 132.0°E | 132 km/h\n\n• Undetected Target\n  T+120h: 24.0°N, 120.0°E | 77 km/h\n\n\n[AL]\n• Undetected Target\n  T+048h: 28.0°N, 34.0°W | 87 km/h\n  T+072h: 30.0°N, 26.0°W | 84 km/h\n\n• Undetected Target\n  T+072h: 28.0°N, 50.0°W | 76 km/h\n\n*Note: Decaying structures and sub-critical systems (<80 km/h peak) are excluded from these reports.\n*Note: Genesis tracks upper-level fluid dynamic vorticity. Coordinates may present a slight offset from surface-level circulation centers due to vertical wind shear decoupling.\n\nSHA-256 Verification:\n17eef5c1aef00b6ad8800b48c63797b4847c70e212eb998d83e4707a192096b0\n\n@NOAA @ECMWF @CopernicusECMWF @WMO @NWSNHC #WeatherAI #Meteorology #Cyclogenesis #DataProvenance #PrometheusDynamics"
+}

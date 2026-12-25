@@ -1,0 +1,22 @@
+{
+  "payload": {
+    "issuer": "Prometheus Dynamics — GENESIS Atmospheric Intelligence",
+    "schema_version": "1.0",
+    "cycle_id": "20261127_1800Z",
+    "issued_utc": "2026-11-27 18:02:37 UTC",
+    "previous_receipt_sha256": "7f16fcc453cb8e1cd41b0cb94b97780fd0e12884a6bf39b7ef782a76a5b065f4",
+    "horizon_hours": 120,
+    "summary": {
+      "tracked_systems_count": 0,
+      "max_velocity_kmh": 71
+    },
+    "forecast_systems": []
+  },
+  "signature": {
+    "algorithm": "SHA-256",
+    "canonical_serialization": "UTF-8 JSON of payload with lexicographically sorted keys and compact separators (',', ':')",
+    "sha256": "45ea34a8d10eaf4e665ef937bf02ade377105fed7017f21b66d3aadbefeaddfb",
+    "cycle_telemetry_anchor_sha256": "ef71752d962a19ae754f6fcb172e982a6b593499ff6b3947d26f63c353dce048"
+  },
+  "public_bulletin": "[GENESIS | CYCLE: 20261127_1800Z]\nHorizon: 120h | Global 0.25° Grid\n\n⚡ Calculated by Prometheus Dynamics GENESIS Atmospheric Intelligence using global atmospheric telemetry.\n\nGLOBAL 120H FORECAST OUTLOOK\n-------------------------------------------------------\n• No active storms or undetected anomalies projected in the current 120h horizon.\n\n*Note: Decaying structures and sub-critical systems (<80 km/h peak) are excluded from these reports.\n*Note: Genesis tracks upper-level fluid dynamic vorticity. Coordinates may present a slight offset from surface-level circulation centers due to vertical wind shear decoupling.\n\nSHA-256 Verification:\nef71752d962a19ae754f6fcb172e982a6b593499ff6b3947d26f63c353dce048\n\n@NOAA @ECMWF @CopernicusECMWF @WMO @NWSNHC #WeatherAI #Meteorology #Cyclogenesis #DataProvenance #PrometheusDynamics"
+}
