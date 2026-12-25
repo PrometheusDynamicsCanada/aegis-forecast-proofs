@@ -5,13 +5,13 @@
 - **Mean Early-Detection Lead Time:** `108.8 hours` (Median `104.8 h`, Max `183.9 h`)
 - **5-Day Steering Track Accuracy (2024 IBTrACS Blind Holdout):** `26.0%` lower track error than operational NOAA GFS (`13.7%` lower than ECMWF IFS)
 
-> **Methodology Note:** GENESIS flags candidate pre-naming tropical disturbances 3 to 7 days before cyclogenesis and pairs with Aegis Core 28 km for 5-day steering tracks. Across all resolved pre-naming candidate episodes tracked in the ledger, 26 developed into verified tropical cyclones (23 alphabetically named + 3 numbered >=34 kt JTWC cyclones) while 63 early watches naturally weakened under wind shear before naming (29.2% candidate-to-cyclone conversion). Audited NHC bulletins use exact nominal naming timestamps; other rows reflect automated agency feed polling timestamps.
+> **Methodology Note:** GENESIS flags candidate pre-naming tropical disturbances 3 to 7 days before cyclogenesis and pairs with Aegis Core 28 km for 5-day steering tracks. Across all resolved pre-naming candidate episodes tracked in the ledger, 26 developed into verified tropical cyclones (24 alphabetically named + 2 numbered >=34 kt JTWC cyclones) while 64 early watches naturally weakened under wind shear before naming (28.9% candidate-to-cyclone conversion). Audited NHC bulletins use exact nominal naming timestamps; other rows reflect automated agency feed polling timestamps.
 
 | Storm | Basin | Agency | GENESIS Detected (UTC) | Official Agency Verified (UTC) | Early Warning Lead | Formation Offset | Pre-Event SHA-256 Proof |
 | :--- | :--- | :--- | :--- | :--- | ---: | ---: | :--- |
 | **Cyclone Zita** | SPAC | JTWC | `2026-12-15 12:02:45` | `2026-12-22 08:04:06` | **164.0 h** (6.8 d) | 33.4 km | [`20261215_1200Z`](receipt_20261215_1200Z.json) (`dffdb71e76…`) |
 | **Cyclone Yani** | SPAC | JTWC | `2026-12-07 12:03:11` | `2026-12-11 20:35:28` | **104.5 h** (4.4 d) | 35.1 km | [`20261207_1200Z`](receipt_20261207_1200Z.json) (`e1fc23590d…`) |
-| **Tropical Cyclone 06B** | NIO | JTWC | `2026-12-03 12:04:01` | `2026-12-08 08:27:36` | **116.4 h** (4.8 d) | 49.7 km | [`20261203_1200Z`](receipt_20261203_1200Z.json) (`6e2a9e1932…`) |
+| **Cyclone Kaani** | NIO | JTWC | `2026-12-03 12:04:01` | `2026-12-08 08:27:36` | **116.4 h** (4.8 d) | 49.7 km | [`20261203_1200Z`](receipt_20261203_1200Z.json) (`6e2a9e1932…`) |
 | **Cyclone Bertrand** | SIO | JTWC | `2026-12-01 12:03:55` | `2026-12-03 20:07:44` | **56.1 h** (2.3 d) | 31.4 km | [`20261201_1200Z`](receipt_20261201_1200Z.json) (`3d311b1415…`) |
 | **Tropical Cyclone 06P** | SPAC | JTWC | `2026-11-30 06:04:09` | `2026-12-03 15:07:55` | **81.1 h** (3.4 d) | 49.1 km | [`20261130_0600Z`](receipt_20261130_0600Z.json) (`5cd6f2965c…`) |
 | **Cyclone Akvan** | NIO | JTWC | `2026-11-10 16:01:49` | `2026-11-16 20:03:49` | **148.0 h** (6.2 d) | 46.7 km | [`20261110_1800Z`](receipt_20261110_1800Z.json) (`f1a6a1636c…`) |
