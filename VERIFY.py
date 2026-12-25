@@ -18,18 +18,23 @@ def verify_genesis_receipts(root: Path) -> tuple[int, int]:
         return 0, 0
     checked = 0
     errors = 0
+    prev_sha: str | None = None
     for p in sorted(g_dir.glob("receipt_*.json")):
         doc = json.loads(p.read_text(encoding="utf-8"))
         payload = doc.get("payload")
         expected = (doc.get("signature") or {}).get("sha256")
         if payload is None or not expected:
             continue
-        canonical = json.dumps(payload, sort_keys=True, separators=(",", ":")).encode("utf-8")
+        canonical = json.dumps(payload, sort_keys=True, separators=(",", ":"), ensure_ascii=False).encode("utf-8")
         actual = hashlib.sha256(canonical).hexdigest()
         checked += 1
         if actual != expected:
             print(f"[FAIL] GENESIS receipt mismatch in {p.name}: expected {expected}, got {actual}")
             errors += 1
+        if prev_sha is not None and payload.get("previous_receipt_sha256") != prev_sha:
+            print(f"[FAIL] GENESIS chain link mismatch in {p.name}: expected prev {prev_sha}, got {payload.get('previous_receipt_sha256')}")
+            errors += 1
+        prev_sha = actual
     return checked, errors
 
 
