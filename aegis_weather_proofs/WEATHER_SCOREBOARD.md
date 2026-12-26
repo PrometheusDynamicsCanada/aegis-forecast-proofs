@@ -1,6 +1,6 @@
 # Aegis Weather — Prospective Global Airport Verification Scoreboard
 
-- **Production Cycles Anchored:** `22` (`15664` SHA-256 locked forecasts across `178` global WMO/ICAO airports; `5495` settled against physical runway sensors)
+- **Production Cycles Anchored:** `23` (`16376` SHA-256 locked forecasts across `178` global WMO/ICAO airports; `5495` settled against physical runway sensors)
 - **Verification Protocol:** Every 1-Day (+24h), 3-Day (+72h), 7-Day (+168h), and 14-Day (+336h) forecast is cryptographically hashed via `SHA-256` at issuance (`t0`) prior to valid time and graded against official WMO/ICAO airport instruments.
 
 ## Prospective Multi-Model Accuracy — All Settled Horizons (Mean Absolute Error — Lower is Better)
@@ -18,8 +18,8 @@
 
 | Horizon | Locked | Settled | Status / Next Maturation (UTC) | Temp MAE (Adaptive / Core / GFS / IFS) | 24h Rain MAE (Adaptive / Core / GFS / IFS) | Wind MAE (Adaptive / Core / GFS / IFS) |
 | :--- | ---: | ---: | :--- | :--- | :--- | :--- |
-| **1-Day (+24h)** | 3916 | 3367 | Active (`2026-12-26T06:00:00Z`) | **1.35** / 1.74 / 1.54 / 1.48 °C | **2.07** / 2.27 / 2.62 / 2.61 mm | **1.3** / 1.56 / 1.41 / 1.48 m/s |
-| **3-Day (+72h)** | 3916 | 2128 | Active (`2026-12-26T06:00:00Z`) | **1.6** / 2.04 / 1.78 / 1.63 °C | **3.69** / 3.29 / 5.11 / 4.64 mm | **1.5** / 1.83 / 1.62 / 1.62 m/s |
-| **7-Day (+168h)** | 3916 | 0 | Maturing `2026-12-27T06:00:00Z` | Pending | Pending | Pending |
-| **14-Day (+336h)** | 3916 | 0 | Maturing `2027-01-03T06:00:00Z` | Pending | Pending | Pending |
+| **1-Day (+24h)** | 4094 | 3367 | Active (`2026-12-26T06:00:00Z`) | **1.35** / 1.74 / 1.54 / 1.48 °C | **2.07** / 2.27 / 2.62 / 2.61 mm | **1.3** / 1.56 / 1.41 / 1.48 m/s |
+| **3-Day (+72h)** | 4094 | 2128 | Active (`2026-12-26T06:00:00Z`) | **1.6** / 2.04 / 1.78 / 1.63 °C | **3.69** / 3.29 / 5.11 / 4.64 mm | **1.5** / 1.83 / 1.62 / 1.62 m/s |
+| **7-Day (+168h)** | 4094 | 0 | Maturing `2026-12-27T06:00:00Z` | Pending | Pending | Pending |
+| **14-Day (+336h)** | 4094 | 0 | Maturing `2027-01-03T06:00:00Z` | Pending | Pending | Pending |
 

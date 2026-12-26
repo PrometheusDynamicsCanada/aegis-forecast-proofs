@@ -1,0 +1,42 @@
+{
+  "payload": {
+    "issuer": "Prometheus Dynamics — GENESIS Atmospheric Intelligence",
+    "schema_version": "1.0",
+    "cycle_id": "20261226_0400Z",
+    "issued_utc": "2026-12-26 04:49:30 UTC",
+    "previous_receipt_sha256": "5e2cee536476bad182b3b35e0f8acf4a5888962ef6c592909c16e5e8f2ec510a",
+    "horizon_hours": 120,
+    "summary": {
+      "tracked_systems_count": 1,
+      "max_velocity_kmh": 82
+    },
+    "forecast_systems": [
+      {
+        "designation": "SPAC Pre-Genesis Watch",
+        "basin": "SPAC",
+        "status": "PRE_GENESIS_WATCH",
+        "peak_wind_kmh": 82,
+        "wind_role": "Pre-Genesis Watch (Unclassified at T+0h • 5-Day Forecast Peak)",
+        "steps": [
+          {
+            "horizon": "T+024h",
+            "coordinates": "12.0°S, 146.0°E",
+            "wind_kmh": 75
+          },
+          {
+            "horizon": "T+048h",
+            "coordinates": "14.0°S, 146.0°E",
+            "wind_kmh": 82
+          }
+        ]
+      }
+    ]
+  },
+  "signature": {
+    "algorithm": "SHA-256",
+    "canonical_serialization": "UTF-8 JSON of payload with lexicographically sorted keys and compact separators (',', ':')",
+    "sha256": "903a6e73fe523f54081c05c36c8480f5a760ca2786b05b952bf14a5e199ef557",
+    "cycle_telemetry_anchor_sha256": "2fa09d91c0068f0bd02b5b1713b641cea089ba965bfd941b1706231b847f2c74"
+  },
+  "public_bulletin": "[GENESIS | CYCLE: 20261226_0400Z]\nHorizon: 120h | Global 0.25° Grid\n\n⚡ Calculated by Prometheus Dynamics GENESIS Atmospheric Intelligence using global atmospheric telemetry.\n\nGLOBAL 120H FORECAST OUTLOOK\n-------------------------------------------------------\n[SPAC]\n• Undetected Target\n  T+024h: 12.0°S, 146.0°E | 75 km/h\n  T+048h: 14.0°S, 146.0°E | 82 km/h\n\n*Note: Decaying structures and sub-critical systems (<80 km/h peak) are excluded from these reports.\n*Note: Genesis tracks upper-level fluid dynamic vorticity. Coordinates may present a slight offset from surface-level circulation centers due to vertical wind shear decoupling.\n\nSHA-256 Verification:\n2fa09d91c0068f0bd02b5b1713b641cea089ba965bfd941b1706231b847f2c74\n\n@NOAA @ECMWF @CopernicusECMWF @WMO @NWSNHC #WeatherAI #Meteorology #Cyclogenesis #DataProvenance #PrometheusDynamics"
+}
