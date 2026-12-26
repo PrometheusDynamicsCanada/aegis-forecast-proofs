@@ -2,7 +2,7 @@
   "issuer": "Prometheus Dynamics — Aegis Weather Forecast Ledger",
   "total_cycles": 23,
   "total_locked_forecasts": 16376,
-  "total_settled_forecasts": 5849,
+  "total_settled_forecasts": 5851,
   "cycles": [
     {
       "cycle_id": "cyc-20261226T00Z",
@@ -43,7 +43,7 @@
       "locked_at_utc": "2026-12-25T12:50:42Z",
       "stations_count": 178,
       "records_count": 712,
-      "settled_count": 177,
+      "settled_count": 178,
       "merkle_root_sha256": "c280cd265526ffa17e13aac29350b76866eeab2da9c4f0a9042eb158f6c8dab7",
       "chain_tip_sha256": "b6b556d62c438c561acc7442b173f58612e67d4f6c5bfd7c05ab04fc60541eb3",
       "file": "aegis_weather_proofs/cycle_cyc-20261225T06Z.json"
@@ -120,7 +120,7 @@
       "locked_at_utc": "2026-12-23T11:04:28Z",
       "stations_count": 178,
       "records_count": 712,
-      "settled_count": 355,
+      "settled_count": 356,
       "merkle_root_sha256": "b064fe4d13003d78b2a19db5d5d0b9d320768ecdafc919ba41aa71c505a4e88d",
       "chain_tip_sha256": "a74774cf9a09c5c79874c3d3c4e130af949a1a52e997f44facf54348f0dcac82",
       "file": "aegis_weather_proofs/cycle_cyc-20261223T06Z.json"
