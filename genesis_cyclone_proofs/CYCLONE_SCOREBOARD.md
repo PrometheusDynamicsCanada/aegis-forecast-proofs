@@ -1,11 +1,11 @@
 # GENESIS Tropical Cyclone Pre-Naming Early-Warning Scoreboard
 
-- **Anchored Pre-Event Cycle Receipts:** `462` SHA-256 hash-chained bulletins
+- **Anchored Pre-Event Cycle Receipts:** `463` SHA-256 hash-chained bulletins
 - **Canonical Verified Named Cyclones:** `26`
 - **Mean Early-Detection Lead Time:** `108.8 hours` (Median `104.8 h`, Max `183.9 h`)
 - **5-Day Steering Track Accuracy (2024 IBTrACS Blind Holdout):** `26.0%` lower track error than operational NOAA GFS (`13.7%` lower than ECMWF IFS)
 
-> **Methodology Note:** GENESIS flags candidate pre-naming tropical disturbances 3 to 7 days before cyclogenesis and pairs with Aegis Core 28 km for 5-day steering tracks. Across all resolved pre-naming candidate episodes tracked in the ledger, 26 developed into verified tropical cyclones (24 alphabetically named + 2 numbered >=34 kt JTWC cyclones) while 64 early watches naturally weakened under wind shear before naming (28.9% candidate-to-cyclone conversion). Audited NHC bulletins use exact nominal naming timestamps; other rows reflect automated agency feed polling timestamps.
+> **Methodology Note:** GENESIS flags candidate pre-naming tropical disturbances 3 to 7 days before cyclogenesis and pairs with Aegis Core 28 km for 5-day steering tracks. Across all resolved pre-naming candidate episodes tracked in the ledger, 26 developed into verified tropical cyclones (24 alphabetically named + 2 numbered >=34 kt JTWC cyclones) while 65 early watches naturally weakened under wind shear before naming (28.6% candidate-to-cyclone conversion). Audited NHC bulletins use exact nominal naming timestamps; other rows reflect automated agency feed polling timestamps.
 
 | Storm | Basin | Agency | GENESIS Detected (UTC) | Official Agency Verified (UTC) | Early Warning Lead | Formation Offset | Pre-Event SHA-256 Proof |
 | :--- | :--- | :--- | :--- | :--- | ---: | ---: | :--- |
