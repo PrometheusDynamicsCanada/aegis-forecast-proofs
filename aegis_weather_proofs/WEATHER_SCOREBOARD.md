@@ -1,6 +1,6 @@
 # Aegis Weather — Prospective Global Airport Verification Scoreboard
 
-- **Production Cycles Anchored:** `40` (`28480` SHA-256 locked forecasts across `178` global WMO/ICAO airports; `14209` settled against physical runway sensors)
+- **Production Cycles Anchored:** `41` (`29192` SHA-256 locked forecasts across `178` global WMO/ICAO airports; `14209` settled against physical runway sensors)
 - **Verification Protocol:** Every 1-Day (+24h), 3-Day (+72h), 7-Day (+168h), and 14-Day (+336h) forecast is cryptographically hashed via `SHA-256` at issuance (`t0`) prior to valid time and graded against official WMO/ICAO airport instruments.
 
 ## Prospective Multi-Model Accuracy — All Settled Horizons (Mean Absolute Error — Lower is Better)
@@ -18,8 +18,8 @@
 
 | Horizon | Locked | Settled | Status / Next Maturation (UTC) | Temp MAE (Adaptive / Core / GFS / IFS) | 24h Rain MAE (Adaptive / Core / GFS / IFS) | Wind MAE (Adaptive / Core / GFS / IFS) |
 | :--- | ---: | ---: | :--- | :--- | :--- | :--- |
-| **1-Day (+24h)** | 7120 | 6568 | Active (`2026-12-30T18:00:00Z`) | **1.36** / 1.73 / 1.56 / 1.46 °C | **1.76** / 1.98 / 2.21 / 2.17 mm | **1.27** / 1.53 / 1.39 / 1.48 m/s |
-| **3-Day (+72h)** | 7120 | 5151 | Active (`2026-12-30T18:00:00Z`) | **1.62** / 2.06 / 1.83 / 1.64 °C | **2.72** / 2.58 / 3.29 / 3.06 mm | **1.46** / 1.77 / 1.57 / 1.59 m/s |
-| **7-Day (+168h)** | 7120 | 2490 | Active (`2026-12-30T18:00:00Z`) | **2.23** / 2.53 / 2.62 / 2.38 °C | **3.23** / 3.31 / 3.59 / 3.14 mm | **1.82** / 2.09 / 1.95 / 1.86 m/s |
-| **14-Day (+336h)** | 7120 | 0 | Maturing `2027-01-03T06:00:00Z` | Pending | Pending | Pending |
+| **1-Day (+24h)** | 7298 | 6568 | Active (`2026-12-30T18:00:00Z`) | **1.36** / 1.73 / 1.56 / 1.46 °C | **1.76** / 1.98 / 2.21 / 2.17 mm | **1.27** / 1.53 / 1.39 / 1.48 m/s |
+| **3-Day (+72h)** | 7298 | 5151 | Active (`2026-12-30T18:00:00Z`) | **1.62** / 2.06 / 1.83 / 1.64 °C | **2.72** / 2.58 / 3.29 / 3.06 mm | **1.46** / 1.77 / 1.57 / 1.59 m/s |
+| **7-Day (+168h)** | 7298 | 2490 | Active (`2026-12-30T18:00:00Z`) | **2.23** / 2.53 / 2.62 / 2.38 °C | **3.23** / 3.31 / 3.59 / 3.14 mm | **1.82** / 2.09 / 1.95 / 1.86 m/s |
+| **14-Day (+336h)** | 7298 | 0 | Maturing `2027-01-03T06:00:00Z` | Pending | Pending | Pending |
 
