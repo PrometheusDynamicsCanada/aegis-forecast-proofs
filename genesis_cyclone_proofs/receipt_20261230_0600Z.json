@@ -1,0 +1,51 @@
+{
+  "payload": {
+    "issuer": "Prometheus Dynamics — GENESIS Atmospheric Intelligence",
+    "schema_version": "1.0",
+    "cycle_id": "20261230_0600Z",
+    "issued_utc": "2026-12-30 06:02:42 UTC",
+    "previous_receipt_sha256": "e5905dc3add5557c3cf914e2e34bd4bddb61c0fec905e9db570bd0d35eccb5af",
+    "horizon_hours": 120,
+    "summary": {
+      "tracked_systems_count": 2,
+      "max_velocity_kmh": 109
+    },
+    "forecast_systems": [
+      {
+        "designation": "SPAC Pre-Genesis Watch",
+        "basin": "SPAC",
+        "status": "PRE_GENESIS_WATCH",
+        "peak_wind_kmh": 106,
+        "wind_role": "Pre-Genesis Watch (Unclassified at T+0h • 5-Day Forecast Peak)",
+        "steps": [
+          {
+            "horizon": "T+120h",
+            "coordinates": "13.0°S, 155.0°E",
+            "wind_kmh": 106
+          }
+        ]
+      },
+      {
+        "designation": "SPAC Pre-Genesis Watch",
+        "basin": "SPAC",
+        "status": "PRE_GENESIS_WATCH",
+        "peak_wind_kmh": 109,
+        "wind_role": "Pre-Genesis Watch (Unclassified at T+0h • 5-Day Forecast Peak)",
+        "steps": [
+          {
+            "horizon": "T+120h",
+            "coordinates": "15.0°S, 139.0°E",
+            "wind_kmh": 109
+          }
+        ]
+      }
+    ]
+  },
+  "signature": {
+    "algorithm": "SHA-256",
+    "canonical_serialization": "UTF-8 JSON of payload with lexicographically sorted keys and compact separators (',', ':')",
+    "sha256": "1bdbe3c0791d28a9827acfc8dcfd67f1898beaf366caafdf0ef639919f74e73a",
+    "cycle_telemetry_anchor_sha256": "6d5a475b01e15412b97c3c1e6b3e1ee133a3db02c93c008748d504356039481c"
+  },
+  "public_bulletin": "[GENESIS | CYCLE: 20261230_0600Z]\nHorizon: 120h | Global 0.25° Grid\n\n⚡ Calculated by Prometheus Dynamics GENESIS Atmospheric Intelligence using global atmospheric telemetry.\n\nGLOBAL 120H FORECAST OUTLOOK\n-------------------------------------------------------\n[SPAC]\n• Undetected Target\n  T+120h: 13.0°S, 155.0°E | 106 km/h\n\n• Undetected Target\n  T+120h: 15.0°S, 139.0°E | 109 km/h\n\n*Note: Decaying structures and sub-critical systems (<80 km/h peak) are excluded from these reports.\n*Note: Genesis tracks upper-level fluid dynamic vorticity. Coordinates may present a slight offset from surface-level circulation centers due to vertical wind shear decoupling.\n\nSHA-256 Verification:\n6d5a475b01e15412b97c3c1e6b3e1ee133a3db02c93c008748d504356039481c\n\n@NOAA @ECMWF @CopernicusECMWF @WMO @NWSNHC #WeatherAI #Meteorology #Cyclogenesis #DataProvenance #PrometheusDynamics"
+}
