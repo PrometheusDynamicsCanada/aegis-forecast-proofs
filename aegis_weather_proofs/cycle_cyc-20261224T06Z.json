@@ -7,7 +7,7 @@
   "merkle_root_sha256": "ac8594526ad22d08953075e78c75567ee0d8a8292ef5cbe3707df7fcb97cbe04",
   "chain_tip_sha256": "b5fad2523dc866fc7517c8a8bb9204bca89e0fc52f28b9c2a0fcc39a48162eda",
   "records_count": 712,
-  "settled_count": 515,
+  "settled_count": 531,
   "records": [
     {
       "icao": "BIKF",
@@ -9177,11 +9177,11 @@
       "record_sha256": "2f6edd3e2b487bc9c7dbdc7120735e395a1abd9dc31edb6a40c03f22a96a2b01",
       "canonical_payload": "{\"aegis_core\":{\"d2m_c\":-12.38,\"precip24_mm\":0.0,\"rh_pct\":79.8,\"sp_hpa\":879.6,\"t2m_c\":-9.89,\"wind_ms\":2.4},\"cycle_id\":\"cyc-20261224T06Z\",\"ecmwf_ifs\":{\"d2m_c\":-9.3,\"precip24_mm\":0.0,\"rh_pct\":82.0,\"sp_hpa\":873.9,\"t2m_c\":-6.7,\"wind_ms\":2.2},\"horizon_days\":7,\"icao\":\"CYYC\",\"init_unix\":1798092000,\"noaa_gfs\":{\"d2m_c\":-7.5,\"precip24_mm\":0.0,\"rh_pct\":77.0,\"sp_hpa\":872.8,\"t2m_c\":-4.1,\"wind_ms\":3.58},\"prev_sha256\":\"4da98a34673abea328fdb5fe9ede1053d2db247a97b8d4cbc089b481b3aef870\",\"schema\":\"aegis.weather_lock.v1\",\"valid_unix\":1798696800}",
       "locked_at_utc": "2026-12-24T10:36:08Z",
-      "settled": 0,
-      "obs_time_utc": null,
-      "obs_t2m_c": null,
-      "obs_wind_ms": null,
-      "obs_sp_hpa": null,
+      "settled": 1,
+      "obs_time_utc": "2026-12-31T06:00:00Z",
+      "obs_t2m_c": -2.0,
+      "obs_wind_ms": 2.06,
+      "obs_sp_hpa": 873.3,
       "obs_gauge_precip24_mm": null
     },
     {
@@ -9202,11 +9202,11 @@
       "record_sha256": "aa95f09cb7984c433a087ac60820b5275695a91b9ced9f9b0f29be8d895fafbf",
       "canonical_payload": "{\"aegis_core\":{\"d2m_c\":3.11,\"precip24_mm\":6.1,\"rh_pct\":89.8,\"sp_hpa\":997.5,\"t2m_c\":4.64,\"wind_ms\":2.61},\"cycle_id\":\"cyc-20261224T06Z\",\"ecmwf_ifs\":{\"d2m_c\":4.0,\"precip24_mm\":4.2,\"rh_pct\":99.0,\"sp_hpa\":995.5,\"t2m_c\":4.1,\"wind_ms\":0.4},\"horizon_days\":7,\"icao\":\"CYYJ\",\"init_unix\":1798092000,\"noaa_gfs\":{\"d2m_c\":4.3,\"precip24_mm\":0.0,\"rh_pct\":92.0,\"sp_hpa\":999.9,\"t2m_c\":5.5,\"wind_ms\":0.54},\"prev_sha256\":\"b99fa767c948f5abf6d0aad8f006f53722be6ea2fe3426192bae612d7cf4e99a\",\"schema\":\"aegis.weather_lock.v1\",\"valid_unix\":1798696800}",
       "locked_at_utc": "2026-12-24T10:36:08Z",
-      "settled": 0,
-      "obs_time_utc": null,
-      "obs_t2m_c": null,
-      "obs_wind_ms": null,
-      "obs_sp_hpa": null,
+      "settled": 1,
+      "obs_time_utc": "2026-12-31T06:00:00Z",
+      "obs_t2m_c": 6.0,
+      "obs_wind_ms": 1.54,
+      "obs_sp_hpa": 993.5,
       "obs_gauge_precip24_mm": null
     },
     {
@@ -9377,11 +9377,11 @@
       "record_sha256": "cff6b6426626d258f91554b1541edcf55860883154b623fa61b7202bc841ef5d",
       "canonical_payload": "{\"aegis_core\":{\"d2m_c\":-0.48,\"precip24_mm\":1.37,\"rh_pct\":79.8,\"sp_hpa\":992.1,\"t2m_c\":2.65,\"wind_ms\":3.97},\"cycle_id\":\"cyc-20261224T06Z\",\"ecmwf_ifs\":{\"d2m_c\":1.9,\"precip24_mm\":0.36,\"rh_pct\":99.0,\"sp_hpa\":1000.6,\"t2m_c\":2.1,\"wind_ms\":1.56},\"horizon_days\":7,\"icao\":\"EBBR\",\"init_unix\":1798092000,\"noaa_gfs\":{\"d2m_c\":1.2,\"precip24_mm\":19.2,\"rh_pct\":86.0,\"sp_hpa\":991.2,\"t2m_c\":3.3,\"wind_ms\":4.96},\"prev_sha256\":\"cbdb338ac5ab60128284c1a1990ef606163d0208a645dccdea063776c5737d6a\",\"schema\":\"aegis.weather_lock.v1\",\"valid_unix\":1798696800}",
       "locked_at_utc": "2026-12-24T10:36:08Z",
-      "settled": 0,
-      "obs_time_utc": null,
-      "obs_t2m_c": null,
-      "obs_wind_ms": null,
-      "obs_sp_hpa": null,
+      "settled": 1,
+      "obs_time_utc": "2026-12-31T05:50:00Z",
+      "obs_t2m_c": 5.0,
+      "obs_wind_ms": 5.14,
+      "obs_sp_hpa": 988.4,
       "obs_gauge_precip24_mm": null
     },
     {
@@ -9402,11 +9402,11 @@
       "record_sha256": "574a52fb9413b9b3ac0e69137ffffbdebc873e748a643fcd0c6be6355d82bfbf",
       "canonical_payload": "{\"aegis_core\":{\"d2m_c\":-0.77,\"precip24_mm\":0.68,\"rh_pct\":83.0,\"sp_hpa\":989.3,\"t2m_c\":1.82,\"wind_ms\":3.18},\"cycle_id\":\"cyc-20261224T06Z\",\"ecmwf_ifs\":{\"d2m_c\":3.5,\"precip24_mm\":0.0,\"rh_pct\":96.0,\"sp_hpa\":1002.2,\"t2m_c\":4.1,\"wind_ms\":1.3},\"horizon_days\":7,\"icao\":\"EDDB\",\"init_unix\":1798092000,\"noaa_gfs\":{\"d2m_c\":0.3,\"precip24_mm\":2.4,\"rh_pct\":78.0,\"sp_hpa\":987.1,\"t2m_c\":3.8,\"wind_ms\":11.23},\"prev_sha256\":\"10b12aee3e9ab188a699ff901053f6116778707cb78ced1a126d98f91fb85226\",\"schema\":\"aegis.weather_lock.v1\",\"valid_unix\":1798696800}",
       "locked_at_utc": "2026-12-24T10:36:08Z",
-      "settled": 0,
-      "obs_time_utc": null,
-      "obs_t2m_c": null,
-      "obs_wind_ms": null,
-      "obs_sp_hpa": null,
+      "settled": 1,
+      "obs_time_utc": "2026-12-31T05:50:00Z",
+      "obs_t2m_c": 6.0,
+      "obs_wind_ms": 5.14,
+      "obs_sp_hpa": 990.3,
       "obs_gauge_precip24_mm": null
     },
     {
@@ -10577,12 +10577,12 @@
       "record_sha256": "36bf49dd6cbd32ebb319d3ad937c1d024dcd80dfd7ae6d2bb29ad80fd857ce51",
       "canonical_payload": "{\"aegis_core\":{\"d2m_c\":6.77,\"precip24_mm\":0.01,\"rh_pct\":74.4,\"sp_hpa\":1016.8,\"t2m_c\":11.18,\"wind_ms\":2.88},\"cycle_id\":\"cyc-20261224T06Z\",\"ecmwf_ifs\":{\"d2m_c\":10.0,\"precip24_mm\":0.0,\"rh_pct\":88.0,\"sp_hpa\":1022.3,\"t2m_c\":11.9,\"wind_ms\":3.04},\"horizon_days\":7,\"icao\":\"KMSY\",\"init_unix\":1798092000,\"noaa_gfs\":{\"d2m_c\":2.1,\"precip24_mm\":0.0,\"rh_pct\":68.0,\"sp_hpa\":1027.4,\"t2m_c\":7.7,\"wind_ms\":2.41},\"prev_sha256\":\"9b0460f3b88855d9d89c09be99f369757e1aa557140d924298d89fc9727d19e9\",\"schema\":\"aegis.weather_lock.v1\",\"valid_unix\":1798696800}",
       "locked_at_utc": "2026-12-24T10:36:08Z",
-      "settled": 0,
-      "obs_time_utc": null,
-      "obs_t2m_c": null,
-      "obs_wind_ms": null,
-      "obs_sp_hpa": null,
-      "obs_gauge_precip24_mm": null
+      "settled": 1,
+      "obs_time_utc": "2026-12-31T05:53:00Z",
+      "obs_t2m_c": 5.0,
+      "obs_wind_ms": 1.54,
+      "obs_sp_hpa": 1023.4,
+      "obs_gauge_precip24_mm": 0.0
     },
     {
       "icao": "KOKC",
@@ -10602,12 +10602,12 @@
       "record_sha256": "1797f393f447f01bee4904681c4fe23da0e521571f354aa998b5de156e80cfff",
       "canonical_payload": "{\"aegis_core\":{\"d2m_c\":-3.51,\"precip24_mm\":0.0,\"rh_pct\":75.2,\"sp_hpa\":972.8,\"t2m_c\":0.33,\"wind_ms\":1.35},\"cycle_id\":\"cyc-20261224T06Z\",\"ecmwf_ifs\":{\"d2m_c\":5.9,\"precip24_mm\":0.0,\"rh_pct\":91.0,\"sp_hpa\":968.6,\"t2m_c\":7.3,\"wind_ms\":1.92},\"horizon_days\":7,\"icao\":\"KOKC\",\"init_unix\":1798092000,\"noaa_gfs\":{\"d2m_c\":-0.3,\"precip24_mm\":0.0,\"rh_pct\":84.0,\"sp_hpa\":979.7,\"t2m_c\":2.1,\"wind_ms\":4.47},\"prev_sha256\":\"02da24c3e0e29385c950907baa674b8db093a802d2a3bf30cb27d1e9c556b873\",\"schema\":\"aegis.weather_lock.v1\",\"valid_unix\":1798696800}",
       "locked_at_utc": "2026-12-24T10:36:08Z",
-      "settled": 0,
-      "obs_time_utc": null,
-      "obs_t2m_c": null,
-      "obs_wind_ms": null,
-      "obs_sp_hpa": null,
-      "obs_gauge_precip24_mm": null
+      "settled": 1,
+      "obs_time_utc": "2026-12-31T05:52:00Z",
+      "obs_t2m_c": 6.1,
+      "obs_wind_ms": 7.2,
+      "obs_sp_hpa": 970.4,
+      "obs_gauge_precip24_mm": 0.0
     },
     {
       "icao": "KORD",
@@ -10677,12 +10677,12 @@
       "record_sha256": "064a3ae7a638b9e1871a6d8b4939946187ded53e0c7bf272a54d80e14341f95a",
       "canonical_payload": "{\"aegis_core\":{\"d2m_c\":-3.3,\"precip24_mm\":0.0,\"rh_pct\":79.6,\"sp_hpa\":1019.5,\"t2m_c\":-0.21,\"wind_ms\":4.41},\"cycle_id\":\"cyc-20261224T06Z\",\"ecmwf_ifs\":{\"d2m_c\":-5.8,\"precip24_mm\":0.0,\"rh_pct\":80.0,\"sp_hpa\":1023.4,\"t2m_c\":-2.8,\"wind_ms\":2.33},\"horizon_days\":7,\"icao\":\"KPHL\",\"init_unix\":1798092000,\"noaa_gfs\":{\"d2m_c\":-5.5,\"precip24_mm\":0.0,\"rh_pct\":65.0,\"sp_hpa\":1017.6,\"t2m_c\":0.4,\"wind_ms\":4.42},\"prev_sha256\":\"80ad0b8b17d3d2a7714e2d945e58ba7f863a51f1b277553dc3eef905a9ed883d\",\"schema\":\"aegis.weather_lock.v1\",\"valid_unix\":1798696800}",
       "locked_at_utc": "2026-12-24T10:36:08Z",
-      "settled": 0,
-      "obs_time_utc": null,
-      "obs_t2m_c": null,
-      "obs_wind_ms": null,
-      "obs_sp_hpa": null,
-      "obs_gauge_precip24_mm": null
+      "settled": 1,
+      "obs_time_utc": "2026-12-31T05:54:00Z",
+      "obs_t2m_c": 1.1,
+      "obs_wind_ms": 2.06,
+      "obs_sp_hpa": 1019.8,
+      "obs_gauge_precip24_mm": 1.01
     },
     {
       "icao": "KPHX",
@@ -10702,12 +10702,12 @@
       "record_sha256": "210138959facc1971879536e82e12f4fc881e85c88fd65f37584dabe4a44f3dd",
       "canonical_payload": "{\"aegis_core\":{\"d2m_c\":4.02,\"precip24_mm\":0.02,\"rh_pct\":71.3,\"sp_hpa\":974.1,\"t2m_c\":8.93,\"wind_ms\":1.59},\"cycle_id\":\"cyc-20261224T06Z\",\"ecmwf_ifs\":{\"d2m_c\":-0.1,\"precip24_mm\":0.0,\"rh_pct\":36.0,\"sp_hpa\":975.5,\"t2m_c\":14.9,\"wind_ms\":1.1},\"horizon_days\":7,\"icao\":\"KPHX\",\"init_unix\":1798092000,\"noaa_gfs\":{\"d2m_c\":3.5,\"precip24_mm\":0.0,\"rh_pct\":47.0,\"sp_hpa\":978.0,\"t2m_c\":14.7,\"wind_ms\":1.82},\"prev_sha256\":\"d89e58799e6a72b5a3cb7fe350882e49e85df225a7fe81273d7fe4e323cb046f\",\"schema\":\"aegis.weather_lock.v1\",\"valid_unix\":1798696800}",
       "locked_at_utc": "2026-12-24T10:36:08Z",
-      "settled": 0,
-      "obs_time_utc": null,
-      "obs_t2m_c": null,
-      "obs_wind_ms": null,
-      "obs_sp_hpa": null,
-      "obs_gauge_precip24_mm": null
+      "settled": 1,
+      "obs_time_utc": "2026-12-31T05:51:00Z",
+      "obs_t2m_c": 12.8,
+      "obs_wind_ms": 2.06,
+      "obs_sp_hpa": 977.0,
+      "obs_gauge_precip24_mm": 0.0
     },
     {
       "icao": "KPIT",
@@ -10877,12 +10877,12 @@
       "record_sha256": "5b28bad1652087aa5b32d3e9eaa10271cc898150be750948633b01eaa9ea2e58",
       "canonical_payload": "{\"aegis_core\":{\"d2m_c\":10.16,\"precip24_mm\":12.4,\"rh_pct\":89.6,\"sp_hpa\":1004.1,\"t2m_c\":11.82,\"wind_ms\":3.94},\"cycle_id\":\"cyc-20261224T06Z\",\"ecmwf_ifs\":{\"d2m_c\":14.3,\"precip24_mm\":53.16,\"rh_pct\":94.0,\"sp_hpa\":1001.0,\"t2m_c\":15.3,\"wind_ms\":4.22},\"horizon_days\":7,\"icao\":\"KSJC\",\"init_unix\":1798092000,\"noaa_gfs\":{\"d2m_c\":10.0,\"precip24_mm\":38.4,\"rh_pct\":88.0,\"sp_hpa\":1006.1,\"t2m_c\":12.0,\"wind_ms\":3.2},\"prev_sha256\":\"c5a2e622f60050e683a784b13ceb4b5ab650bc94016692374339901ae445205a\",\"schema\":\"aegis.weather_lock.v1\",\"valid_unix\":1798696800}",
       "locked_at_utc": "2026-12-24T10:36:08Z",
-      "settled": 0,
-      "obs_time_utc": null,
-      "obs_t2m_c": null,
-      "obs_wind_ms": null,
-      "obs_sp_hpa": null,
-      "obs_gauge_precip24_mm": null
+      "settled": 1,
+      "obs_time_utc": "2026-12-31T05:53:00Z",
+      "obs_t2m_c": 10.6,
+      "obs_wind_ms": 2.06,
+      "obs_sp_hpa": 1006.6,
+      "obs_gauge_precip24_mm": 36.33
     },
     {
       "icao": "KSLC",
@@ -10902,12 +10902,12 @@
       "record_sha256": "6cb35a05c49aadcdc72b9a7850802f50ec4f998e2a6f634e016a7393140926cf",
       "canonical_payload": "{\"aegis_core\":{\"d2m_c\":-3.86,\"precip24_mm\":0.06,\"rh_pct\":94.5,\"sp_hpa\":863.4,\"t2m_c\":-3.11,\"wind_ms\":0.93},\"cycle_id\":\"cyc-20261224T06Z\",\"ecmwf_ifs\":{\"d2m_c\":2.2,\"precip24_mm\":1.2,\"rh_pct\":82.0,\"sp_hpa\":866.6,\"t2m_c\":5.1,\"wind_ms\":4.03},\"horizon_days\":7,\"icao\":\"KSLC\",\"init_unix\":1798092000,\"noaa_gfs\":{\"d2m_c\":0.9,\"precip24_mm\":1.2,\"rh_pct\":91.0,\"sp_hpa\":870.3,\"t2m_c\":2.3,\"wind_ms\":2.34},\"prev_sha256\":\"05e1f67bc31e0a5062742d1e1ee6427ec28e52347c5b0821eff372783f79658a\",\"schema\":\"aegis.weather_lock.v1\",\"valid_unix\":1798696800}",
       "locked_at_utc": "2026-12-24T10:36:08Z",
-      "settled": 0,
-      "obs_time_utc": null,
-      "obs_t2m_c": null,
-      "obs_wind_ms": null,
-      "obs_sp_hpa": null,
-      "obs_gauge_precip24_mm": null
+      "settled": 1,
+      "obs_time_utc": "2026-12-31T05:54:00Z",
+      "obs_t2m_c": 10.0,
+      "obs_wind_ms": 10.8,
+      "obs_sp_hpa": 865.1,
+      "obs_gauge_precip24_mm": 0.0
     },
     {
       "icao": "KSMF",
@@ -10927,12 +10927,12 @@
       "record_sha256": "eda8b55a992ba6ce1945b2da236adb62649119b4508384ee18d6b19a04740eb8",
       "canonical_payload": "{\"aegis_core\":{\"d2m_c\":9.33,\"precip24_mm\":14.34,\"rh_pct\":89.0,\"sp_hpa\":1004.2,\"t2m_c\":11.08,\"wind_ms\":4.79},\"cycle_id\":\"cyc-20261224T06Z\",\"ecmwf_ifs\":{\"d2m_c\":11.8,\"precip24_mm\":47.4,\"rh_pct\":93.0,\"sp_hpa\":1001.4,\"t2m_c\":12.9,\"wind_ms\":8.26},\"horizon_days\":7,\"icao\":\"KSMF\",\"init_unix\":1798092000,\"noaa_gfs\":{\"d2m_c\":9.9,\"precip24_mm\":43.5,\"rh_pct\":91.0,\"sp_hpa\":1007.1,\"t2m_c\":11.3,\"wind_ms\":7.6},\"prev_sha256\":\"1a9a5d16d747c45dc8d5b68650763182214470d7798bebfbe2282a652e337fd7\",\"schema\":\"aegis.weather_lock.v1\",\"valid_unix\":1798696800}",
       "locked_at_utc": "2026-12-24T10:36:08Z",
-      "settled": 0,
-      "obs_time_utc": null,
-      "obs_t2m_c": null,
-      "obs_wind_ms": null,
-      "obs_sp_hpa": null,
-      "obs_gauge_precip24_mm": null
+      "settled": 1,
+      "obs_time_utc": "2026-12-31T05:53:00Z",
+      "obs_t2m_c": 9.4,
+      "obs_wind_ms": 3.6,
+      "obs_sp_hpa": 1007.5,
+      "obs_gauge_precip24_mm": 6.1
     },
     {
       "icao": "KSTL",
@@ -10952,12 +10952,12 @@
       "record_sha256": "45ecffd6486777baad9691f8ddfb367b8a6b92d79f99be0a647a53fbbdff9c45",
       "canonical_payload": "{\"aegis_core\":{\"d2m_c\":-6.23,\"precip24_mm\":0.0,\"rh_pct\":74.9,\"sp_hpa\":1001.0,\"t2m_c\":-2.52,\"wind_ms\":1.19},\"cycle_id\":\"cyc-20261224T06Z\",\"ecmwf_ifs\":{\"d2m_c\":-0.4,\"precip24_mm\":0.0,\"rh_pct\":64.0,\"sp_hpa\":995.5,\"t2m_c\":5.9,\"wind_ms\":3.59},\"horizon_days\":7,\"icao\":\"KSTL\",\"init_unix\":1798092000,\"noaa_gfs\":{\"d2m_c\":-5.2,\"precip24_mm\":0.0,\"rh_pct\":62.0,\"sp_hpa\":1007.9,\"t2m_c\":1.3,\"wind_ms\":0.6},\"prev_sha256\":\"ea9f2e04b22032bba4c336d0f70cdf1e7d1e63c4854833f2bc39c0548a6afb00\",\"schema\":\"aegis.weather_lock.v1\",\"valid_unix\":1798696800}",
       "locked_at_utc": "2026-12-24T10:36:08Z",
-      "settled": 0,
-      "obs_time_utc": null,
-      "obs_t2m_c": null,
-      "obs_wind_ms": null,
-      "obs_sp_hpa": null,
-      "obs_gauge_precip24_mm": null
+      "settled": 1,
+      "obs_time_utc": "2026-12-31T05:51:00Z",
+      "obs_t2m_c": 3.3,
+      "obs_wind_ms": 3.09,
+      "obs_sp_hpa": 1001.7,
+      "obs_gauge_precip24_mm": 0.0
     },
     {
       "icao": "KTPA",
@@ -11227,11 +11227,11 @@
       "record_sha256": "ce398efac2ce6d44efd9839510a6e8f44238e4dc13306d820dbfedd5fc50afe2",
       "canonical_payload": "{\"aegis_core\":{\"d2m_c\":8.49,\"precip24_mm\":1.76,\"rh_pct\":82.9,\"sp_hpa\":1005.2,\"t2m_c\":11.29,\"wind_ms\":2.94},\"cycle_id\":\"cyc-20261224T06Z\",\"ecmwf_ifs\":{\"d2m_c\":9.2,\"precip24_mm\":13.38,\"rh_pct\":97.0,\"sp_hpa\":1012.0,\"t2m_c\":9.7,\"wind_ms\":3.4},\"horizon_days\":7,\"icao\":\"LIRF\",\"init_unix\":1798092000,\"noaa_gfs\":{\"d2m_c\":7.2,\"precip24_mm\":4.5,\"rh_pct\":68.0,\"sp_hpa\":1013.0,\"t2m_c\":13.0,\"wind_ms\":5.24},\"prev_sha256\":\"7eef4965f8ebba1ead861f0166fab1bfaf080cb1b592c5db2c15ef187581551e\",\"schema\":\"aegis.weather_lock.v1\",\"valid_unix\":1798696800}",
       "locked_at_utc": "2026-12-24T10:36:08Z",
-      "settled": 0,
-      "obs_time_utc": null,
-      "obs_t2m_c": null,
-      "obs_wind_ms": null,
-      "obs_sp_hpa": null,
+      "settled": 1,
+      "obs_time_utc": "2026-12-31T05:50:00Z",
+      "obs_t2m_c": 10.0,
+      "obs_wind_ms": 4.12,
+      "obs_sp_hpa": 1014.4,
       "obs_gauge_precip24_mm": null
     },
     {
@@ -11252,11 +11252,11 @@
       "record_sha256": "90a6d2b3fc59e83d96010565d1879e641c06ac8d7f90befd03793c4836681b4c",
       "canonical_payload": "{\"aegis_core\":{\"d2m_c\":-1.67,\"precip24_mm\":1.03,\"rh_pct\":80.5,\"sp_hpa\":953.0,\"t2m_c\":1.31,\"wind_ms\":2.91},\"cycle_id\":\"cyc-20261224T06Z\",\"ecmwf_ifs\":{\"d2m_c\":-0.6,\"precip24_mm\":0.0,\"rh_pct\":95.0,\"sp_hpa\":963.6,\"t2m_c\":0.1,\"wind_ms\":1.49},\"horizon_days\":7,\"icao\":\"LKPR\",\"init_unix\":1798092000,\"noaa_gfs\":{\"d2m_c\":-2.0,\"precip24_mm\":1.2,\"rh_pct\":73.0,\"sp_hpa\":956.1,\"t2m_c\":2.3,\"wind_ms\":8.32},\"prev_sha256\":\"64209542321165642ae9f7963d05f7f6e120127c9bf467e78533fe041cfcbf8d\",\"schema\":\"aegis.weather_lock.v1\",\"valid_unix\":1798696800}",
       "locked_at_utc": "2026-12-24T10:36:08Z",
-      "settled": 0,
-      "obs_time_utc": null,
-      "obs_t2m_c": null,
-      "obs_wind_ms": null,
-      "obs_sp_hpa": null,
+      "settled": 1,
+      "obs_time_utc": "2026-12-31T06:00:00Z",
+      "obs_t2m_c": 6.0,
+      "obs_wind_ms": 4.12,
+      "obs_sp_hpa": 956.7,
       "obs_gauge_precip24_mm": null
     },
     {
@@ -12877,11 +12877,11 @@
       "record_sha256": "56d3ee331f9a8cee303b429d11f25787a354092eb2ba2e7177274e08ea40c698",
       "canonical_payload": "{\"aegis_core\":{\"d2m_c\":16.16,\"precip24_mm\":0.0,\"rh_pct\":58.5,\"sp_hpa\":916.0,\"t2m_c\":24.86,\"wind_ms\":1.55},\"cycle_id\":\"cyc-20261224T06Z\",\"ecmwf_ifs\":{\"d2m_c\":15.6,\"precip24_mm\":2.58,\"rh_pct\":50.0,\"sp_hpa\":917.1,\"t2m_c\":26.9,\"wind_ms\":5.12},\"horizon_days\":7,\"icao\":\"VOBL\",\"init_unix\":1798092000,\"noaa_gfs\":{\"d2m_c\":12.4,\"precip24_mm\":0.0,\"rh_pct\":40.0,\"sp_hpa\":913.1,\"t2m_c\":27.1,\"wind_ms\":3.6},\"prev_sha256\":\"5b0ce7ceba76c31238cae6dbfebf5ceca3c15dfaf3fd8614ea74cab86dc6230c\",\"schema\":\"aegis.weather_lock.v1\",\"valid_unix\":1798696800}",
       "locked_at_utc": "2026-12-24T10:36:08Z",
-      "settled": 0,
-      "obs_time_utc": null,
-      "obs_t2m_c": null,
-      "obs_wind_ms": null,
-      "obs_sp_hpa": null,
+      "settled": 1,
+      "obs_time_utc": "2026-12-31T06:00:00Z",
+      "obs_t2m_c": 26.0,
+      "obs_wind_ms": 4.12,
+      "obs_sp_hpa": 914.1,
       "obs_gauge_precip24_mm": null
     },
     {
@@ -12902,11 +12902,11 @@
       "record_sha256": "e18d85a84e0edbac552a63b598dca26d9e0fcb5b319fc4053bce279b00d81ff0",
       "canonical_payload": "{\"aegis_core\":{\"d2m_c\":16.02,\"precip24_mm\":0.0,\"rh_pct\":55.3,\"sp_hpa\":946.8,\"t2m_c\":25.64,\"wind_ms\":1.68},\"cycle_id\":\"cyc-20261224T06Z\",\"ecmwf_ifs\":{\"d2m_c\":11.1,\"precip24_mm\":0.0,\"rh_pct\":37.0,\"sp_hpa\":949.2,\"t2m_c\":27.0,\"wind_ms\":3.14},\"horizon_days\":7,\"icao\":\"VOHS\",\"init_unix\":1798092000,\"noaa_gfs\":{\"d2m_c\":10.5,\"precip24_mm\":0.0,\"rh_pct\":32.0,\"sp_hpa\":945.8,\"t2m_c\":28.8,\"wind_ms\":3.54},\"prev_sha256\":\"8b6633eb5d03881116e7a35c1680190fae681642bb2feb38237ed0721edb99da\",\"schema\":\"aegis.weather_lock.v1\",\"valid_unix\":1798696800}",
       "locked_at_utc": "2026-12-24T10:36:08Z",
-      "settled": 0,
-      "obs_time_utc": null,
-      "obs_t2m_c": null,
-      "obs_wind_ms": null,
-      "obs_sp_hpa": null,
+      "settled": 1,
+      "obs_time_utc": "2026-12-31T06:00:00Z",
+      "obs_t2m_c": 28.0,
+      "obs_wind_ms": 4.63,
+      "obs_sp_hpa": 947.6,
       "obs_gauge_precip24_mm": null
     },
     {
