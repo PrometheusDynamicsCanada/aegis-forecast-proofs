@@ -7,7 +7,7 @@
   "merkle_root_sha256": "0a9a91eed4e1d68e307f0b173902179d896b0bc4cc47aaf0d90c2fd2c03badbe",
   "chain_tip_sha256": "9141334fde6424a859884bb5dfe6762dd5dc86e03663153f90436aa5fc44a470",
   "records_count": 712,
-  "settled_count": 176,
+  "settled_count": 177,
   "records": [
     {
       "icao": "BIKF",
@@ -427,11 +427,11 @@
       "record_sha256": "3c7cfd11447939307980086d2c6a471890aa8222a820cabba0d5a85072061cd9",
       "canonical_payload": "{\"aegis_core\":{\"d2m_c\":24.8,\"precip24_mm\":0.18,\"rh_pct\":81.3,\"sp_hpa\":1005.5,\"t2m_c\":28.3,\"wind_ms\":3.94},\"cycle_id\":\"cyc-20261230T18Z\",\"ecmwf_ifs\":{\"d2m_c\":25.1,\"precip24_mm\":5.4,\"rh_pct\":86.0,\"sp_hpa\":1005.2,\"t2m_c\":27.6,\"wind_ms\":1.28},\"horizon_days\":1,\"icao\":\"DNMM\",\"init_unix\":1798653600,\"noaa_gfs\":{\"d2m_c\":21.9,\"precip24_mm\":0.4,\"rh_pct\":63.0,\"sp_hpa\":1004.3,\"t2m_c\":29.7,\"wind_ms\":4.38},\"prev_sha256\":\"cf93db2be50e5267982b71abcc493511fbfac5629acdc317998e986ecbf370f3\",\"schema\":\"aegis.weather_lock.v1\",\"valid_unix\":1798740000}",
       "locked_at_utc": "2026-12-30T22:47:29Z",
-      "settled": 0,
-      "obs_time_utc": null,
-      "obs_t2m_c": null,
-      "obs_wind_ms": null,
-      "obs_sp_hpa": null,
+      "settled": 1,
+      "obs_time_utc": "2026-12-31T18:00:00Z",
+      "obs_t2m_c": 29.0,
+      "obs_wind_ms": 2.06,
+      "obs_sp_hpa": 1007.1,
       "obs_gauge_precip24_mm": null
     },
     {
