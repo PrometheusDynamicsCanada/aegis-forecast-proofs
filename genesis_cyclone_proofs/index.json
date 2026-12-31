@@ -1,9 +1,19 @@
 {
   "issuer": "Prometheus Dynamics — GENESIS Atmospheric Intelligence",
-  "total_anchored_cycles": 478,
-  "latest_cycle_id": "20261231_1200Z",
-  "latest_sha256": "a5ca3b14632a3b9101aba7f9238946163c742d64dada43b65523d8b0f2d8d483",
+  "total_anchored_cycles": 479,
+  "latest_cycle_id": "20261231_1800Z",
+  "latest_sha256": "77b5123f56197462f075aac98e37cb8a1bbe1429564c1195867689dda1bd3590",
   "receipts": [
+    {
+      "cycle_id": "20261231_1800Z",
+      "issued_utc": "2026-12-31 18:02:41 UTC",
+      "sha256": "77b5123f56197462f075aac98e37cb8a1bbe1429564c1195867689dda1bd3590",
+      "cycle_telemetry_anchor_sha256": "e724c1d58384f7a6322cf6c9229eae18201e222a87ffab8bbe94f4e9498de4a5",
+      "previous_receipt_sha256": "a5ca3b14632a3b9101aba7f9238946163c742d64dada43b65523d8b0f2d8d483",
+      "tracked_systems_count": 2,
+      "max_velocity_kmh": 130,
+      "file": "proofs/receipt_20261231_1800Z.json"
+    },
     {
       "cycle_id": "20261231_1200Z",
       "issued_utc": "2026-12-31 12:02:54 UTC",
