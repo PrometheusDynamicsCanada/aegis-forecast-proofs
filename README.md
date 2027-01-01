@@ -6,7 +6,7 @@ This repository is an append-only, source-isolated cryptographic proof archive o
 It anchors deterministic `SHA-256` commitments for:
 
 1. **[GENESIS Cyclone Pre-Naming Early-Warning Proofs](genesis_cyclone_proofs/CYCLONE_SCOREBOARD.md)** — `482` hash-chained global tropical cyclogenesis bulletins.
-2. **[Aegis Weather 1/3/7/14-Day Global Airport Proofs](aegis_weather_proofs/WEATHER_SCOREBOARD.md)** — `48` production cycles (`34176` locked forecasts across `178` WMO/ICAO airport stations, `18265` settled against physical runway sensors).
+2. **[Aegis Weather 1/3/7/14-Day Global Airport Proofs](aegis_weather_proofs/WEATHER_SCOREBOARD.md)** — `48` production cycles (`34176` locked forecasts across `178` WMO/ICAO airport stations, `18271` settled against physical runway sensors).
 
 ## Independent Cryptographic Verification
 
@@ -16,4 +16,4 @@ Clone this repository and run the zero-dependency Python 3 verifier to recompute
 python VERIFY.py
 ```
 
-*Last synchronized: `2027-01-01T12:59:46Z`*
+*Last synchronized: `2027-01-01T14:04:04Z`*

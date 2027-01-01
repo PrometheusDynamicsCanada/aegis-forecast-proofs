@@ -7,7 +7,7 @@
   "merkle_root_sha256": "70ee1547b3aeb96ac438992d4ddbb01c67175c828ee4b0b6ed2bef2113fa296e",
   "chain_tip_sha256": "d4a151085999aa1b74a06765a6febca3b889cad7e07caa8644b3293722bea7d9",
   "records_count": 712,
-  "settled_count": 528,
+  "settled_count": 530,
   "records": [
     {
       "icao": "BIKF",
@@ -10427,12 +10427,12 @@
       "record_sha256": "9bfbec689b3a0fd18c458f55acc5ce6a39a53cf963490bfef3a854925e82dd42",
       "canonical_payload": "{\"aegis_core\":{\"d2m_c\":11.3,\"precip24_mm\":7.87,\"rh_pct\":86.8,\"sp_hpa\":1006.6,\"t2m_c\":13.45,\"wind_ms\":2.65},\"cycle_id\":\"cyc-20261225T12Z\",\"ecmwf_ifs\":{\"d2m_c\":13.3,\"precip24_mm\":43.8,\"rh_pct\":96.0,\"sp_hpa\":1006.5,\"t2m_c\":13.9,\"wind_ms\":0.5},\"horizon_days\":7,\"icao\":\"KLAX\",\"init_unix\":1798200000,\"noaa_gfs\":{\"d2m_c\":13.0,\"precip24_mm\":37.5,\"rh_pct\":77.0,\"sp_hpa\":1002.1,\"t2m_c\":17.0,\"wind_ms\":8.98},\"prev_sha256\":\"0747df321c75c15c7321b464dd65c721798e5fd3eb735a953d3c94b742c2cfad\",\"schema\":\"aegis.weather_lock.v1\",\"valid_unix\":1798804800}",
       "locked_at_utc": "2026-12-25T16:09:43Z",
-      "settled": 0,
-      "obs_time_utc": null,
-      "obs_t2m_c": null,
-      "obs_wind_ms": null,
-      "obs_sp_hpa": null,
-      "obs_gauge_precip24_mm": null
+      "settled": 1,
+      "obs_time_utc": "2027-01-01T12:03:00Z",
+      "obs_t2m_c": 17.8,
+      "obs_wind_ms": 6.17,
+      "obs_sp_hpa": 999.0,
+      "obs_gauge_precip24_mm": 26.42
     },
     {
       "icao": "KMCI",
@@ -10452,12 +10452,12 @@
       "record_sha256": "26f334708ea4a0e1d15035e41e699c952a1c096e04585f8481e2264359282250",
       "canonical_payload": "{\"aegis_core\":{\"d2m_c\":-8.06,\"precip24_mm\":0.0,\"rh_pct\":79.8,\"sp_hpa\":983.7,\"t2m_c\":-5.3,\"wind_ms\":0.98},\"cycle_id\":\"cyc-20261225T12Z\",\"ecmwf_ifs\":{\"d2m_c\":-2.1,\"precip24_mm\":0.0,\"rh_pct\":97.0,\"sp_hpa\":978.8,\"t2m_c\":-1.7,\"wind_ms\":1.35},\"horizon_days\":7,\"icao\":\"KMCI\",\"init_unix\":1798200000,\"noaa_gfs\":{\"d2m_c\":3.8,\"precip24_mm\":0.0,\"rh_pct\":90.0,\"sp_hpa\":974.4,\"t2m_c\":5.3,\"wind_ms\":2.83},\"prev_sha256\":\"d3f5988733bc8ca447bd5c2de8ad7c1ec19ba766f9d3d6a91d6a65f82322fa2a\",\"schema\":\"aegis.weather_lock.v1\",\"valid_unix\":1798804800}",
       "locked_at_utc": "2026-12-25T16:09:43Z",
-      "settled": 0,
-      "obs_time_utc": null,
-      "obs_t2m_c": null,
-      "obs_wind_ms": null,
-      "obs_sp_hpa": null,
-      "obs_gauge_precip24_mm": null
+      "settled": 1,
+      "obs_time_utc": "2027-01-01T11:53:00Z",
+      "obs_t2m_c": 6.7,
+      "obs_wind_ms": 0.0,
+      "obs_sp_hpa": 978.9,
+      "obs_gauge_precip24_mm": 0.0
     },
     {
       "icao": "KMCO",
