@@ -1,0 +1,76 @@
+{
+  "payload": {
+    "issuer": "Prometheus Dynamics — GENESIS Atmospheric Intelligence",
+    "schema_version": "1.0",
+    "cycle_id": "20270102_0000Z",
+    "issued_utc": "2027-01-02 00:02:52 UTC",
+    "previous_receipt_sha256": "4124e806c8073cc49bce3ff228d94cf68488586ac3ad713c494aa1f9046baf47",
+    "horizon_hours": 120,
+    "summary": {
+      "tracked_systems_count": 2,
+      "max_velocity_kmh": 151
+    },
+    "forecast_systems": [
+      {
+        "designation": "SPAC Pre-Genesis Watch",
+        "basin": "SPAC",
+        "status": "PRE_GENESIS_WATCH",
+        "peak_wind_kmh": 151,
+        "wind_role": "Pre-Genesis Watch (Unclassified at T+0h • 5-Day Forecast Peak)",
+        "steps": [
+          {
+            "horizon": "T+024h",
+            "coordinates": "12.0°S, 154.0°E",
+            "wind_kmh": 75
+          },
+          {
+            "horizon": "T+048h",
+            "coordinates": "15.0°S, 151.0°E",
+            "wind_kmh": 76
+          },
+          {
+            "horizon": "T+072h",
+            "coordinates": "18.0°S, 152.0°E",
+            "wind_kmh": 119
+          },
+          {
+            "horizon": "T+096h",
+            "coordinates": "18.0°S, 154.0°E",
+            "wind_kmh": 151
+          },
+          {
+            "horizon": "T+120h",
+            "coordinates": "18.0°S, 163.0°E",
+            "wind_kmh": 151
+          }
+        ]
+      },
+      {
+        "designation": "SPAC Pre-Genesis Watch",
+        "basin": "SPAC",
+        "status": "PRE_GENESIS_WATCH",
+        "peak_wind_kmh": 96,
+        "wind_role": "Pre-Genesis Watch (Unclassified at T+0h • 5-Day Forecast Peak)",
+        "steps": [
+          {
+            "horizon": "T+048h",
+            "coordinates": "15.0°S, 140.0°E",
+            "wind_kmh": 88
+          },
+          {
+            "horizon": "T+072h",
+            "coordinates": "16.0°S, 140.0°E",
+            "wind_kmh": 96
+          }
+        ]
+      }
+    ]
+  },
+  "signature": {
+    "algorithm": "SHA-256",
+    "canonical_serialization": "UTF-8 JSON of payload with lexicographically sorted keys and compact separators (',', ':')",
+    "sha256": "47b94e3c9b6d6026f99cdd083c800907652cd6370e54089f80506f2d4479d148",
+    "cycle_telemetry_anchor_sha256": "2b65d2f0edce6b66a7d2a08d763d983fcc1dcb7b92491d85fe615f02e03885b0"
+  },
+  "public_bulletin": "[GENESIS | CYCLE: 20270102_0000Z]\nHorizon: 120h | Global 0.25° Grid\n\n⚡ Calculated by Prometheus Dynamics GENESIS Atmospheric Intelligence using global atmospheric telemetry.\n\nGLOBAL 120H FORECAST OUTLOOK\n-------------------------------------------------------\n[SPAC]\n• Undetected Target\n  T+024h: 12.0°S, 154.0°E | 75 km/h\n  T+048h: 15.0°S, 151.0°E | 76 km/h\n  T+072h: 18.0°S, 152.0°E | 119 km/h\n  T+096h: 18.0°S, 154.0°E | 151 km/h\n  T+120h: 18.0°S, 163.0°E | 151 km/h\n\n• Undetected Target\n  T+048h: 15.0°S, 140.0°E | 88 km/h\n  T+072h: 16.0°S, 140.0°E | 96 km/h\n\n*Note: Decaying structures and sub-critical systems (<80 km/h peak) are excluded from these reports.\n*Note: Genesis tracks upper-level fluid dynamic vorticity. Coordinates may present a slight offset from surface-level circulation centers due to vertical wind shear decoupling.\n\nSHA-256 Verification:\n2b65d2f0edce6b66a7d2a08d763d983fcc1dcb7b92491d85fe615f02e03885b0\n\n@NOAA @ECMWF @CopernicusECMWF @WMO @NWSNHC #WeatherAI #Meteorology #Cyclogenesis #DataProvenance #PrometheusDynamics"
+}

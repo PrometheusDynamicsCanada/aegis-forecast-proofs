@@ -1,16 +1,27 @@
 {
   "issuer": "Prometheus Dynamics — Aegis Weather Forecast Ledger",
-  "total_cycles": 48,
-  "total_locked_forecasts": 34176,
-  "total_settled_forecasts": 18271,
+  "total_cycles": 49,
+  "total_locked_forecasts": 34888,
+  "total_settled_forecasts": 19861,
   "cycles": [
+    {
+      "cycle_id": "cyc-20270102T06Z",
+      "init_time_utc": "2027-01-02T06:00:00Z",
+      "locked_at_utc": "2027-01-02T10:29:59Z",
+      "stations_count": 178,
+      "records_count": 712,
+      "settled_count": 0,
+      "merkle_root_sha256": "3e063ace2dc796736f3902067b39570bbcbfe892553188e7bedf072504bc9434",
+      "chain_tip_sha256": "f36807d68aae40bf4578d5bdfe8429484f6fff4a25761307a563d9ab96869096",
+      "file": "aegis_weather_proofs/cycle_cyc-20270102T06Z.json"
+    },
     {
       "cycle_id": "cyc-20270101T06Z",
       "init_time_utc": "2027-01-01T06:00:00Z",
       "locked_at_utc": "2027-01-01T10:42:46Z",
       "stations_count": 178,
       "records_count": 712,
-      "settled_count": 0,
+      "settled_count": 176,
       "merkle_root_sha256": "736b5f5fc9eb73033e912eddfa85e68b6eba83b29b511f9b5eae5e9e3e82c6c3",
       "chain_tip_sha256": "8473dc4e58678b82777d78c7fddbb3fbfd36e31f59af2fd4ab5c3fe11b2f9666",
       "file": "aegis_weather_proofs/cycle_cyc-20270101T06Z.json"
@@ -21,7 +32,7 @@
       "locked_at_utc": "2027-01-01T05:05:58Z",
       "stations_count": 178,
       "records_count": 712,
-      "settled_count": 0,
+      "settled_count": 177,
       "merkle_root_sha256": "c1108aafe7c6a1b72838d9fc1bd843fe89f3e6ac59a2084379adb220b212398e",
       "chain_tip_sha256": "bb17fe4f20d8262db4198c69c38711d3f5c9311529a54e9d2d4d6f014e6d94ad",
       "file": "aegis_weather_proofs/cycle_cyc-20270101T00Z.json"
@@ -32,7 +43,7 @@
       "locked_at_utc": "2026-12-31T22:44:13Z",
       "stations_count": 178,
       "records_count": 712,
-      "settled_count": 0,
+      "settled_count": 177,
       "merkle_root_sha256": "5d6d369b370db1bee77b8556a01fbf32b4cbd81bb1c9c7c5189c0ef366df17ee",
       "chain_tip_sha256": "b5392dcc903578db0ab592a5159171d907ed4cc25b112f5fc9f413d2a8b26ce2",
       "file": "aegis_weather_proofs/cycle_cyc-20261231T18Z.json"
@@ -98,7 +109,7 @@
       "locked_at_utc": "2026-12-30T10:29:05Z",
       "stations_count": 178,
       "records_count": 712,
-      "settled_count": 178,
+      "settled_count": 354,
       "merkle_root_sha256": "f4bd2f84c8c51ebc9a3b445f069c5fe864135e3bd9139708adc1f3fc512afcf9",
       "chain_tip_sha256": "3b599c39a99f9f090aeb6bba87c363cb9b7f717a27f7e20aabfbecd9acfd69be",
       "file": "aegis_weather_proofs/cycle_cyc-20261230T06Z.json"
@@ -109,7 +120,7 @@
       "locked_at_utc": "2026-12-30T04:57:47Z",
       "stations_count": 178,
       "records_count": 712,
-      "settled_count": 176,
+      "settled_count": 353,
       "merkle_root_sha256": "b73fc39c402f2c7d9174e9f75f0e47f68e5c442bfe263ebafddb8141fbd0d5aa",
       "chain_tip_sha256": "562737d8a0c6f52a75b86bdc5151723d077b149a2d17879c89be16c0c3ed5244",
       "file": "aegis_weather_proofs/cycle_cyc-20261230T00Z.json"
@@ -120,7 +131,7 @@
       "locked_at_utc": "2026-12-29T22:22:17Z",
       "stations_count": 178,
       "records_count": 712,
-      "settled_count": 178,
+      "settled_count": 355,
       "merkle_root_sha256": "1f749289e31604bead05367b31c9b41e1f8614aa9c5035fdbe6068b1e44bfadc",
       "chain_tip_sha256": "3a6eecec103df0902b1a91ac6b9370982736cb1468d6c540bd4bb89109537b50",
       "file": "aegis_weather_proofs/cycle_cyc-20261229T18Z.json"
@@ -274,7 +285,7 @@
       "locked_at_utc": "2026-12-26T10:12:06Z",
       "stations_count": 178,
       "records_count": 712,
-      "settled_count": 355,
+      "settled_count": 531,
       "merkle_root_sha256": "d62d34f78842d274490c10693650a5804f00929de61083e4a1dd25850fa98be1",
       "chain_tip_sha256": "132fb480caa5d518bc2460a252e739dc01632256fbd406c3d22619f99c7e31d7",
       "file": "aegis_weather_proofs/cycle_cyc-20261226T06Z.json"
@@ -285,7 +296,7 @@
       "locked_at_utc": "2026-12-26T05:51:05Z",
       "stations_count": 178,
       "records_count": 712,
-      "settled_count": 356,
+      "settled_count": 533,
       "merkle_root_sha256": "7529f40aa4f8b61ae9155b15f93b15d359d0bf08a4f4b5048ae84394e301dc54",
       "chain_tip_sha256": "94fae4fcf4d0236fafb29082883855f19e15f2f27187c442b68949f3da0f9c37",
       "file": "aegis_weather_proofs/cycle_cyc-20261226T00Z.json"
@@ -296,7 +307,7 @@
       "locked_at_utc": "2026-12-25T22:38:37Z",
       "stations_count": 178,
       "records_count": 712,
-      "settled_count": 355,
+      "settled_count": 532,
       "merkle_root_sha256": "080e27159a0b119a9b21a9c27711d062c6a999d8c2b4256b789e1851a986dbb5",
       "chain_tip_sha256": "6f13e92c983f7204f8593ba6771eb7e0e0ba5d12a5c25e038ffa014640864c6e",
       "file": "aegis_weather_proofs/cycle_cyc-20261225T18Z.json"

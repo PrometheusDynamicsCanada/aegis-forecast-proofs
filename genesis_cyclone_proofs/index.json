@@ -1,9 +1,39 @@
 {
   "issuer": "Prometheus Dynamics — GENESIS Atmospheric Intelligence",
-  "total_anchored_cycles": 482,
-  "latest_cycle_id": "20270101_1200Z",
-  "latest_sha256": "a22cd667b613c1186acdd0f96688f15c3db58655b9bb90c0d40b9f79c8ff7b3a",
+  "total_anchored_cycles": 485,
+  "latest_cycle_id": "20270102_0600Z",
+  "latest_sha256": "d22d3619d87a9a18e63f5db99a2d7e9a92e7df1643ca2c6a294d417210b6425d",
   "receipts": [
+    {
+      "cycle_id": "20270102_0600Z",
+      "issued_utc": "2027-01-02 06:02:50 UTC",
+      "sha256": "d22d3619d87a9a18e63f5db99a2d7e9a92e7df1643ca2c6a294d417210b6425d",
+      "cycle_telemetry_anchor_sha256": "90a51f674cc154b94abc88dc6e44f3ea6294f788769c73272abb269708d842d5",
+      "previous_receipt_sha256": "47b94e3c9b6d6026f99cdd083c800907652cd6370e54089f80506f2d4479d148",
+      "tracked_systems_count": 2,
+      "max_velocity_kmh": 166,
+      "file": "proofs/receipt_20270102_0600Z.json"
+    },
+    {
+      "cycle_id": "20270102_0000Z",
+      "issued_utc": "2027-01-02 00:02:52 UTC",
+      "sha256": "47b94e3c9b6d6026f99cdd083c800907652cd6370e54089f80506f2d4479d148",
+      "cycle_telemetry_anchor_sha256": "2b65d2f0edce6b66a7d2a08d763d983fcc1dcb7b92491d85fe615f02e03885b0",
+      "previous_receipt_sha256": "4124e806c8073cc49bce3ff228d94cf68488586ac3ad713c494aa1f9046baf47",
+      "tracked_systems_count": 2,
+      "max_velocity_kmh": 151,
+      "file": "proofs/receipt_20270102_0000Z.json"
+    },
+    {
+      "cycle_id": "20270101_1800Z",
+      "issued_utc": "2027-01-01 18:02:45 UTC",
+      "sha256": "4124e806c8073cc49bce3ff228d94cf68488586ac3ad713c494aa1f9046baf47",
+      "cycle_telemetry_anchor_sha256": "9a272452ff987b63c23dd2ef348296365a95918786a8577882999f5b1642816b",
+      "previous_receipt_sha256": "a22cd667b613c1186acdd0f96688f15c3db58655b9bb90c0d40b9f79c8ff7b3a",
+      "tracked_systems_count": 2,
+      "max_velocity_kmh": 168,
+      "file": "proofs/receipt_20270101_1800Z.json"
+    },
     {
       "cycle_id": "20270101_1200Z",
       "issued_utc": "2027-01-01 12:02:44 UTC",
